@@ -1,2 +1,2 @@
- * [Welcome](welcome.md)
- * [Objectives](objectives.md)
+ * [Objectives](objectives.md) 
+ * [Schedule](schedule.md)
