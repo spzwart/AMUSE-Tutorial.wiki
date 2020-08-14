@@ -1,4 +1,5 @@
-# Welcome to the course material for Simulation and Modeling in Astrophysics
+# Welcome to the course material 
+# Simulation and Modeling in Astrophysics
 ## Lecture course for MSc student at Leiden University
 
 ### Instructors:
