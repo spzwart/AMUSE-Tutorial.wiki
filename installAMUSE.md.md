@@ -1,13 +1,13 @@
 ##How to make a virtual machine for AMUSE
 
-Create a directory where you will put your AMUSE repository
+Create a directory where you will put your AMUSE repository\
 `mkdir AMUSE`\
-`cd AMUSE`
+`cd AMUSE`\
 
-Start a virtual environment, for example a python3 environment
+Start a virtual environment, for example a python3 environment\
 `python3 -m venv AMUSE-env`
 
-Source the environment to get it started
+Source the environment to get it started\
 `source AMUSE-env/bin/activate`
 
 Your prompt will change to something like: (AMUSE) spz@Flater
