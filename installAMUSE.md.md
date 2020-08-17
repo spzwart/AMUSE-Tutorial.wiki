@@ -43,8 +43,8 @@ package, such as matplotlib.\
 `pip install matplotlib`
 
 Once you are satisfied installing packages, AMUSE can be started from the command line:\
->>> `python`\
->>> from amuse.lab import *`
+`>>> python`\
+`>>> from amuse.lab import *`
 
 or start jupyter notebook:\
 `jupyter notebook`\
