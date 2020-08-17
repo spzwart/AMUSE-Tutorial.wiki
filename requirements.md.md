@@ -21,6 +21,8 @@ The software works on any LINUX distro, but we have tested most assignments usin
  * **The Astrophysics Multipurpose Software Environment** \
 We will be using [AMUSE](http://www.amusecode.org).
 
+[here](installAMUSE.md) are some instructions on how to install AMUSE.
+
 Make sure that all the required software is properly installed on your computer.
 
 
