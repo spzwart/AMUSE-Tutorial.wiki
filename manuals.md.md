@@ -7,9 +7,18 @@ Here are some links to resources you might want to read.
  * [Linux tutorial](https://www.linux.org/forums/linux-beginner-tutorials.123/)
  * [Linux cheat-sheet](https://files.fosswire.com/2007/08/fwunixref.pdf)
 
+### Python:
+ * [Python manual](https://www.python.org/doc/)
+ * [Python tutorial](https://books.goalkicker.com/PythonBook/)
+ * [Python cheat sheet](https://storage.googleapis.com/molten/lava/2018/09/2f8a438e-beginners-python-cheat-sheet_pcc_all.jpg)
+
 ### Git:
  * [GitHub manual](https://guides.github.com/)
 
 ### AMUSE:
  * [Astrophysical Recipes](https://iopscience.iop.org/book/978-0-7503-1320-9)\
 (note: you should not pay more than 25$ for this book).
+
+### SLURM workload manager:
+ * [slurm manual](https://slurm.schedmd.com/documentation.html)
+ * [slurm cheat-sheet](https://slurm.schedmd.com/pdfs/summary.pdf)
