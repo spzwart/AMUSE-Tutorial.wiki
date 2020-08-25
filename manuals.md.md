@@ -22,3 +22,7 @@ Here are some links to resources you might want to read.
 ### SLURM workload manager:
  * [slurm manual](https://slurm.schedmd.com/documentation.html)
  * [slurm cheat-sheet](https://slurm.schedmd.com/pdfs/summary.pdf)
+
+## ALICE supercomputer:
+ * [Inauguration](https://www.universiteitleiden.nl/en/research/research-facilities/alice-leiden-computer-cluster)
+ * [Documentation](https://wiki.alice.universiteitleiden.nl/index.php?title=About_ALICE)
