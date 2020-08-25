@@ -14,10 +14,15 @@ Here are some links to resources you might want to read.
 
 ### Git:
  * [GitHub manual](https://guides.github.com/)
+ * [Git cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf)
 
 ### AMUSE:
  * [Astrophysical Recipes](https://iopscience.iop.org/book/978-0-7503-1320-9)\
 (note: you should not pay more than 25$ for this book).
+
+### Slack:
+ * [Slack quick-start](https://slack.com/intl/en-nl/resources/using-slack/your-quick-start-guide-to-slack)
+ * [Slack cheat sheet](https://cpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/2/8459/files/2019/02/The-Ultimate-Slack-Cheat-Sheet-1672rod.pdf)
 
 ### SLURM workload manager:
  * [slurm manual](https://slurm.schedmd.com/documentation.html)
