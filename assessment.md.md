@@ -30,7 +30,7 @@ as a final score.
 Quizzes, tutorials, assignments, project and presentation have to be
 fulfulled in order to secure access to the exam.
 
-##Final assessment:
+## Final assessment:
  * A: Score of the quizzes
  * B: One third of the assignments
  * C: One third of the project score
