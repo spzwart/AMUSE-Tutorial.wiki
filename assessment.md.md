@@ -8,7 +8,9 @@ In the end there is an exam.
 Your final score is built up from these activities in an as fair as
 possible metric.
 
-###The maximum total score for the course is 100 points.##
+**The maximum total score for the course is 100 points.**
+
+## Composition of your score
 
 | activity       | score       | minimu requirement |      teams |
 | :---           |   :----:    |              :---: |      ----: | 
