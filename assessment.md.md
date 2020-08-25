@@ -45,8 +45,7 @@ Total score = (A+B+C+D+E)/100
 
 Additional score rules:
 -----------------------
- * Late delivery:
-   -Mark reduced by 50%
+ * Late delivery: Mark reduced by 50%
  * No delivery of assignment: 0 points (on team score)
  * no show at exam: 0 points
 
@@ -63,10 +62,10 @@ An unclean or obfuscated git repsitory will not be graded. The score
 will be 0.0
 
 Code will be evaluated for:
-     -operation
-     -clearvoyance
-     -style
-     -comments
+ - operation
+ - clearvoyance
+ - style
+ - comments
 
 ## Reporting
 Each assignment should be accompanied by a short document (in pdf or markup language).
