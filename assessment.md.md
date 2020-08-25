@@ -41,8 +41,7 @@ Total score = (A+B+C+D+E)/100
 
 ### Rounding:
  * 5.49 -> 5.0 
- * 5.50 -> 6.0
-All other roundings according to IEEE standard
+ * 5.50 -> 6.0 (passing grade)
 
 Additional score rules:
 -----------------------
@@ -55,8 +54,6 @@ Additional score rules:
  - Teams are composed of 3 persons.
  - Each team receives a total score (i.e. 3 times the mean)
  - Team members may thenselves split the points according to their own preference.
-
-### Passing grade:  6.0
 
 ## Submission:
 
