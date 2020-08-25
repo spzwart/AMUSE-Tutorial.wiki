@@ -1,84 +1,67 @@
-## Assessment
+Assessment:
+-----------
 
-### Weekly tutorials
+During this course you will be following video classes, participate in
+quizzes, make tutorials and assignments.
+In the end there is an exam.
 
-### Weekly Assignments
+Your final score is built up from these activities in an as fair as
+possible metric.
 
-### Final project
+###The maximum total score for the course is 100 points.##
 
-### Presentation
+| activity       | score       | minimu requirement |      teams |
+| :---           |   :----:    |              :---: |      ----: | 
+| e-class videos | no points   | none               | individual |
+| Quizz          |  5 points   | none               | individual |
+| Tutorials      |  0 points   | none               | individual |
+| Assignmnets 1  | 30/3 points | none               |    triples |
+| Assignmnets 2  | 30/3 points | none               |    triples |
+| Project	 | 60/3 points | 10 points          |    triples |
+| Presentation	 | 15/3 points | none               |    triples |
+| Exam           | 50 points   | 25 points          | individual |
 
-3 assignments 33 points each
-  in triplets
-  Assignment #1: gravityStellar_braids.pdf
-                   reproduce Xiaoming, Uipeng & Shijun astro-ph/1709.04775
-  Assignment #2: gravityBridge_Treecode.pdf
-  Assignment #3: gravity & hydrodynamics with bridge
+The minimum score to pass is 55 points, which will translate in a 6.0
+as a final score.
 
+### Boundary condition:
+Quizzes, tutorials, assignments, project and presentation have to be
+fulfulled in order to secure access to the exam.
 
-Requirement for passing all assignmnets before continuing
+##Final assessment:
+ * A: Score of the quizzes
+ * B: One third of the assignments
+ * C: One third of the project score
+ * D: One third of the presentation score
+ * E: Exam score
 
-1 project 100 points
-  in triplets
+Total score = (A+B+C+D+E)/100
 
-Requirement projects needs to be finished before start exam
-
-1 Exam 100 points
-  individual
-
-Final assessment:
-A: total of all assignmnets: 99 points
-  +
-B: total of the project: 100 points
-  +
-C: total of the exam: 100 points
-  =
-299 points
-
-Final mark: (A + B + C)/299
-
-Additional score rules:
------------------------
-
-Marks:
--late for lecture: -1 point per minute with a maximum of 5 points per class (personal score)
--no delivery: 0 points (on team score)
--late delivery: -1 point per hour per person with a maximum of 50% 
-                Late delivery will not result in marks below 6.0 (after normalization)
--no show at exam: 0 points
-
-Team scores:
--Teams are composed of 3 persons.
--Each team receives a total score (i.e. 3 times the mean)
--Team members may thenselves split the points according to their own preference.
-
-Final score:
-The final score is determined from the received points of the
-individual assignmnets + the score for the project + the score for the
-exam.
-
-rounding:
+## Rounding:
 5.49 -> 5.0 
 5.50 -> 6.0
 All other roundings according to IEEE standard
 
-Exceptional achievement in project:
-Passing grade:  6.0
-Passing grade:  7.5+ receives a sticker
-Passing grade:  8.0+ receives a card game
-Passing grade: 10.0+ receives copy of the AMUSE book
+Additional score rules:
+-----------------------
+ * Late delivery:
+   -Mark reduced by 50%
+ * No delivery of assignment: 0 points (on team score)
+ * no show at exam: 0 points
 
-Assignments and project should be submitted by sending an email to the
-TA.
+## Team scores:
+ - Teams are composed of 3 persons.
+ - Each team receives a total score (i.e. 3 times the mean)
+ - Team members may thenselves split the points according to their own preference.
 
-Your git should have a clear README.dm file which contains all the
-pointers to your work.
+## Passing grade:  6.0
 
-Each assignment/project should have a clear directory with contains
-all the files specific for that particular assignmnet/project.
+## Submission:
 
-All the material, but only the material in that particular directory
-will be used for the evaluation.
+Assignments and project are submitted through git.
+
+An unclean or obfuscated git repsitory will not be graded. The score
+will be 0.0
 
 Code will be evaluated for:
      -operation
@@ -86,17 +69,13 @@ Code will be evaluated for:
      -style
      -comments
 
-Each assignment should be accompanied by a short document (in pdf).
+## Reporting
+Each assignment should be accompanied by a short document (in pdf or markup language).
 This document should include:
-     -an introduction explaining the objectives.
-     -a description of the project.
-     -the algorithm used.
-     -proper references to all codes used in the script.
-     -figures explaining and demonstrating the work
-     -Each figure should have a captions with an explanation.
-     -demonstration that the code actually does what it is indended to do.
-
-Courage and distinction will be rewarded!
-You can receive bonus points if you exceed the assignment's
-expectations. This can only be done in discussion with the professor.
-
+ - an introduction explaining the objectives.
+ - a description of the project.
+ - the algorithm used.
+ - proper references to all codes used in the script.
+ - figures explaining and demonstrating the work
+ - Each figure should have a captions with an explanation.
+ - demonstration that the code actually does what it is indended to do.
