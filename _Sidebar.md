@@ -1,4 +1,5 @@
  * [Objectives](objectives.md) 
+ * [Communication](communication.md)
  * [Schedule](schedule.md)
  * [Requirements](requirements.md)
  * [Assessment](assessment.md)
