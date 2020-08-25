@@ -39,7 +39,7 @@ fulfulled in order to secure access to the exam.
 
 Total score = (A+B+C+D+E)/100
 
-## Rounding:
+### Rounding:
 5.49 -> 5.0 
 5.50 -> 6.0
 All other roundings according to IEEE standard
@@ -51,12 +51,12 @@ Additional score rules:
  * No delivery of assignment: 0 points (on team score)
  * no show at exam: 0 points
 
-## Team scores:
+### Team scores:
  - Teams are composed of 3 persons.
  - Each team receives a total score (i.e. 3 times the mean)
  - Team members may thenselves split the points according to their own preference.
 
-## Passing grade:  6.0
+### Passing grade:  6.0
 
 ## Submission:
 
