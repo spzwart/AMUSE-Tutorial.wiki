@@ -1,4 +1,4 @@
-Lectures and workshops
+Schedule for the lectures and assignments
 -------------------------
 
 ### Lectures are on wednesday's from 9 September 11 November:
@@ -8,6 +8,9 @@ Lectures and workshops
 On 9 September we stop at 16:15.
 
 ### Exam: 18 November 10:15 to 13:00
+
+Schedule
+--------
 
 ### 9 September:
 Introduction
