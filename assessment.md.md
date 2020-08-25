@@ -40,8 +40,8 @@ fulfulled in order to secure access to the exam.
 Total score = (A+B+C+D+E)/100
 
 ### Rounding:
-5.49 -> 5.0 
-5.50 -> 6.0
+ * 5.49 -> 5.0 
+ * 5.50 -> 6.0
 All other roundings according to IEEE standard
 
 Additional score rules:
