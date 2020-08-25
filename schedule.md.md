@@ -1,17 +1,6 @@
 Schedule for the lectures and assignments
 -------------------------
 
-### Lectures are on wednesday's from 9 September 11 November:
- * from 11:15 to 13:00
- * from 14:15 to 17:00
- 
-On 9 September we stop at 16:15.
-
-### Exam: 18 November 10:15 to 13:00
-
-Schedule
---------
-
 ### 9 September:
 Introduction
  * Form teams
