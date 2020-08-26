@@ -17,8 +17,8 @@ possible metric.
 | e-class videos | no points   | none               | individual |
 | Quizz          |  5 points   | none               | individual |
 | Tutorials      |  0 points   | none               | individual |
-| Assignmnets 1  | 30/3 points | none               |    triples |
-| Assignmnets 2  | 30/3 points | none               |    triples |
+| Assignments    | 30/3 points | none               |    triples |
+| Referee        | 10 points   | none               | individual |
 | Project	 | 60/3 points | 10 points          |    triples |
 | Presentation	 | 15/3 points | none               |    triples |
 | Exam           | 50 points   | 25 points          | individual |
@@ -63,7 +63,7 @@ will be 0.0
 
 Code will be evaluated for:
  - operation
- - clearvoyance
+ - clairvoyance
  - style
  - comments
 
@@ -76,4 +76,4 @@ This document should include:
  - proper references to all codes used in the script.
  - figures explaining and demonstrating the work
  - Each figure should have a captions with an explanation.
- - demonstration that the code actually does what it is indended to do.
+ - demonstration that the code actually does what it is indented to do.
