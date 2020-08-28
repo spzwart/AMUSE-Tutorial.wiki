@@ -1,6 +1,7 @@
-```diff
 Lectures and workshops
 -------------------------
+
+```diff
 
 ### Lectures are on wednesday's from 9 September 11 November:
  * from 11:15 to 13:00
