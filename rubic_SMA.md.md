@@ -1,4 +1,4 @@
-Rubric for Modeling and Simulation in Astrophysics
+Rubic for the assessment of Modeling and Simulation in Astrophysics
 -------------
 
 | Category        || Objectives             | insufficient (<5.5)           | outstanding (>9)           |
