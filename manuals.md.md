@@ -45,6 +45,7 @@ Here are some links to resources you might want to read.
 
 ## Project management:
  * [Agile project management](https://www.atlassian.com/agile/project-management)
+ * [Project management assitent](https://trello.com/)
 
 ## Data and data management:
  * [FigShare](https://figshare.com/account/home)
