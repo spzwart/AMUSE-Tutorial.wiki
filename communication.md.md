@@ -11,6 +11,8 @@ We communicate using various means.
 
 ## [Discord](https://discord.com/)
 
+## [Zoom](https://sterrewachtleiden.zoom.us/my/simonpz)
+
 ## e-mail:
  * Teacher: [Simon Portegies Zwart](mailto:spz@strw.leidenuniv.nl)
  * Assistant: [Martijn Wilhelm](mailto:wilhelm@strw.leidenuniv.nl)
