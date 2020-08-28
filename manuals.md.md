@@ -46,10 +46,12 @@ Here are some links to resources you might want to read.
 ## Project management:
  * [Agile project management](https://www.atlassian.com/agile/project-management)
 
-## Data management:
+## Data and data management:
  * [FigShare](https://figshare.com/account/home)
+ * [Guidelines for data and metadata](https://dans.knaw.nl/en)
+ * [NARCIS](https://www.narcis.nl/)
 
-## Literature:
+## Literature study:
  * [ADS](https://ui.adsabs.harvard.edu/)
  * [ArXiv](https://arxiv.org/)
  * [Search library](https://catalogue.leidenuniv.nl/primo-explore/jsearch?vid=UBL_V1&lang=en_US)
