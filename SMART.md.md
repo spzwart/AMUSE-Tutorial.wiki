@@ -13,10 +13,8 @@ goals. To set a specific goal you must answer the following questions:
 
 Specific here means **reasons**, **purpose** or the **benefits** of accomplishing the goal.
 
-### EXAMPLE 
-
+#### Examples
  * A general goal would be: "What is the role of binaries in globular clusters?" 
-
  * A specific goal would be: "Can I test if hard binaries during core
    collapse result in exchange interactions in the cluster core?"
 
