@@ -12,7 +12,7 @@ Here are some links to resources you might want to read.
  * [Python tutorial](https://books.goalkicker.com/PythonBook/)
  * [Python cheat sheet](https://storage.googleapis.com/molten/lava/2018/09/2f8a438e-beginners-python-cheat-sheet_pcc_all.jpg)
 
-### Coding practices:
+### Coding practices and software development:
  * [Readability](https://en.wikipedia.org/wiki/Best_coding_practices)
  * [Code testing](https://realpython.com/python-testing/)
  * [Software validation](https://realpython.com/python-code-quality/)
