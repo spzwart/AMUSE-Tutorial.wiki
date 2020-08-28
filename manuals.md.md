@@ -50,6 +50,7 @@ Here are some links to resources you might want to read.
  * [FigShare](https://figshare.com/account/home)
  * [Guidelines for data and metadata](https://dans.knaw.nl/en)
  * [NARCIS](https://www.narcis.nl/)
+ * [NWO data management plan](https://www.nwo.nl/en/common/policies/open-science/data-management-plan)
 
 ## Literature study:
  * [ADS](https://ui.adsabs.harvard.edu/)
