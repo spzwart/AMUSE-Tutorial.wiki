@@ -57,3 +57,13 @@ Here are some links to resources you might want to read.
  * [ADS](https://ui.adsabs.harvard.edu/)
  * [ArXiv](https://arxiv.org/)
  * [Search library](https://catalogue.leidenuniv.nl/primo-explore/jsearch?vid=UBL_V1&lang=en_US)
+
+## Writing reports and papers:
+ * [Nature style for writing scientific papers](https://www.nature.com/articles/nphys724)
+ * [how to write a scientific article](https://www.scidev.net/global/publishing/practical-guide/how-do-i-write-a-scientific-paper-.html)
+ * [elements of style](https://www.bartleby.com/141/)
+
+
+## Unsolved problems in astronomy
+ * [list of unsolved problems](https://en.wikipedia.org/wiki/Category:Unsolved_problems_in_astronomy)
+ * [unsolved problems in physics](https://www.wikiwand.com/en/List_of_unsolved_problems_in_physics)
