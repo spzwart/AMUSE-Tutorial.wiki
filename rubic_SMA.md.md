@@ -1,6 +1,7 @@
 Rubric for Modeling and Simulation in Astrophysics
 -------------
 
+```diff
 | Category        || Objectives             | insufficient (<5.5)           | outstanding (>9)           |
 | :---         |---| :----                  | :---                          | :----                      |
 | Design process  || Establish SMART<bf />  | Requirements are<bf />        |                            |
@@ -8,7 +9,7 @@ Rubric for Modeling and Simulation in Astrophysics
 |                 ||                        |                               |                            |
 | Technical<bf /> 										          				      	      
 | abilities												          				      	      
-|               |A:|write production ready<bf />| script fails to run       | Code runs and is clean, <bf />
+-|               |A:|write production ready<bf />| script fails to run       | Code runs and is clean, <bf />
 |                 || simulation scripts     |                               |  crisp and functional      |
 |               |B:|Effective use of git    | Entries made at the last<bf />| Gradual progress is made<bf />|
 |                 || repository <bf />      |  possible moment              |  with frequent updates     |
