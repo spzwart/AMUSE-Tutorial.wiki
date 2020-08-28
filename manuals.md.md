@@ -14,8 +14,8 @@ Here are some links to resources you might want to read.
 
 ### Coding practices:
  * [Readability](https://en.wikipedia.org/wiki/Best_coding_practices)
- * [testing](https://realpython.com/python-testing/)
- * [validation](https://realpython.com/python-code-quality/)
+ * [Code testing](https://realpython.com/python-testing/)
+ * [Software validation](https://realpython.com/python-code-quality/)
  * [Extreem programming](https://www.agilealliance.org/glossary/xp/)
 
 ### Git:
@@ -41,3 +41,6 @@ Here are some links to resources you might want to read.
 ## SMART:
  * [Basic instructions](https://www.smartsheet.com/blog/essential-guide-writing-smart-goals)
  * [Objective helper](https://www.pcpgj.com/wp-content/uploads/2013/01/SMART-Goal-Packet-PCP.pdf)
+
+## Project management:
+ * [Aigile project management](https://www.atlassian.com/agile/project-management)
