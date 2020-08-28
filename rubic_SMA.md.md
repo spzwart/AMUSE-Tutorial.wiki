@@ -1,5 +1,6 @@
 Rubric for Modeling and Simulation in Astrophysics
--------------
+
+
 | Category        || Objectives             | indufficient (<5.5)           | outstanding (>9)           |
 | :---         |---| :----                  | :---                          | :----                      |
 | Design process  || Establish SMART<bf />  | Requirements are<bf />        |                            |
@@ -7,19 +8,18 @@ Rubric for Modeling and Simulation in Astrophysics
 |                 ||                        |                               |                            |
 | Technical<bf /> 										          				      	      
 | abilities												          				      	      
-|               |A:|production-ready<bf />  |                               |                            |
-|                 || write <bf />           |                               |                            |
-|                 || simulation scripts     |                               |                            |
-|               |B:|Effective use of git    |                               |                            |
-|                 || repository <bf />      |                               |                            |
-|               |C:|Reproduce existing<bf />|                               |                            |
-|                 || results                |                               |                            |
+|               |A:|write production ready<bf />| script fails to run       | Code runs and is clean, <bf />
+|                 || simulation scripts     |                               |  crisp and functional      |
+|               |B:|Effective use of git    | Entries made at the last<bf />| Gradual progress is made<bf />|
+|                 || repository <bf />      |  possible moment              |  with frequent updates     |
+|               |C:|Reproduce existing<bf />|Fail to reproduce existing>bf />|Known results reproduced<bf />|
+|                 || results                | results                       | and add new interpretation |
 |                 ||                        |                               |                            |
 | Creativity      ||                        			          				      	      
-|               |A:|Go beyond the      <bf/>|                               |                            |
-|                 || state of the art       |                               |                            |
-|               |B:|Show original    <bf /> |                               |                            |
-|                 || soluton or novel <bf />|                               |                            |
+|               |A:|Go beyond the      <bf/>|Stuck at reproducing <bf />    |Achieve new instights       |
+|                 || state of the art       | exising                       |                            |
+|               |B:|Show original    <bf /> |Stick to known solutions       |Find new ways to achieve<bf />|
+|                 || soluton or novel <bf />|                               | objectives                 |
 |                 || aproach                |                               |                            |
 |                 ||                        |                               |                            |
 | Project <bf />  ||                        			          				      	      
@@ -38,7 +38,8 @@ Rubric for Modeling and Simulation in Astrophysics
 |                 ||                        |                               |                            |
 |               |B:|Perform design review<bf />|                            |                            |
 |                 || of other projects      |                               |                            |
-|                 ||                        |                               |                            |
+|               |C:|Novelty check           |Fail to what actuallyis new    |Demonstrate that new insight<bf />|
+|                 ||                        |                               | was achieved               |
 | Collaboration   ||                        			          				      	      
 |               |A:|Take initiative         |                               |                            |
 |               |B:|Evaluate group dynamcs  |                               |                            |
@@ -55,8 +56,17 @@ Rubric for Modeling and Simulation in Astrophysics
 |               |A:|Discuss issues openly   |                               |                            |
 |               |B:|Be positive but<bf />   |                               |                            |
 |                 || but remain critical    |                               |                            |
+|               |G:|Updates and releases    | No frequent updates           |Freqent updates and release<bf />|
+|                 ||                        |                               | new software versions      |
 |                 ||                        |                               |                            |
 | Finesse         ||                        			          				      	      
+|               |A:|Write readble code<bf />|                               |                            |
+|                 || according to standard  |                               |                            |
+|               |B:|No clutter in souce     |                               |                            |
+|               |C:|Prevent unnecessary<bf />|                              |                            |
+|                 || constructs             |                               |                            |
+|               |D:|Use functions and classes|                              |                            |
+|               |E:|split-off functional<bf />|                             |                            |
+|                 || parts in separate files|                               |                            |
 |                 ||                        |                               |                            |
-				       
-					   
+|                 ||                        |                               |                            |
