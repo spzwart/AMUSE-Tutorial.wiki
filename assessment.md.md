@@ -10,6 +10,8 @@ possible metric.
 
 **The maximum total score for the course is 100 points.**
 
+[Assessment rubic](rubic_SMA.md)
+
 ## Composition of your score
 
 | activity       | score       | minimu requirement |      teams |
