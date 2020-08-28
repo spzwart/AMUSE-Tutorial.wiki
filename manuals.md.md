@@ -12,6 +12,11 @@ Here are some links to resources you might want to read.
  * [Python tutorial](https://books.goalkicker.com/PythonBook/)
  * [Python cheat sheet](https://storage.googleapis.com/molten/lava/2018/09/2f8a438e-beginners-python-cheat-sheet_pcc_all.jpg)
 
+### Coding practices:
+ * [Readability](https://en.wikipedia.org/wiki/Best_coding_practices)
+ * [testing](https://realpython.com/python-testing/)
+ * [validation](https://realpython.com/python-code-quality/)
+
 ### Git:
  * [GitHub manual](https://guides.github.com/)
  * [Git cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf)
