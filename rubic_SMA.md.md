@@ -5,4 +5,3 @@ Rubric for Modeling and Simulation in Astrophysics
 | :---            || :----                  | :---                     | :----                 |
 | Design process  || Establish SMART<bf />  | Requirements are<bf />   |                       |
 |                 || requirement            | incomplete               |                       |
-|                 ||                        |                          |                       |
