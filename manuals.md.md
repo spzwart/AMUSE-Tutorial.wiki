@@ -31,3 +31,7 @@ Here are some links to resources you might want to read.
 ## ALICE supercomputer:
  * [Inauguration](https://www.universiteitleiden.nl/en/research/research-facilities/alice-leiden-computer-cluster)
  * [Documentation](https://wiki.alice.universiteitleiden.nl/index.php?title=About_ALICE)
+
+## SMART:
+ * [Basic instructions](https://www.smartsheet.com/blog/essential-guide-writing-smart-goals)
+ * [Objective helper](https://www.pcpgj.com/wp-content/uploads/2013/01/SMART-Goal-Packet-PCP.pdf)
