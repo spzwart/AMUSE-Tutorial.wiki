@@ -22,3 +22,30 @@ will be your score divided by 11.1.  A score of 61 points will result
 in failing the course.
 
 ## Passing grade is 6.0 or at least 61 points.
+
+The evaluation will be conducted on the basis of the experience of the teachers when working with the teams, and on the presentations and the various reports that are written during this course.
+The presentations include:
+ * Introducing the team
+ * The description of the project
+ * Reporting on progress
+ * The Sprint demo
+ * The Sprint retrospective
+
+The reporting that is done during the course include:
+ * The project proposal (one per team)
+ * The referee report
+ * The response to the referee
+ * The data-management plan (one per team)
+ * The self-evaluation report
+ * The final report (one per team)
+
+Only one project proposal, data management plan and final report have to be submitted per team.
+Each team member will have to write a separate referee report (on another project), 
+one response-to-the referee report and one self-evaluation report.
+
+The eventual deliverables for the course include (one of each per team):
+ * The final project report
+ * An archive with the simulation data
+ * The source code repository
+
+Eventually every student will receive a personal and unique mark.
