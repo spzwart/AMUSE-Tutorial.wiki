@@ -16,6 +16,7 @@ Here are some links to resources you might want to read.
  * [Readability](https://en.wikipedia.org/wiki/Best_coding_practices)
  * [testing](https://realpython.com/python-testing/)
  * [validation](https://realpython.com/python-code-quality/)
+ * [Extreem programming](https://www.agilealliance.org/glossary/xp/)
 
 ### Git:
  * [GitHub manual](https://guides.github.com/)
