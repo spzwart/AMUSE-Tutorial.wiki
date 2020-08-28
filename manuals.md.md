@@ -43,4 +43,4 @@ Here are some links to resources you might want to read.
  * [Objective helper](https://www.pcpgj.com/wp-content/uploads/2013/01/SMART-Goal-Packet-PCP.pdf)
 
 ## Project management:
- * [Aigile project management](https://www.atlassian.com/agile/project-management)
+ * [Agile project management](https://www.atlassian.com/agile/project-management)
