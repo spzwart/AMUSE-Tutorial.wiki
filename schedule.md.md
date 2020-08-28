@@ -16,7 +16,7 @@ Introduction
  * Install AMUSE
  * Familiarize yourself with style guides, git, etc.
  * Read chapter 1 of the AMUSE book
- * get an ALICE account by sending (mail)[helpdesk@alice.leidenuniv.nl].
+ * get an ALICE account by sending (e-mail)[mailto:helpdesk@alice.leidenuniv.nl].
  * Make tutorial: `scalar_units.ipynb`
  * Make tutorial: `particles.ipynb`
  * Study literature 
