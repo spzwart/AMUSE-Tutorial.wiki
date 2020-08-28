@@ -18,9 +18,10 @@ Here are some links to resources you might want to read.
  * [Software validation](https://realpython.com/python-code-quality/)
  * [Extreem programming](https://www.agilealliance.org/glossary/xp/)
 
-### Git:
+### Software repositories:
  * [GitHub manual](https://guides.github.com/)
  * [Git cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf)
+ * [ASCL](https://ascl.net/)
 
 ### AMUSE:
  * [Astrophysical Recipes](https://iopscience.iop.org/book/978-0-7503-1320-9)\
@@ -44,3 +45,11 @@ Here are some links to resources you might want to read.
 
 ## Project management:
  * [Agile project management](https://www.atlassian.com/agile/project-management)
+
+## Data management:
+ * [FigShare](https://figshare.com/account/home)
+
+## Literature:
+ * [ADS](https://ui.adsabs.harvard.edu/)
+ * [ArXiv](https://arxiv.org/)
+ * [Search library](https://catalogue.leidenuniv.nl/primo-explore/jsearch?vid=UBL_V1&lang=en_US)
