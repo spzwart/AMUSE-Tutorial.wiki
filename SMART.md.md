@@ -35,5 +35,5 @@ Each goal should be achievable, and you should be willing to perform the necessa
 On the other hand, a goal should represents substantial progress but remain realistic.
 
 ## Timely 
-Specify **what* needs to be done by **when*. 
+Specify **what** needs to be done by **when**. 
 This creates a sense of urgency, and it makes you accountable for future planning 
