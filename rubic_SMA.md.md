@@ -3,7 +3,7 @@ Rubric for Modeling and Simulation in Astrophysics
 
 | Category        || Objectives             | insufficient (<5.5)           | outstanding (>9)           |
 | :---         |---| :----                  | :---                          | :----                      |
-| Design process  || Establish SMART<bf />  | Requirements are<bf />        |                            |
+| Design process  || Establish SMART<bf />  | Requirements are<bf />        | Fully specified requirements|
 |                 || requirement            | incomplete                    |                            |
 |                 ||                        |                               |                            |
 | Technical<bf /> 										          				      	      
