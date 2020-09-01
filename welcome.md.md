@@ -51,11 +51,11 @@ Now, for September 9 at 11:15 (our first life session):
  * We will be using the test results to assemble the teams.
 
 URL overview:
-(Wiki)[https://github.com/spzwart/AMUSE-Tutorial/wiki]
-GitHun: https://github.com/spzwart/AMUSE-Tutorial
-Slack: Simulation and Modeling in Astrophysics in comp-astro.slack.com
-Zoom: https://sterrewachtleiden.zoom.us/j/6439524591?pwd=YnhGSWY1eFZiRm81Qzd4YlBoUHViZz09
-BS course page: https://brightspace.universiteitleiden.nl/d2l/home/20597
+ * [Wiki](https://github.com/spzwart/AMUSE-Tutorial/wiki)
+ * [GitHub](https://github.com/spzwart/AMUSE-Tutorial)
+ * [Slack](https://app.slack.com/client/T0189E916DV/C018HEM4HE2)
+ * [Zoom](https://sterrewachtleiden.zoom.us/j/6439524591?pwd=YnhGSWY1eFZiRm81Qzd4YlBoUHViZz09)
+ * [BS course page](https://brightspace.universiteitleiden.nl/d2l/home/20597)
 
 All the best and good luck,
 Simon Portegies Zwart
