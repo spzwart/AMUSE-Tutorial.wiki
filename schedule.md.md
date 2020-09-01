@@ -1,7 +1,7 @@
 Lectures and workshops
 -------------------------
 
-### Lectures are on wednesday's from 9 September 11 November:
+### Lectures are on wednesday's from 9 September to 11 November:
  * from 11:15 to 13:00 (discussions)
  * from 14:15 to 17:00 (Sprints)
  
