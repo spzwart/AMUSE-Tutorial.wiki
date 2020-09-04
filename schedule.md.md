@@ -19,13 +19,13 @@ Introduction
  * get an ALICE account by sending [e-mail](mailto:helpdesk@alice.leidenuniv.nl?subject=Account%20ALICE).
  * Make tutorial: `scalar_units.ipynb`
  * Make tutorial: `particles.ipynb`
- * Make tutorial: `Nemesis_and_the_Sun.ipynb`
  * Study literature 
 
 ### 16 September: 
 Gravitational dynamics and assembly teams
  * Read chapter 2: Gravitational Dynamics
  * Present teams (each team should have one git group account)
+ * Make tutorial: `Nemesis_and_the_Sun.ipynb`
  * Make tutorial: `running_an_Nbody_code.ipynb`
  * Make tutorial: `bridged_Nbody_with_Galaxy.ipynb`
  * Setup other management and collaborative tools
