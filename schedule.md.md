@@ -37,7 +37,6 @@ Stellar evolution and define project
  * Read chapter 3: Stellar evolution
  * Make tutorial: `running_stellarevolution.ipynb`
  * Make tutorial: `running_Nbdoy_with_stellar.ipynb`
- * Make tutorial: `running_Nbody_with_collisions.ipynb`
 
 **Hand in Project proposal: Friday 25 September at 24:00 (Amsterdam time)**
 
@@ -45,9 +44,9 @@ Stellar evolution and define project
 Code coupling strategies and project presentation
  * Present project
  * Read chapter 4: Elementary coupling strategies
+ * Make tutorial: `running_Nbody_with_collisions.ipynb`
  * Read chapter 7: Hierarchical coupling strategies
  * Make tutorial: `high_order_bridge.ipynb`
- * Make tutorial: `nested_bridges.ipynb`
 
 ### 7 October:
 Hydrodynamics 
