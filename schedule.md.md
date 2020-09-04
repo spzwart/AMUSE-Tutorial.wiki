@@ -19,6 +19,7 @@ Introduction
  * get an ALICE account by sending [e-mail](mailto:helpdesk@alice.leidenuniv.nl?subject=Account%20ALICE).
  * Make tutorial: `scalar_units.ipynb`
  * Make tutorial: `particles.ipynb`
+ * Make tutodial: `Nemesis_and_the_Sun.ipynb`
  * Study literature 
 
 ### 16 September: 
