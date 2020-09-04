@@ -1,7 +1,7 @@
 Lectures and workshops
 -------------------------
 
-### Lectures are on wednesday's from 9 September to 11 November:
+### Lectures are on Wednesday's from 9 September to 11 November:
  * from 11:15 to 13:00 (discussions)
  * from 14:15 to 17:00 (Sprints)
  
@@ -12,14 +12,14 @@ On 9 September we stop at 16:15.
 ### 9 September:
 Introduction
  * Form teams
- * Setup the infrastrucutre
+ * Setup the infrastructure
  * Install AMUSE
  * Familiarize yourself with style guides, git, etc.
  * Read chapter 1 of the AMUSE book
  * get an ALICE account by sending [e-mail](mailto:helpdesk@alice.leidenuniv.nl?subject=Account%20ALICE).
  * Make tutorial: `scalar_units.ipynb`
  * Make tutorial: `particles.ipynb`
- * Make tutodial: `Nemesis_and_the_Sun.ipynb`
+ * Make tutorial: `Nemesis_and_the_Sun.ipynb`
  * Study literature 
 
 ### 16 September: 
@@ -90,7 +90,7 @@ Radiative transport
 ### 4 November:
  * Process referee report
  * Check the reproducibility of the results
- * Finalize makefile structure
+ * Finalize Makefile structure
  * Finalize source code release 
  * Construct data archive
  * Update possible required simulation data
@@ -101,7 +101,7 @@ Radiative transport
 **Submit final code release: 6 November before 24:00 Amsterdam time**
 
 ### 11 November:
- * Presentations 20 minuts plus 10 minutes disucssion
+ * Presentations 20 minutes plus 10 minutes discussion
 
 **Submit final project report: 13 November before 24:00 Amsterdam time**
 
