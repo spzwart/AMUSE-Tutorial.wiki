@@ -5,11 +5,7 @@ Lectures and workshops
  * from 11:15 to 13:00 (discussions)
  * from 14:15 to 17:00 (Sprints)
  
-On 9 September we stop at 16:15.
-
-### Exam: 18 November 10:15 to 13:00
-
-### 9 September: 13:00 to 15:00 via zoom:
+### 9 September: *13:00 to 15:00 via zoom*:
 Introduction
  * Form teams
  * Setup the infrastructure
