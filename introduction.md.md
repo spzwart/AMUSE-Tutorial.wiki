@@ -28,3 +28,7 @@ Therefore, we have been collecting a number of short tutorials in the form of do
   - Read the SLURM documentation.
   - Read the python style documentation.
   - Setup Anaconda and Jupyter environments.
+
+### Assignments
+ * Make this [Kahoot](https://create.kahoot.it/details/computational-astrophysics-entry-test/dbc89604-17d9-4652-87a3-481fbd057e1f)
+ * Run the following scripts: `scalar_units.ipynb` and `particles.ipynb`.
