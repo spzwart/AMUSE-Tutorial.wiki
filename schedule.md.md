@@ -6,7 +6,7 @@ Lectures and workshops
  * from 14:15 to 17:00 (Sprints)
  
 ### 9 September: *13:00 to 15:00 via zoom*:
-[Introduction](introduction.md)
+#### [Introduction](introduction.md)
  * Form teams
  * Setup the infrastructure
  * Install AMUSE
