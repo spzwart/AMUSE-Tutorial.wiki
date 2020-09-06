@@ -30,5 +30,5 @@ Therefore, we have been collecting a number of short tutorials in the form of do
   - Setup Anaconda and Jupyter environments.
 
 ### Assignments
- * Make this [Kahoot](https://kahoot.it/challenge/0534537?challenge-id=8767c870-8a68-4ac8-a739-529e44234359_1599400847565) pin is 0534537
+ * Make this [Kahoot](https://kahoot.it/challenge/0534537?challenge-id=8767c870-8a68-4ac8-a739-529e44234359_1599400847565) pin is 0534537 use your student number as nickname.
  * Run the following scripts: `scalar_units.ipynb` and `particles.ipynb`.
