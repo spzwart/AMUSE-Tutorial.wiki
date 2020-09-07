@@ -7,7 +7,7 @@ In this course, we will be running simulations. That means that we will need acc
 
 This first week is going to be tough. 
 There will be many basic things to learn. 
-If you already are an expert in slurm, slack, etc. This will be an easy weak.
+If you already are an expert in slurm, slack, etc. This will be an easy week.
 However, chances are that it's the first time you heard of slurm.
 Therefore, we have been collecting a number of short tutorials in the form of documents and cheat-sheets. The latter are most handy to print out, the former you probably want to read and keep at hand.
 

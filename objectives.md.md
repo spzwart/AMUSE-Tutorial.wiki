@@ -31,11 +31,11 @@ pairs. With triples, there is always a third person that cannot easily
 particulate in the programming activity. Triples therefore reflect
 more a team than a pair does.
 
-Three persons also know, they have more brains and more hands to get
+Three persons also know more, they have more brains and more hands to get
 things done. As a consequence, with triples you will be able to
 achieve more than when working alone or in pairs.  The advantage is
 that we can achieve a more rewarding project, with maybe, if we are
-luckily, a real scientific result.
+lucky, a real scientific result.
 
 ## What should we achieve
 

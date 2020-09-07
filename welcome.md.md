@@ -44,7 +44,7 @@ Your final score will reflect your ability to use the simulation
 environment, how to conduct scientific computations, and research in
 general.
 
-Now, for September 9 at 11:15 (our first life session):
+Now, for September 9 at 11:15 (our first live session):
  * We will do an introductory round.
  * Then we will do a little test.
  * Don't worry, you will not fail this test.
