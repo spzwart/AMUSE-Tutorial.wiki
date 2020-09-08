@@ -21,7 +21,7 @@ the score for each category is renomalized to 10 points before
 accumulation to the final score.
 The minimum score is
 than 0 points and the maximum score is 100 points.  Your final score
-will be your score divided by 10.0  A score of 54 points will result
+will be your score divided by 10.  A score of 54 points will result
 in failing the course.
 
 ## Passing grade is 6.0 or at least 55 points.
