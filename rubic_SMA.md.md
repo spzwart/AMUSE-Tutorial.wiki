@@ -66,6 +66,8 @@ Rubic for the assessment of Modeling and Simulation in Astrophysics
 |               |F:|Openness                |Source unavailable             |Source publicly available   |
 |                 ||                        |                               |                            |
 |                 ||                        |                               |                            |
+| Referee report  || report van referee     | bad report                    | good report                |
+| Report          || final report           | bad report                    | good report                |
 | Finesse         ||                        			          				      	      
 |               |A:|Write readable code<bf />|code is obfuscated            |Code is self documented     |
 |                 || according to standard  |                               |                            |
