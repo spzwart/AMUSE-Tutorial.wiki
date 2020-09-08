@@ -13,14 +13,15 @@ possible metric.
 The minimum score to pass is 55 points, which will translate in a 6.0
 as a final score.
 
-You are being evaluated individually on [10 catergoeries](rubic_SMA.md).
+You are being evaluated individually on [10 catergoeries](rubic_SMA.md),
+which each have a number of aspects.
 For each of these aspects (see the [objectives](rubic_SMA.md)) you may receive 0, 1, 2 or 3 points,
 indicating that the work is insufficient (0 points), sufficient (1
-point), good (2 points) or excellent (3 points).on 
-the score for each category is renomalized to 10 points before 
+point), good (2 points) or excellent (3 points). 
+The score for each category is renormalized to 10 points before 
 accumulation to the final score.
 The minimum score is
-than 0 points and the maximum score is 100 points.  Your final score
+then 0 points and the maximum score is 100 points.  Your final score
 will be your score divided by 10.  A score of 54 points will result
 in failing the course.
 
