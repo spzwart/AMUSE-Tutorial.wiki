@@ -16,6 +16,7 @@ Lectures and workshops
  * Make tutorial: `scalar_units.ipynb`
  * Make tutorial: `particles.ipynb`
  * Study literature 
+ * make [kahoot!](https://kahoot.it/challenge/08336494?challenge-id=8767c870-8a68-4ac8-a739-529e44234359_1600095512307) pint code: 08336494
 
 ### 16 September: 
 Gravitational dynamics and assembly teams
