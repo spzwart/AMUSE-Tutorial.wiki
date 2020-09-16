@@ -5,3 +5,4 @@
  * [Requirements](requirements.md)
  * [Assessment](assessment.md)
  * [Documentation and manuals](manuals.md)
+ * [Project inspiration](projects.md)
