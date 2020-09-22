@@ -1,7 +1,7 @@
 10 tips for proposal writing
 ---------
 
-## These are 10 tips from Rob Kennicutt on how to write a winning proposal:
+##These are 10 tips from Rob Kennicutt on how to write a winning proposal:
 
  * Address the big picture. Stress why your science is exciting.
  * Keep it simple. Describe a coherent program with a few key elements. Balance long-term results with short-term results.
