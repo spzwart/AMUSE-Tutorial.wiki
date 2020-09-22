@@ -68,6 +68,7 @@ Here are some links to resources you might want to read.
  * [Nature style for writing scientific papers](https://www.nature.com/articles/nphys724)
  * [how to write a scientific article](https://www.scidev.net/global/publishing/practical-guide/how-do-i-write-a-scientific-paper-.html)
  * [elements of style](https://www.bartleby.com/141/)
+ * [10 tips on how to write a proposal])[proposaltips.md]
 
 
 ## Unsolved problems in astronomy
