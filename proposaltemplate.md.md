@@ -22,7 +22,7 @@ Proposal
  * Who cares about your results?
  * What is your mitigation strategy?
 
-### Resorces
+### Resources
  * Which (or what) computer will you use and why?
  
 ### Literature references
