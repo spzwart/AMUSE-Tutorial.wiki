@@ -36,6 +36,8 @@ Stellar evolution and define project
  * Make tutorial: `running_Nbdoy_with_stellar.ipynb`
 
 **Hand in Project proposal: Friday 25 September at 24:00 (Amsterdam time)**
+submit my sending the URL of the git to Martijn and Simon.
+the git account should have a directory with the name: proposal
 
 ### 30 September:
 Code coupling strategies and project presentation
