@@ -75,17 +75,13 @@ Radiative transport
  * Read chapter 6: Radiative transfer
  * Anticipate on referee report, and make perform reruns
 
-**Submit project report: 25 October before 24:00 Amsterdam time**
-
 ### 28 October:
  * Evaluate sprint
  * Present sprint objectives
  * Final project sprint
  * Remake figures (if necessary)
 
-**Submit referee report: 30 October before 24:00 Amsterdam time**
-
-**Referee reports will be re-distributed before 4 November**
+**Submit project report: 1 November before 24:00 Amsterdam time**
 
 ### 4 November:
  * Process referee report
@@ -95,6 +91,10 @@ Radiative transport
  * Construct data archive
  * Update possible required simulation data
  * Generate meta-data archive
+
+**Submit referee report: 8 November before 24:00 Amsterdam time**
+
+**Referee reports will be re-distributed before 11 November**
 
 ### 11 November:
  * Teacher and TA available but no lecture and celebrate St. Maarten.
