@@ -66,7 +66,6 @@ Hydrodynamics
 
 ### 21 October:
 Radiative transport
- * Referee report of other teams
  * Evaluate progress and identify bottlenecks
  * Analyze simulation results
  * Prepare final calculations to be performed
