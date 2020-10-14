@@ -97,13 +97,14 @@ Radiative transport
  * Generate meta-data archive
 
 ### 11 November:
-
-**Submit final data release: 13 November before 24:00 Amsterdam time**
-
-**Submit final code release: 13 November before 24:00 Amsterdam time**
+ * Teacher and TA available but no lecture.
 
 ### 18 November:
  * Presentations 20 minutes plus 10 minutes discussion
 
-**Submit final project report: 27 November before 24:00 Amsterdam time**
+**Submit final data release: 13 December before 24:00 Amsterdam time**
+
+**Submit final code release: 13 December before 24:00 Amsterdam time**
+
+**Submit final project report: 13 December before 24:00 Amsterdam time**
 
