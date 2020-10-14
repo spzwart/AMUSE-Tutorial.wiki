@@ -97,7 +97,7 @@ Radiative transport
  * Generate meta-data archive
 
 ### 11 November:
- * Teacher and TA available but no lecture.
+ * Teacher and TA available but no lecture and celebrate St. Maarten.
 
 ### 18 November:
  * Presentations 20 minutes plus 10 minutes discussion
