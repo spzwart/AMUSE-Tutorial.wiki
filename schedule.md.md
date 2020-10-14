@@ -44,46 +44,47 @@ Code coupling strategies and project presentation
  * Present project
  * Read chapter 4: Elementary coupling strategies
  * Make tutorial: `running_Nbody_with_collisions.ipynb`
- * Read chapter 7: Hierarchical coupling strategies
  * Make tutorial: `high_order_bridge.ipynb`
 
 ### 7 October:
-Hydrodynamics 
+Hierarchical coupling strategies: Bridge
  * Present sprint objectives
  * First project sprint
- * Read chapter 5: Hydrodynamics
+ * Read chapter 7: Hierarchical coupling strategies
  * Make tutorial: `running_hydrodynamics.ipynb`
  * Make tutorial: `bridge_gravity_with_hydro.ipynb`
 
 ### 14 October:
-Radiative transport
+Hydrodynamics 
  * Evaluate sprint
  * Present sprint objectives
  * Second project sprint
- * Read chapter 6: Radiative transfer
+ * Read chapter 5: Hydrodynamics
  * Make tutorial: `running_radiative_transport.ipynb`
  * Make tutorial: `hierachical_bridges.ipynb`
 
-**Submit project report: 16 October before 24:00 Amsterdam time**
-
 ### 21 October:
+Radiative transport
  * Referee report of other teams
  * Evaluate progress and identify bottlenecks
- * Analyse simulation results
+ * Analyze simulation results
  * Prepare final calculations to be performed
  * Finalize report
  * Write referee report
+ * Read chapter 6: Radiative transfer
  * Anticipate on referee report, and make perform reruns
 
-**Submit referee report: 23 October before 24:00 Amsterdam time**
-
-**Referee reports will be re-distributed before 4 November**
+**Submit project report: 25 October before 24:00 Amsterdam time**
 
 ### 28 October:
  * Evaluate sprint
  * Present sprint objectives
  * Final project sprint
  * Remake figures (if necessary)
+
+**Submit referee report: 30 October before 24:00 Amsterdam time**
+
+**Referee reports will be re-distributed before 4 November**
 
 ### 4 November:
  * Process referee report
@@ -94,14 +95,14 @@ Radiative transport
  * Update possible required simulation data
  * Generate meta-data archive
 
-**Submit final data release: 6 November before 24:00 Amsterdam time**
-
-**Submit final code release: 6 November before 24:00 Amsterdam time**
-
 ### 11 November:
- * Presentations 20 minutes plus 10 minutes discussion
 
-**Submit final project report: 13 November before 24:00 Amsterdam time**
+**Submit final data release: 13 November before 24:00 Amsterdam time**
+
+**Submit final code release: 13 November before 24:00 Amsterdam time**
 
 ### 18 November:
- * Post project evaluations
+ * Presentations 20 minutes plus 10 minutes discussion
+
+**Submit final project report: 27 November before 24:00 Amsterdam time**
+
