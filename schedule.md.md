@@ -97,8 +97,10 @@ Radiative transport
  * Construct data archive
  * Finalize Makefile structure
  * Teacher and TA available but no lecture and celebrate St. Maarten.
+ * Groep D presentation
 
 ### 18 November:
+ * Groep A-C+E presentations
  * Presentations 20 minutes plus 10 minutes discussion
 
 **Submit final data release: 13 December before 24:00 Amsterdam time**
