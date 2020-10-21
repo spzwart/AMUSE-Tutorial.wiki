@@ -24,6 +24,7 @@ Here are some links to resources you might want to read.
 
 ### Software repositories:
  * [GitHub manual](https://guides.github.com/)
+ * [GitHub Atlassian manual](https://www.atlassian.com/git/tutorials/learn-git-with-bitbucket-cloud)
  * [Git cheat sheet](https://education.github.com/git-cheat-sheet-education.pdf)
  * [ASCL](https://ascl.net/)
 
