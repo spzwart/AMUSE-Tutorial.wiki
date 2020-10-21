@@ -65,29 +65,23 @@ Hydrodynamics
  * Make tutorial: `hierachical_bridges.ipynb`
 
 ### 21 October:
-Radiative transport
  * Evaluate progress and identify bottlenecks
- * Analyze simulation results
+ * run simulations and analyse results
  * Prepare final calculations to be performed
- * Finalize report
- * Write referee report
- * Read chapter 6: Radiative transfer
- * Anticipate on referee report, and make perform reruns
 
 ### 28 October:
+Radiative transport
+ * Read chapter 6: Radiative transfer
  * Evaluate sprint
  * Present sprint objectives
  * Final project sprint
+ * Finalize report
  * Remake figures (if necessary)
 
 **Submit project report: 1 November before 24:00 Amsterdam time**
 
 ### 4 November:
  * Process referee report
- * Check the reproducibility of the results
- * Finalize Makefile structure
- * Finalize source code release 
- * Construct data archive
  * Update possible required simulation data
  * Generate meta-data archive
 
@@ -95,7 +89,13 @@ Radiative transport
 
 **Referee reports will be re-distributed before 11 November**
 
-### 11 November:
+### 11 November: 
+ * Write referee report
+ * Check the reproducibility of the results
+ * Finalize source code release 
+ * Finalize Makefile structure
+ * Construct data archive
+ * Finalize Makefile structure
  * Teacher and TA available but no lecture and celebrate St. Maarten.
 
 ### 18 November:
