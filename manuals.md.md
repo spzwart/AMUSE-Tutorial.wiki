@@ -75,6 +75,9 @@ Here are some links to resources you might want to read.
 ## Physics tutorials
  * [Radiative transfer](https://webspace.science.uu.nl/~rutte101/rrweb/rjr-edu/coursenotes/rutten_rtsa_notes_2003.pdf)
 
+## How to work in a virtual team
+ * [Virtual team engagement rules](https://hbr.org/2013/06/making-virtual-teams-work-ten)
+
 ## Unsolved problems in astronomy
  * [list of unsolved problems](https://en.wikipedia.org/wiki/Category:Unsolved_problems_in_astronomy)
  * [unsolved problems in physics](https://www.wikiwand.com/en/List_of_unsolved_problems_in_physics)
