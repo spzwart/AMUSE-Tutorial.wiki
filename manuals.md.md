@@ -16,6 +16,10 @@ Here are some links to resources you might want to read.
  * [Anaconda cheat cheet](https://docs.conda.io/projects/conda/en/4.6.0/_downloads/52a95608c49671267e40c689e0bc00ca/conda-cheatsheet.pdf)
  * [PyCharm](https://www.jetbrains.com/pycharm/)
 
+### Virtual extreme programming tools:
+ * [CodeBunk](https://codebunk.com/)
+ * [CodeShare](https://codeshare.io/)
+
 ### Coding practices and software development:
  * [Readability](https://en.wikipedia.org/wiki/Best_coding_practices)
  * [Code testing](https://realpython.com/python-testing/)
