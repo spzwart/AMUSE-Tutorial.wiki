@@ -56,6 +56,7 @@ Here are some links to resources you might want to read.
 
 ## How to work in a virtual team
  * [Virtual team engagement rules](https://hbr.org/2013/06/making-virtual-teams-work-ten)
+ * [practical guide for electronic collaboration](https://www.brown.edu/academics/education-alliance/sites/brown.edu.academics.education-alliance/files/publications/elec-collab.pdf)
 
 ## Data and data management:
  * [FigShare](https://figshare.com/account/home)
