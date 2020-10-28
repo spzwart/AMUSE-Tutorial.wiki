@@ -54,6 +54,9 @@ Here are some links to resources you might want to read.
  * [YouTrack collaborative tool](https://www.jetbrains.com/youtrack/?gclid=EAIaIQobChMIiInFwYm-6wIVjaZ3Ch1ukwFGEAAYASAAEgLgtPD_BwE)
  * [free SCRUM tool](http://scrumblr.ca/)
 
+## How to work in a virtual team
+ * [Virtual team engagement rules](https://hbr.org/2013/06/making-virtual-teams-work-ten)
+
 ## Data and data management:
  * [FigShare](https://figshare.com/account/home)
  * [Guidelines for data and metadata](https://dans.knaw.nl/en)
@@ -74,9 +77,6 @@ Here are some links to resources you might want to read.
 
 ## Physics tutorials
  * [Radiative transfer](https://webspace.science.uu.nl/~rutte101/rrweb/rjr-edu/coursenotes/rutten_rtsa_notes_2003.pdf)
-
-## How to work in a virtual team
- * [Virtual team engagement rules](https://hbr.org/2013/06/making-virtual-teams-work-ten)
 
 ## Unsolved problems in astronomy
  * [list of unsolved problems](https://en.wikipedia.org/wiki/Category:Unsolved_problems_in_astronomy)
