@@ -79,6 +79,7 @@ Here are some links to resources you might want to read.
  * [elements of style](https://www.bartleby.com/141/)
  * [10 tips on how to write a proposal](proposaltips.md)
  * [proposal template](proposaltemplate.md)
+ * [writing a referee report](https://www.nature.com/nature/for-referees/how-to-write-a-report)
 
 ## Physics tutorials
  * [Radiative transfer](https://webspace.science.uu.nl/~rutte101/rrweb/rjr-edu/coursenotes/rutten_rtsa_notes_2003.pdf)
