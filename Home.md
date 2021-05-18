@@ -9,7 +9,7 @@
 In this course you will learn how to perform research with existing computational tools and 
 simulation codes. This will be done using the AMUSE software. Students, in small groups, will work on various 
 projects and presentation their work.
-https://github.com/spzwart/AMUSE-Tutorial.wiki.git
+
 ### Lectures are on wednesday's from 9 September 11 November:
  * from 11:15 to 13:00
  * from 14:15 to 17:00
