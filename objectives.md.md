@@ -3,7 +3,7 @@ Objectives
 
 Welcome to the course on Simulation and Modeling in Astrophysics.  You
 will be working together and in collaboration with the teacher and the
-assistant in order to perform a small research project on
+assistants to perform a small research project on
 computational astrophysics. 
 
 You will be using the Astronomical Multi-purpose Software Environment,
@@ -37,7 +37,7 @@ achieve more than when working alone or in pairs.  The advantage is
 that we can achieve a more rewarding project, with maybe, if we are
 lucky, a real scientific result.
 
-## What should we achieve
+## What should you achieve
 
 It is the intention to perform a small actual research project, in
 which we experience the entire process from the development of the
