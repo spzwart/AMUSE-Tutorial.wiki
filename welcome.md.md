@@ -42,8 +42,9 @@ general.
 Our first life session is on September 8 at 11:15 room HL411
 
  * We will do an introductory round.
- * Then we will do a little test (Don't panic: you cannot fail)
- * We use the test results to assemble teams, and judge your initial expertise
+ * Then we will do a little test (Don't panic: you cannot fail).
+ * We use the test results to judge your initial expertise.
+ * The lectures are not recorded, because there is no recording device in the lecture room.
 
 URL overview:
  * [Wiki](https://github.com/spzwart/AMUSE-Tutorial/wiki)
