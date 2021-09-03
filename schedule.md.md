@@ -5,8 +5,9 @@ Lectures and workshops
  * from 11:15 to 13:00 (discussions)
  * from 14:15 to 17:00 (Sprints)
  
-### 8 September: *14:15 to 17:00 in HL411*:
+### 8 September: 
 #### [Introduction](introduction.md)
+ * Introduction to AMUSE, and git
  * Setup the infrastructure
  * Install AMUSE
  * Familiarize yourself with style guides, git, etc.
@@ -35,10 +36,6 @@ Stellar evolution and define project
  * Make tutorial: `running_stellarevolution.ipynb`
  * Make tutorial: `running_Nbdoy_with_stellar.ipynb`
 
-**Hand in Project proposal: Friday 25 September at 24:00 (Amsterdam time)**
-submit my sending the URL of the git to Martijn and Simon.
-the git account should have a directory with the name: proposal
-
 ### 29 September:
 Code coupling strategies and project presentation
  * Present project
@@ -65,7 +62,7 @@ Hydrodynamics
 
 ### 20 October:
  * Evaluate progress and identify bottlenecks
- * run simulations and analyse results
+ * run simulations and analyze results
  * Prepare final calculations to be performed
 
 ### 27 October:
@@ -77,34 +74,27 @@ Radiative transport
  * Finalize report
  * Remake figures (if necessary)
 
-**Submit project report: 1 November before 24:00 Amsterdam time**
+**Submit preliminary project report: 1 November before 24:00 Amsterdam time**
 
 ### 3 November:
  * Process referee report
  * Update possible required simulation data
  * Generate meta-data archive
 
-**Submit referee report: 8 November before 24:00 Amsterdam time**
-
-**Referee reports will be re-distributed before 11 November**
-
-### 11 November: 
+### 10 November: 
  * Write referee report
  * Check the reproducibility of the results
  * Finalize source code release 
  * Finalize Makefile structure
  * Construct data archive
  * Finalize Makefile structure
- * Teacher and TA available but no lecture and celebrate St. Maarten.
- * Groep D presentation
 
-### 18 November:
- * Groep A-C+E presentations
+### 15 December:
  * Presentations 20 minutes plus 10 minutes discussion
 
-**Submit final data release: 13 December before 24:00 Amsterdam time**
+**Submit final data release: 22 December before 24:00 Amsterdam time**
 
-**Submit final code release: 13 December before 24:00 Amsterdam time**
+**Submit final code release: 22 December before 24:00 Amsterdam time**
 
-**Submit final project report: 13 December before 24:00 Amsterdam time**
+**Submit final project report: 22 December before 24:00 Amsterdam time**
 
