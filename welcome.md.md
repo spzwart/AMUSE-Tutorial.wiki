@@ -2,31 +2,31 @@ Dear Student,
 
 Welcome at the course on Simulation and Modeling in Astrophysics.
 
-Last years this course was given electronically.  This year we are
-more fortunate, and have life lectures.  The changes to the course,
+Last years this course was given electronically. This year we are more
+fortunate, and have life lectures. The changes to the course,
 introduced in 2020, however, were well received by the students, and
 we decided to keep the good aspects, while abandoning the less well
 recieved parts.
 
  * There will 1 lecture in the morning and work on projects in the afternoon.
- * You will work in small teams of three.
+ * You will work in teams of three.
  * You will be working on a self-defined computational astrophysics project.
  * The environment used in these projects is AMUSE.
 
 To support the educational material there is a wiki with documentation
-about the course and a git page with educational material.  Then, of
+about the course and a git page with educational material. Then, of
 course, there is the book (Astrophysical Recipes).
 
-There are tutorials available in the form of Python notebooks.  Apart
+There are tutorials available in the form of Python notebooks. Apart
 from communicating via Brighspace, we will be using git, slack and
-email.  Please, join the slack channel on Simulation and Modeling in
+email. Please, join the slack channel on Simulation and Modeling in
 Astrophysics.
 
-The University wants us to use Brightspace.  However, in earlier
+The University wants us to use Brightspace. However, in earlier
 courses, we have been using slack, git and the wiki very
 effectively. We will be using the same means of communication this
-year.  If you are unfamiliar with any of these, make sure that you
-know how they work before you start the course.
+year. If you are unfamiliar with any of these, make sure that you know
+how they work before you start the course.
 
 All further information is available at the wiki.
 
@@ -39,7 +39,8 @@ Your final score will reflect your ability to use the simulation
 environment, how to conduct scientific computations, and research in
 general.
 
-Now, for September 8 at 11:15 (our first live session):
+Our first life session is on September 8 at 11:15 room HL411
+
  * We will do an introductory round.
  * Then we will do a little test (Don't panic: you cannot fail)
  * We use the test results to assemble teams, and judge your initial expertise
@@ -49,13 +50,9 @@ URL overview:
  * [Notebooks](https://github.com/amusecode/Tutorial)
  * [Slack](https://app.slack.com/client/T0189E916DV/C018HEM4HE2)
  * [Zoom](https://sterrewachtleiden.zoom.us/j/6439524591?pwd=YnhGSWY1eFZiRm81Qzd4YlBoUHViZz09)
- * [BS course page](https://brightspace.universiteitleiden.nl/d2l/home/20597)
+ * [BS course page](https://brightspace.universiteitleiden.nl/d2l/home/38662)
+ * [git](https://github.com/spzwart/SMA-Lecture-Notes/wiki/Welcome)
 
 Good luck,
 
 Simon Portegies Zwart
-
-
-
-
-
