@@ -48,9 +48,9 @@ Our first life session is on September 8 at 11:15, room HL411
 URL overview:
  * [Wiki](https://github.com/spzwart/AMUSE-Tutorial/wiki)
  * [Notebooks](https://github.com/amusecode/Tutorial)
- * [Slack](https://app.slack.com/client/T0189E916DV/C018HEM4HE2)
+ * [Slack](https://join.slack.com/t/slack-owe7725/shared_invite/zt-vek0nfdt-O3Fq_AVA8U5K3hKsogFxcw)
  * [Zoom](https://sterrewachtleiden.zoom.us/j/6439524591?pwd=YnhGSWY1eFZiRm81Qzd4YlBoUHViZz09)
- * [BS course page](https://brightspace.universiteitleiden.nl/d2l/home/38662)
+ * [BS course page](https://brightspace.universiteitleiden.nl/d2l/home/95328)
  * [git](https://github.com/spzwart/SMA-Lecture-Notes/wiki/Welcome)
 
 Good luck,
