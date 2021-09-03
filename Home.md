@@ -19,4 +19,5 @@ projects and presentation their work.
  * from 11:15 to 13:00 (lectures)
  * from 14:15 to 17:00 (practical)
  
-### Final evaluation: Report and Presentations (to be determined)
+### Final evaluation: Report and Presentations
+ * 15 December
