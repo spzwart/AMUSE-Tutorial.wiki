@@ -1,13 +1,12 @@
 Lectures and workshops
 -------------------------
 
-### Lectures are on Wednesday's from 9 September to 11 November:
+### Lectures are on Wednesday's from 8 September to 11 November:
  * from 11:15 to 13:00 (discussions)
  * from 14:15 to 17:00 (Sprints)
  
-### 9 September: *13:00 to 14:00 via zoom*:
+### 8 September: *14:15 to 17:00 in HL411*:
 #### [Introduction](introduction.md)
- * Form teams
  * Setup the infrastructure
  * Install AMUSE
  * Familiarize yourself with style guides, git, etc.
@@ -16,9 +15,9 @@ Lectures and workshops
  * Make tutorial: `scalar_units.ipynb`
  * Make tutorial: `particles.ipynb`
  * Study literature 
- * make [kahoot!](https://kahoot.it/challenge/08336494?challenge-id=8767c870-8a68-4ac8-a739-529e44234359_1600095512307) pint code: 08336494
+ * make [kahoot!](https://kahoot.it/challenge/05866948?challenge-id=8767c870-8a68-4ac8-a739-529e44234359_1630675393607) pint code: 05866948
 
-### 16 September: 
+### 15 September: 
 Gravitational dynamics and assembly teams
  * Read chapter 2: Gravitational Dynamics
  * Tutorial on *git*
@@ -30,7 +29,7 @@ Gravitational dynamics and assembly teams
  * Set up ALICE account
  * Study literature 
 
-### 23 September:
+### 22 September:
 Stellar evolution and define project
  * Read chapter 3: Stellar evolution
  * Make tutorial: `running_stellarevolution.ipynb`
@@ -40,14 +39,14 @@ Stellar evolution and define project
 submit my sending the URL of the git to Martijn and Simon.
 the git account should have a directory with the name: proposal
 
-### 30 September:
+### 29 September:
 Code coupling strategies and project presentation
  * Present project
  * Read chapter 4: Elementary coupling strategies
  * Make tutorial: `running_Nbody_with_collisions.ipynb`
  * Make tutorial: `high_order_bridge.ipynb`
 
-### 7 October:
+### 6 October:
 Hierarchical coupling strategies: Bridge
  * Present sprint objectives
  * First project sprint
@@ -55,7 +54,7 @@ Hierarchical coupling strategies: Bridge
  * Make tutorial: `running_hydrodynamics.ipynb`
  * Make tutorial: `bridge_gravity_with_hydro.ipynb`
 
-### 14 October:
+### 13 October:
 Hydrodynamics 
  * Evaluate sprint
  * Present sprint objectives
@@ -64,12 +63,12 @@ Hydrodynamics
  * Make tutorial: `running_radiative_transport.ipynb`
  * Make tutorial: `hierachical_bridges.ipynb`
 
-### 21 October:
+### 20 October:
  * Evaluate progress and identify bottlenecks
  * run simulations and analyse results
  * Prepare final calculations to be performed
 
-### 28 October:
+### 27 October:
 Radiative transport
  * Read chapter 6: Radiative transfer
  * Evaluate sprint
@@ -80,7 +79,7 @@ Radiative transport
 
 **Submit project report: 1 November before 24:00 Amsterdam time**
 
-### 4 November:
+### 3 November:
  * Process referee report
  * Update possible required simulation data
  * Generate meta-data archive
