@@ -7,7 +7,8 @@ Lectures and workshops
  
 ### 8 September: 
 #### [Introduction](introduction.md)
- * Introduction to AMUSE, and git
+ * Introduction to AMUSE
+ * Introduction to git
  * Setup the infrastructure
  * Install AMUSE
  * Familiarize yourself with style guides, git, etc.
