@@ -8,7 +8,7 @@ Lectures and workshops
 ### 8 September: 
 #### [Introduction](introduction.md)
  * Introduction to AMUSE
- * Introduction to git
+ * Introduction to *git*
  * Setup the infrastructure
  * Install AMUSE
  * Familiarize yourself with style guides, git, etc.
@@ -21,7 +21,6 @@ Lectures and workshops
 ### 15 September: 
 Gravitational dynamics and assembly teams
  * Read chapter 2: Gravitational Dynamics
- * Tutorial on *git*
  * Present teams (each team should have one git group account)
  * Make tutorial: `Nemesis_and_the_Sun.ipynb`
  * Make tutorial: `running_an_Nbody_code.ipynb`
