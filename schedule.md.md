@@ -16,8 +16,7 @@ Lectures and workshops
  * get an ALICE account by sending [e-mail](mailto:helpdesk@alice.leidenuniv.nl?subject=Account%20ALICE).
  * Make tutorial: `scalar_units.ipynb`
  * Make tutorial: `particles.ipynb`
- * Study literature 
- * make [kahoot!](https://kahoot.it/challenge/05866948?challenge-id=8767c870-8a68-4ac8-a739-529e44234359_1630675393607) pint code: 05866948
+ * make [kahoot!](﻿https://kahoot.it/challenge/08785121?challenge-id=e098d3f8-3f6b-4480-9486-f3892f0de7cb_1630933837723) pint code: 08785121
 
 ### 15 September: 
 Gravitational dynamics and assembly teams
