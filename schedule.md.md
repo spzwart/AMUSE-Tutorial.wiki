@@ -39,6 +39,7 @@ Stellar evolution and define project
 
 ### 29 September:
 Code coupling strategies and project presentation
+ * Define project
  * Read chapter 4: Elementary coupling strategies
  * Make tutorial: `running_Nbody_with_collisions.ipynb`
  * Make tutorial: `high_order_bridge.ipynb`
