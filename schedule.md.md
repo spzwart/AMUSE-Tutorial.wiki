@@ -31,20 +31,21 @@ Gravitational dynamics and assembly teams
 
 ### 22 September:
 Stellar evolution and define project
+ * Assemble teams
+ * Discuss project
  * Read chapter 3: Stellar evolution
  * Make tutorial: `running_stellarevolution.ipynb`
  * Make tutorial: `running_Nbdoy_with_stellar.ipynb`
 
 ### 29 September:
 Code coupling strategies and project presentation
- * Present project
  * Read chapter 4: Elementary coupling strategies
  * Make tutorial: `running_Nbody_with_collisions.ipynb`
  * Make tutorial: `high_order_bridge.ipynb`
 
 ### 6 October:
 Hierarchical coupling strategies: Bridge
- * Present sprint objectives
+ * Present projects
  * First project sprint
  * Read chapter 7: Hierarchical coupling strategies
  * Make tutorial: `running_hydrodynamics.ipynb`
