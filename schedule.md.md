@@ -16,7 +16,7 @@ Lectures and workshops
  * get an ALICE account by sending [e-mail](mailto:helpdesk@alice.leidenuniv.nl?subject=Account%20ALICE).
  * Make tutorial: `scalar_units.ipynb`
  * Make tutorial: `particles.ipynb`
- * make [kahoot](﻿https://kahoot.it/challenge/08785121?challenge-id=e098d3f8-3f6b-4480-9486-f3892f0de7cb_1630933837723) pin code: 08785121
+ * make [test](﻿https://kahoot.it/challenge/08785121?challenge-id=e098d3f8-3f6b-4480-9486-f3892f0de7cb_1630933837723) pin code: 08785121
  * make it [here](https://kahoot.it/challenge/02120498?challenge-id=e098d3f8-3f6b-4480-9486-f3892f0de7cb_1631021046128) pin code:02120498
  * make [this one](https://kahoot.it/challenge/05462047?challenge-id=e098d3f8-3f6b-4480-9486-f3892f0de7cb_1631021163156) pin code: 05462047
 
