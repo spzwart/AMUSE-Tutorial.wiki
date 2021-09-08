@@ -3,7 +3,7 @@ Lectures and workshops
 
 ### Lectures are on Wednesday's from 8 September to 11 November:
  * from 11:15 to 13:00 (discussions)
- * from 14:15 to 17:00 (Sprints)
+ * from 14:15 to 16:00 (Sprints)
  
 ### 8 September: 
 #### [Introduction](introduction.md)
