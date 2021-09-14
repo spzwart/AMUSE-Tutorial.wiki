@@ -25,7 +25,6 @@ Gravitational dynamics and assembly teams
  * Present teams (each team should have one git group account)
  * Make tutorial: `Nemesis_and_the_Sun.ipynb`
  * Make tutorial: `running_an_Nbody_code.ipynb`
- * Make tutorial: `bridged_Nbody_with_Galaxy.ipynb`
  * Setup other management and collaborative tools
  * Set up ALICE account
  * Study literature 
@@ -43,7 +42,7 @@ Code coupling strategies and project presentation
  * Define project
  * Read chapter 4: Elementary coupling strategies
  * Make tutorial: `running_Nbody_with_collisions.ipynb`
- * Make tutorial: `high_order_bridge.ipynb`
+ * Make tutorial: `bridged_Nbody_with_Galaxy.ipynb`
 
 ### 6 October:
 Hierarchical coupling strategies: Bridge
@@ -51,7 +50,8 @@ Hierarchical coupling strategies: Bridge
  * First project sprint
  * Read chapter 7: Hierarchical coupling strategies
  * Make tutorial: `running_hydrodynamics.ipynb`
- * Make tutorial: `bridge_gravity_with_hydro.ipynb`
+ * Make tutorial: `high_order_bridge.ipynb`
+ * Make tutorial: `hierachical_bridges.ipynb`
 
 ### 13 October:
 Hydrodynamics 
@@ -60,7 +60,7 @@ Hydrodynamics
  * Second project sprint
  * Read chapter 5: Hydrodynamics
  * Make tutorial: `running_radiative_transport.ipynb`
- * Make tutorial: `hierachical_bridges.ipynb`
+ * Make tutorial: `bridge_gravity_with_hydro.ipynb`
 
 ### 20 October:
  * Evaluate progress and identify bottlenecks
