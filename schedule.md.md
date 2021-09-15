@@ -27,7 +27,8 @@ Gravitational dynamics and assembly teams
  * Make tutorial: `running_an_Nbody_code.ipynb`
  * Setup other management and collaborative tools
  * Set up ALICE account
- * Study literature 
+ * Study literature: find a paper with a numerical result you consider reproducing
+ * report on top500 supercomputer energy usage
 
 ### 22 September:
 Stellar evolution and define project
