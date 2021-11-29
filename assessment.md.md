@@ -25,10 +25,10 @@ Requirements for each of these ingredients:
  * A more extensive written report (delivered in the form of a pdf file) should be presented. The report should not contain the source code (which is in the python notebook and on the git repository), but should contain an:
      - Introduction with a motivation for the selected topic
      - Assumptions with a description and motivation for the various ingredients and their coupling (should include a flow-chart and doodle of the astrophysical setup)
-  - Choice of model parameters and initial conditions (with a doodle of the initial parameter space)
-  - Results (at least two figures showing results).
-  - Discussion (should contain a discussion on the caveats and future prospects).
-  - Conclusions (if any).
+     - Choice of model parameters and initial conditions (with a doodle of the initial parameter space)
+     - Results (at least two figures showing results).
+     - Discussion (should contain a discussion on the caveats and future prospects).
+     - Conclusions (if any).
 
 The report should be no longer than 12 pages and delivered as a pdf file.
 
