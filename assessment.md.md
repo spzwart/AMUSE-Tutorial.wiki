@@ -13,38 +13,32 @@ possible metric.
 The minimum score to pass is 55 points, which will translate to a 6.0
 as a final score.
 
-You are being evaluated individually on [10 catergoeries](rubic_SMA.md),
-which each have several aspects.
-For each of these aspects (see the [objectives](rubic_SMA.md)) you may receive 0, 1, 2 or 3 points,
-indicating that the work is insufficient (0 points), sufficient (1
-point), good (2 points), or excellent (3 points). 
-The score for each category is renormalized to 10 points before 
-accumulation to the final score.
-The minimum score is
-then 0 points, and the maximum score is 100 points.  Your final score
+As deliverables for the course, we expect you to
+ * Participate actively in class
+ * Present with your team the results of your project 
+ * write a python notebook with your project's main working source.
+ * write a more extensive project report.
+
+Requirements for each of these ingredients:
+ * Presentation. On December 15 you and your team will present your results in a 15 min classroom presentation. Note that the other teams will also present their work, and your participation (by asking questions, and joining the discussion) during this session is important for your final score.
+ * Together with your team, you will deliver a python notebook with the main operational code with documentation, test results, and figures. The notebook should be useable as a future reference. Documentation within the notebook should be crisp and clear. Note that the notebook should run in a finite amount of time, and produce interpretable figures.
+ * A more extensive written report (delivered in the form of a pdf file) should be presented. The report should not contain he source code (which is in the python notebook and on the git repository), but should contain an 
+  - Introduction with a motivation for the selected topic
+  - Assumptions with a description and motivation for the various ingredients and their coupling (should include a flow-chart and doodle of the astrophysical setup)
+  - Choice of model parameters and initial conditions (with a doodle of the initial parameter space)
+  - results (at least two figures showing results).
+  - discussion (should contain a discussion on the caveats and future prospects).
+  - conclusions (if any).
+
+The report should be no longer than 12 pages and delivered as a pdf file.
+
+For more details on the evaluation of your work, please refer to the [10 catergoeries](rubic_SMA.md),
+
+The minimum score for this course is 0 points, and the maximum score is 100 points.  Your final score
 will be your score divided by 10.  A score of 54 points will result
 in failing the course.
 
 ## Passing grade is 6.0 or at least 55 points.
 
-The evaluation will be conducted based on the experience of the teachers when working with the teams, and on the presentations and the various reports that are written during this course.
-The presentations include:
- * Introducing the team
- * The description of the project
- * Reporting on progress
+The score you receive is a team effort. In principle, each team member receives the same score. This is not always fair, as team members may put different efforts into the project. If you are a team member where the range in expertise or dedication is large, please talk to the teacher, and we'll see what we can do.
 
-The reporting that is done during the course include:
- * The data-management plan (one per team)
- * The self-evaluation report
- * Progress final report (one per team)
-
-Only one project proposal, data management plan, final report, and python notebook have to be submitted per team.
-Every individual person writes a self-evaluation report.
-
-The eventual deliverables for the course include (one of each per team):
- * The final project report
- * An archive with the simulation data
- * The source code repository (git)
- * Python notebook with documentation summarizing the project
-
-Eventually, every student will receive a personal and unique mark.
