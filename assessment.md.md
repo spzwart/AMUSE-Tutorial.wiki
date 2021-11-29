@@ -23,8 +23,8 @@ Requirements for each of these ingredients:
  * Presentation. On December 15 you and your team will present your results in a 15 min classroom presentation. Note that the other teams will also present their work, and your participation (by asking questions, and joining the discussion) during this session is important for your final score.
  * Together with your team, you will deliver a python notebook with the main operational code with documentation, test results, and figures. The notebook should be useable as a future reference. Documentation within the notebook should be crisp and clear. Note that the notebook should run in a finite amount of time, and produce interpretable figures.
  * A more extensive written report (delivered in the form of a pdf file) should be presented. The report should not contain the source code (which is in the python notebook and on the git repository), but should contain an:
-  - Introduction with a motivation for the selected topic
-  - Assumptions with a description and motivation for the various ingredients and their coupling (should include a flow-chart and doodle of the astrophysical setup)
+     - Introduction with a motivation for the selected topic
+     - Assumptions with a description and motivation for the various ingredients and their coupling (should include a flow-chart and doodle of the astrophysical setup)
   - Choice of model parameters and initial conditions (with a doodle of the initial parameter space)
   - Results (at least two figures showing results).
   - Discussion (should contain a discussion on the caveats and future prospects).
