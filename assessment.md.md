@@ -22,17 +22,17 @@ As deliverables for the course, we expect you to
 Requirements for each of these ingredients:
  * Presentation. On December 15 you and your team will present your results in a 15 min classroom presentation. Note that the other teams will also present their work, and your participation (by asking questions, and joining the discussion) during this session is important for your final score.
  * Together with your team, you will deliver a python notebook with the main operational code with documentation, test results, and figures. The notebook should be useable as a future reference. Documentation within the notebook should be crisp and clear. Note that the notebook should run in a finite amount of time, and produce interpretable figures.
- * A more extensive written report (delivered in the form of a pdf file) should be presented. The report should not contain he source code (which is in the python notebook and on the git repository), but should contain an 
+ * A more extensive written report (delivered in the form of a pdf file) should be presented. The report should not contain the source code (which is in the python notebook and on the git repository), but should contain an:
   - Introduction with a motivation for the selected topic
   - Assumptions with a description and motivation for the various ingredients and their coupling (should include a flow-chart and doodle of the astrophysical setup)
   - Choice of model parameters and initial conditions (with a doodle of the initial parameter space)
-  - results (at least two figures showing results).
-  - discussion (should contain a discussion on the caveats and future prospects).
-  - conclusions (if any).
+  - Results (at least two figures showing results).
+  - Discussion (should contain a discussion on the caveats and future prospects).
+  - Conclusions (if any).
 
 The report should be no longer than 12 pages and delivered as a pdf file.
 
-For more details on the evaluation of your work, please refer to the [10 catergoeries](rubic_SMA.md),
+For more details on the evaluation of your work, please refer to the [10 categories](rubic_SMA.md),
 
 The minimum score for this course is 0 points, and the maximum score is 100 points.  Your final score
 will be your score divided by 10.  A score of 54 points will result
