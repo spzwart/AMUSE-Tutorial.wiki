@@ -15,9 +15,9 @@ as a final score.
 
 As deliverables for the course, we expect you to
  * Participate actively in class
- * Present with your team the results of your project 
- * write a python notebook with your project's main working source.
- * write a more extensive project report.
+ * Present with your team the results of your project (Each team member should get the opportunity to speak)
+ * Your git repository
+ * write a ~12-page project report.
 
 Requirements for each of these ingredients:
  * Presentation. On December 15 you and your team will present your results in a 15 min classroom presentation. Note that the other teams will also present their work, and your participation (by asking questions, and joining the discussion) during this session is important for your final score.
@@ -31,8 +31,30 @@ Requirements for each of these ingredients:
      - Conclusions (if any).
 
 The report should be no longer than 12 pages and delivered as a pdf file.
-
-For more details on the evaluation of your work, please refer to the [10 categories](rubic_SMA.md),
+Your team's course work will be judged on the following criteria:
+ - Report
+ - Method
+ - Creativity
+ - Approach valid to problem
+ - Results
+ - Clarity of presentation
+ - Discussion & Conclusion
+ - Critical evaluation of numerical effects
+ - Validity of conclusions given numerical effects
+ - Git
+ - Git history
+ - Frequency of git commits
+ - Use of features (branches etc)
+ - Code
+ - Readability
+ - Structure (use of functions/classes)
+ - Comments/documentation
+ - Redundant/messy code
+ - Split over files
+ - Rerunning code
+ - Clear how to obtain results from git
+ - Code actually works
+ - Project presentation
 
 The minimum score for this course is 0 points, and the maximum score is 100 points.  Your final score
 will be your score divided by 10.  A score of 54 points will result
