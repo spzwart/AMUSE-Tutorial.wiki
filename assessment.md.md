@@ -21,7 +21,11 @@ As deliverables for the course, we expect you to
 
 Requirements for each of these ingredients:
  * Presentation. On December 15 you and your team will present your results in a 15 min classroom presentation. Note that the other teams will also present their work, and your participation (by asking questions, and joining the discussion) during this session is important for your final score.
- * Together with your team, you will deliver a python notebook with the main operational code with documentation, test results, and figures. The notebook should be useable as a future reference. Documentation within the notebook should be crisp and clear. Note that the notebook should run in a finite amount of time, and produce interpretable figures.
+ * A git that can be used to reproduce your results.
+     - All scripts required to run your simulations and make your plots.
+          - Make sure that it can run on any system, so no system-specific file paths! You can always use an option parser.
+     - A README that instructs which scripts to run in which order.
+     - If your runs are expensive, think about including a way to run a simple example (e.g., low resolution, single point in parameter space).
  * A more extensive written report (delivered in the form of a pdf file) should be presented. The report should not contain the source code (which is in the python notebook and on the git repository), but should contain an:
      - Introduction with a motivation for the selected topic
      - Assumptions with a description and motivation for the various ingredients and their coupling (should include a flow-chart and doodle of the astrophysical setup)
@@ -29,32 +33,6 @@ Requirements for each of these ingredients:
      - Results (at least two figures showing results).
      - Discussion (should contain a discussion on the caveats and future prospects).
      - Conclusions (if any).
-
-The report should be no longer than 12 pages and delivered as a pdf file.
-Your team's course work will be judged on the following criteria:
- - Report
- - Method
- - Creativity
- - Approach valid to problem
- - Results
- - Clarity of presentation
- - Discussion & Conclusion
- - Critical evaluation of numerical effects
- - Validity of conclusions given numerical effects
- - Git
- - Git history
- - Frequency of git commits
- - Use of features (branches etc)
- - Code
- - Readability
- - Structure (use of functions/classes)
- - Comments/documentation
- - Redundant/messy code
- - Split over files
- - Rerunning code
- - Clear how to obtain results from git
- - Code actually works
- - Project presentation
 
 The minimum score for this course is 0 points, and the maximum score is 100 points.  Your final score
 will be your score divided by 10.  A score of 54 points will result
