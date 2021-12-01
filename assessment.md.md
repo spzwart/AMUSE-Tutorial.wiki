@@ -10,8 +10,8 @@ The evaluation is assessed through a [metric](rubic_SMA.md)
 Your final score is built up as fair as
 possible metric.
 
-The minimum score to pass is 55 points, which will translate to a 6.0
-as a final score.
+The minimum score to pass is 55 points, which will translate to a 6.0 
+as a final score (note that a score of 56 to 60 will also result in a final score of 6.0).
 
 As deliverables for the course, we expect you to
  * Participate actively in class
