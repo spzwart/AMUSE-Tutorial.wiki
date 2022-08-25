@@ -15,7 +15,7 @@ projects and presentation their work.
  * [e-Prospectus link](https://studiegids.universiteitleiden.nl/courses/110667/simulation-and-modeling-in-astrophysics-amuse)
  * [timetable](https://www.student.universiteitleiden.nl/en/study--studying/study/educational-information/schedules/science/astronomy-msc?cd=astronomy-msc&cf=science#tab-2)
 
-### Lectures are weekly on Wednesday's from 7 September to 14 November with the exemption of November 16th:
+### Lectures are weekly on Wednesday's from 7 September to 14 December with the exemption of November 16th:
  * from 11:15 to 13:00 (lectures)
  * from 14:15 to 17:00 (practical)
  
