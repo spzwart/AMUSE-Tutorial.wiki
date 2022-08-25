@@ -5,7 +5,7 @@ Lectures and workshops
  * from 11:15 to 13:00 (discussions)
  * from 14:15 to 16:00 (Sprints)
  
-### 8 September: 
+### 7 September: 
 #### [Introduction](introduction.md)
  * Introduction to AMUSE
  * Introduction to *git*
@@ -17,7 +17,6 @@ Lectures and workshops
  * find a top500 supercomputer and figure out its carbon footprint per flop.
  * Make tutorial: `scalar_units.ipynb`
  * Make tutorial: `particles.ipynb`
- * make any of these test (they are all the same) [test](﻿https://kahoot.it/challenge/08785121?challenge-id=e098d3f8-3f6b-4480-9486-f3892f0de7cb_1630933837723) pin code: 08785121or this [one](https://kahoot.it/challenge/02120498?challenge-id=e098d3f8-3f6b-4480-9486-f3892f0de7cb_1631021046128) pin code:02120498 or [this one](https://kahoot.it/challenge/05462047?challenge-id=e098d3f8-3f6b-4480-9486-f3892f0de7cb_1631021163156) pin code: 05462047
 
 ### 15 September: 
 Gravitational dynamics and assembly teams
