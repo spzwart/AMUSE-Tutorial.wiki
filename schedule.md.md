@@ -61,13 +61,7 @@ Hydrodynamics
 ### 26 October:
 Radiative transport
  * Read chapter 6: Radiative transfer
-
- * Present sprint objectives
- * Final project sprint
- * Finalize report
- * Remake figures (if necessary)
-
-**Submit preliminary project report: 1 November before 24:00 Amsterdam time**
+ * Present project idea
 
 ### 2 November:
  * Process referee report
