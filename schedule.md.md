@@ -1,7 +1,7 @@
 Lectures and workshops
 -------------------------
 
-### Lectures are on Wednesday's from 8 September to 11 November:
+### Lectures are on Wednesday's from 7 September to 9 November:
  * from 11:15 to 13:00 (discussions)
  * from 14:15 to 16:00 (Sprints)
  
@@ -19,7 +19,7 @@ Lectures and workshops
  * Make tutorial: `particles.ipynb`
 
 ### 14 September: 
-Gravitational dynamics and assembly teams
+Gravitational dynamics
  * Read chapter 2: Gravitational Dynamics
  * Make tutorial: `Nemesis_and_the_Sun.ipynb`
  * Make tutorial: `running_an_Nbody_code.ipynb`
@@ -27,48 +27,41 @@ Gravitational dynamics and assembly teams
  * Study literature: find a paper with a numerical result you consider reproducing
  * report on top500 supercomputer energy usage
 
-### 22 September:
-Stellar evolution and define project
+### 21 September:
+Stellar evolution
  * Assemble teams
  * Discuss project
  * Read chapter 3: Stellar evolution
  * Make tutorial: `running_stellarevolution.ipynb`
  * Make tutorial: `running_Nbdoy_with_stellar.ipynb`
 
-### 29 September:
-Code coupling strategies and project presentation
- * Define project
+### 28 September:
+Code coupling strategies
  * Read chapter 4: Elementary coupling strategies
  * Make tutorial: `running_Nbody_with_collisions.ipynb`
  * Make tutorial: `bridged_Nbody_with_Galaxy.ipynb`
 
-### 6 October:
+### 5 October:
 Hierarchical coupling strategies: Bridge
- * Present projects
- * First project sprint
  * Read chapter 7: Hierarchical coupling strategies
  * Make tutorial: `running_hydrodynamics.ipynb`
  * Make tutorial: `high_order_bridge.ipynb`
  * Make tutorial: `hierachical_bridges.ipynb`
 
-### 13 October:
+### 12 October:
 Hydrodynamics 
- * Evaluate sprint
- * Present sprint objectives
- * Second project sprint
  * Read chapter 5: Hydrodynamics
  * Make tutorial: `running_radiative_transport.ipynb`
  * Make tutorial: `bridge_gravity_with_hydro.ipynb`
+ * Assemble teams
 
-### 20 October:
- * Evaluate progress and identify bottlenecks
- * run simulations and analyze results
- * Prepare final calculations to be performed
+### 19 October:
+ * Define project
 
-### 27 October:
+### 26 October:
 Radiative transport
  * Read chapter 6: Radiative transfer
- * Evaluate sprint
+
  * Present sprint objectives
  * Final project sprint
  * Finalize report
@@ -76,12 +69,12 @@ Radiative transport
 
 **Submit preliminary project report: 1 November before 24:00 Amsterdam time**
 
-### 3 November:
+### 2 November:
  * Process referee report
  * Update possible required simulation data
  * Generate meta-data archive
 
-### 10 November: 
+### 9 November: 
  * Write referee report
  * Check the reproducibility of the results
  * Finalize source code release 
@@ -89,7 +82,7 @@ Radiative transport
  * Construct data archive
  * Finalize Makefile structure
 
-### 15 December:
+### 14 December:
  * Presentations 20 minutes plus 10 minutes discussion
 
 **Submit final data release: 22 December before 24:00 Amsterdam time**
