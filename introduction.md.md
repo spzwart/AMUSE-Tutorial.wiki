@@ -31,5 +31,4 @@ Therefore, we have been collecting a number of short tutorials in the form of do
 
 ### Assignments
  * Enter your personal bio information and introduction in the general [slack](https://comp-astro.slack.com/)
- * Make this [Kahoot](https://kahoot.it/challenge/0534537?challenge-id=8767c870-8a68-4ac8-a739-529e44234359_1599400847565) pin is 0534537 use your student number as a nickname.
  * Run the following scripts: `scalar_units.ipynb` and `particles.ipynb`.
