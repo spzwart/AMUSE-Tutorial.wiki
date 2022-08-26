@@ -10,7 +10,7 @@ Lectures and workshops
  * Introduction to AMUSE
  * Introduction to *git*
  * Setup the infrastructure
- * Install AMUSE
+ * Install [AMUSE](https://amuse.readthedocs.io/en/latest/install/howto-install-AMUSE.html)
  * Familiarize yourself with style guides, git, etc.
  * Read chapter 1 of the AMUSE book
  * get an ALICE account by sending [e-mail](mailto:helpdesk@alice.leidenuniv.nl?subject=Account%20ALICE).
