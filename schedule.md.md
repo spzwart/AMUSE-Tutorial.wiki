@@ -29,8 +29,6 @@ Gravitational dynamics
 
 ### 21 September:
 Stellar evolution
- * Assemble teams
- * Discuss project
  * Read chapter 3: Stellar evolution
  * Make tutorial: `running_stellarevolution.ipynb`
  * Make tutorial: `running_Nbdoy_with_stellar.ipynb`
