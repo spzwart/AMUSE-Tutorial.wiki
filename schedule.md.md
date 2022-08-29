@@ -21,8 +21,8 @@ Lectures and workshops
 ### 14 September: 
 Gravitational dynamics
  * Read chapter 2: Gravitational Dynamics
- * Make tutorial: `Nemesis_and_the_Sun.ipynb`
  * Make tutorial: `running_an_Nbody_code.ipynb`
+ * Make tutorial: `Nemesis_and_the_Sun.ipynb`
  * Set up ALICE account
  * Study literature: find a paper with a numerical result you consider reproducing
  * report on top500 supercomputer energy usage
