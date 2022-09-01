@@ -2,13 +2,13 @@ Dear Student,
 
 Welcome to the course on Simulation and Modeling in Astrophysics.
 
-This course will be based on live lectures and lab assignments. 
+This course is based on live lectures and lab assignments. 
 The changes to the courses' structure,
 introduced in 2020 and 2021 were well received by the students, and
-we decided to keep the good aspects, while abandoning the less well
+we decided to keep the good aspects while abandoning the less well
 received parts.
 
- * There will 1 lecture in the morning and work on projects in the afternoon.
+ * There will one lecture in the morning and work on projects in the afternoon.
  * You will work in teams of three (or the nearest integer number)
  * You will be working on a self-defined computational astrophysics project.
  * The environment used in these projects is AMUSE.
@@ -18,25 +18,25 @@ about the course and a git page with educational material to support the educati
 course, there is the book (Astrophysical Recipes).
 
 There are tutorials available in the form of Python notebooks. Apart
-from communicating via Brighspace, we will be using git, slack, and
+from communicating via Brighspace, we will use git, slack, and
 email. Please, join the slack channel on Simulation and Modeling in
 Astrophysics.
 
-The University wants us to use Brightspace, but we have excellent experience 
-using slack, git, and the wiki. If you are unfamiliar with any of these, make sure you know
+The University wants us to use Brightspace, but we have an excellent experience 
+using slack, git, and the wiki. If you are unfamiliar with any of these, ensure you know
 how they work before starting the course.
 
-All further information is available at the wiki.
+All further information is available on the wiki.
 
-During this course, you will work on a research project using existing
-computational tools and state-of-the-art simulation codes. You will be using the AMUSE software. You will learn how to perform
-astronomical simulations and how to assess the results.
+You will work on a research project using existing
+computational tools and state-of-the-art simulation codes during this course. You will be using the AMUSE software. You will learn how to perform
+astronomical simulations and assess the results.
 
 Your final score will reflect your ability to use the simulation
 environment, how to conduct scientific computations, and research in
 general.
 
-Our first live session is on September 7 at 11:15, room HL411
+Our first live session is on September 7 at 11:15, in room HL411
 
  * We will do an introductory round.
  * Then we will do a little test (Don't panic: you cannot fail).
