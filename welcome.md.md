@@ -2,14 +2,14 @@ Dear Student,
 
 Welcome to the course on Simulation and Modeling in Astrophysics.
 
-Last year this course was given electronically. This year we are more
-fortunate, and have life lectures. The changes to the course,
-introduced in 2020, however, were well received by the students, and
+This course will be based on live lectures and lab assignments. 
+The changes to the courses' structure,
+introduced in 2020 and 2021 were well received by the students, and
 we decided to keep the good aspects, while abandoning the less well
 received parts.
 
  * There will 1 lecture in the morning and work on projects in the afternoon.
- * You will work in teams of three.
+ * You will work in teams of three (or the nearest integer number)
  * You will be working on a self-defined computational astrophysics project.
  * The environment used in these projects is AMUSE.
 
@@ -22,11 +22,9 @@ from communicating via Brighspace, we will be using git, slack, and
 email. Please, join the slack channel on Simulation and Modeling in
 Astrophysics.
 
-The University wants us to use Brightspace. However, in earlier
-courses, we have been using slack, git, and the wiki in earlier courses very
-effectively. We will be using the same means of communication this
-year. If you are unfamiliar with any of these, make sure that you know
-how they work before you start the course.
+The University wants us to use Brightspace, but we have excellent experience 
+using slack, git, and the wiki. If you are unfamiliar with any of these, make sure you know
+how they work before starting the course.
 
 All further information is available at the wiki.
 
@@ -38,12 +36,12 @@ Your final score will reflect your ability to use the simulation
 environment, how to conduct scientific computations, and research in
 general.
 
-Our first life session is on September 8 at 11:15, room HL411
+Our first live session is on September 7 at 11:15, room HL411
 
  * We will do an introductory round.
  * Then we will do a little test (Don't panic: you cannot fail).
  * We use the test results to judge your initial expertise.
- * The lectures are not recorded, because there is no recording device in the lecture room.
+ * The lectures are not recorded.
 
 URL overview:
  * [Wiki](https://github.com/spzwart/AMUSE-Tutorial/wiki)
