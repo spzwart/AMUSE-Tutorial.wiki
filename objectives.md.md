@@ -49,16 +49,10 @@ your fellow students.
 For the eventual assessment, we made a brief overview of the
 [criterial](rubic_MSA.md).
 
-## How do we obtain the necessary information?
+## What does it mean to do a project?
 
-Most are up to your abilities, with a little help from online
-(python notebook) course material, a textbook, and public scientific
-resource repositories. Eventually, the main objective is to think. And
-therefore, you will be expected to think about the scientific objective
-you desire to achieve. This, of course, is very complicated.  Finding
-a topic to work on is probably the hardest. In an absolute
-emergency, the teachers can, if asked, give directions and eventually
-provide a few suggestions.
-
+You start a project by defining and describing the main question.
+Then you are going to design an experiment. Since this is a computer experiment,
+it requires a methodology (physics solver), input data, output, and analysis tools.
 Eventually, your project will have to comply with the modern [SMART](SMART.md)
 way of working, and it will be judged as such.
