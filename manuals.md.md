@@ -10,7 +10,7 @@ Here are some links to resources you might want to read.
 ### Python:
  * [Python manual](https://www.python.org/doc/)
  * [Python tutorial](https://books.goalkicker.com/PythonBook/)
- * [Python cheat sheet](https://storage.googleapis.com/molten/lava/2018/09/2f8a438e-beginners-python-cheat-sheet_pcc_all.jpg)
+ * [Python cheat sheet](https://perso.limsi.fr/pointal/_media/python:cours:mementopython3-english.pdf)
 
 ### *Virtual* environments:
  * [Anaconda cheat cheet](https://docs.conda.io/projects/conda/en/4.6.0/_downloads/52a95608c49671267e40c689e0bc00ca/conda-cheatsheet.pdf)
