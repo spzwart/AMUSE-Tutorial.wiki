@@ -49,7 +49,7 @@ Hydrodynamics
 
 ### 12 October:
 Gueslecture: Steven Rieder
- * Read the paper: <ref="https://ui.adsabs.harvard.edu/abs/2022MNRAS.509.6155R/abstract">The formation and early evolution of embedded star clusters in spiral galaxies</ref>
+ * Read the paper: [The formation and early evolution of embedded star clusters in spiral galaxies](https://ui.adsabs.harvard.edu/abs/2022MNRAS.509.6155R/abstract)
  * Make tutorial: `high_order_bridge.ipynb`
  * Make tutorial: `hierachical_bridges.ipynb`
 
