@@ -74,12 +74,21 @@ Radiative transport
  * Construct data archive
  * Finalize Makefile structure
 
+### 16 November:
+ * No lectures
+
+### 23 November:
+
+### 30 November:
+
+### 7 December:
+
 ### 14 December:
  * Presentations 20 minutes plus 10 minutes discussion
 
-**Submit final data release: 22 December before 24:00 Amsterdam time**
+**Submit final data release: 16 December before 24:00 Amsterdam time**
 
-**Submit final code release: 22 December before 24:00 Amsterdam time**
+**Submit final code release: 16 December before 24:00 Amsterdam time**
 
-**Submit final project report: 22 December before 24:00 Amsterdam time**
+**Submit final project report: 16 December before 24:00 Amsterdam time**
 
