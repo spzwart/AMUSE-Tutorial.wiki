@@ -54,19 +54,21 @@ Gueslecture: Steven Rieder
  * Make tutorial: `hierachical_bridges.ipynb`
 
 ### 19 October:
- * Define project
+ * Define the project (discuss project plans within team and with the TAs)
 Radiative transport
  * Read chapter 6: Radiative transfer
  * Make tutorial: `running_radiative_transport.ipynb`
 
 ### 26 October:
- * Present project idea
+ * Present project idea:
+   * 10 minutes per team 
+   * 5 minutes discussion.
 
 ### 2 November:
- * Update possible required simulation data
- * Generate meta-data archive
+ * 
 
 ### 9 November: 
+ * 
 
 ### 16 November:
  * No lectures
