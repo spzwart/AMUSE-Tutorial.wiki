@@ -36,6 +36,7 @@ Stellar evolution
 ### 28 September:
 Code coupling strategies
  * Read chapter 4: Elementary coupling strategies
+ * Read chapter 7: Hierarchical coupling strategies
  * Make tutorial: `running_Nbody_with_collisions.ipynb`
  * Make tutorial: `bridged_Nbody_with_Galaxy.ipynb`
 
