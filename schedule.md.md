@@ -40,6 +40,7 @@ Code coupling strategies
  * Make tutorial: `bridged_Nbody_with_Galaxy.ipynb`
 
 ### 5 October:
+Gastlezing: Steven Rieder
 Hierarchical coupling strategies: Bridge
  * Read chapter 7: Hierarchical coupling strategies
  * Make tutorial: `running_hydrodynamics.ipynb`
