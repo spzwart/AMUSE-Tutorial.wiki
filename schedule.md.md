@@ -25,7 +25,7 @@ Gravitational dynamics
  * Make tutorial: `Nemesis_and_the_Sun.ipynb`
  * Set up ALICE account
  * Study literature: find a paper with a numerical result you consider reproducing
- * report on top500 supercomputer energy usage
+ * Report on top500 supercomputer energy usage
 
 ### 21 September:
 Stellar evolution
@@ -41,49 +41,48 @@ Code coupling strategies
  * Make tutorial: `bridged_Nbody_with_Galaxy.ipynb`
 
 ### 5 October:
-Gastlezing: Steven Rieder
-Hierarchical coupling strategies: Bridge
- * Read chapter 7: Hierarchical coupling strategies
- * Make tutorial: `running_hydrodynamics.ipynb`
- * Make tutorial: `high_order_bridge.ipynb`
- * Make tutorial: `hierachical_bridges.ipynb`
-
-### 12 October:
 Hydrodynamics 
  * Read chapter 5: Hydrodynamics
- * Make tutorial: `running_radiative_transport.ipynb`
+ * Make tutorial: `running_hydrodynamics.ipynb`
  * Make tutorial: `bridge_gravity_with_hydro.ipynb`
  * Assemble teams
 
+### 12 October:
+Gueslecture: Steven Rieder
+ * Read the paper: <href="https://ui.adsabs.harvard.edu/abs/2022MNRAS.509.6155R/abstract">The formation and early evolution of embedded star clusters in spiral galaxies</ref>
+ * Make tutorial: `high_order_bridge.ipynb`
+ * Make tutorial: `hierachical_bridges.ipynb`
+
 ### 19 October:
  * Define project
-
-### 26 October:
 Radiative transport
  * Read chapter 6: Radiative transfer
+ * Make tutorial: `running_radiative_transport.ipynb`
+
+### 26 October:
  * Present project idea
 
 ### 2 November:
- * Process referee report
  * Update possible required simulation data
  * Generate meta-data archive
 
 ### 9 November: 
- * Write referee report
+
+### 16 November:
+ * No lectures
+
+### 23 November:
+ * design final simulations
+
+### 30 November:
  * Check the reproducibility of the results
  * Finalize source code release 
  * Finalize Makefile structure
  * Construct data archive
  * Finalize Makefile structure
 
-### 16 November:
- * No lectures
-
-### 23 November:
-
-### 30 November:
-
 ### 7 December:
+ * Finalize presentations
 
 ### 14 December:
  * Presentations 20 minutes plus 10 minutes discussion
