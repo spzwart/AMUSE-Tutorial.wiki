@@ -9,5 +9,5 @@ Communication
  * [Brightspace](https://brightspace.universiteitleiden.nl/d2l/home/95328)
  * e-mail:
    * Teacher: [Simon Portegies Zwart](mailto:spz@strw.leidenuniv.nl)
-   * Assistant: [Martijn Wilhelm](mailto:wilhelm@strw.leidenuniv.nl)
    * Assistant: [Veronica Saz Ulibarrena](mailto:ulibarrena@strw.leidenuniv.nl)
+   * Assistant: [Gijs Varmarien](mailto:vermarien@strw.leidenuniv.nl)
