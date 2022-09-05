@@ -46,7 +46,7 @@ Our first live session is on September 7 at 11:15, in room HL411
 URL overview:
  * [Wiki](https://github.com/spzwart/AMUSE-Tutorial/wiki)
  * [Notebooks](https://github.com/spzwart/AMUSE-Tutorial)
- * [Slack](https://join.slack.com/t/slack-owe7725/shared_invite/zt-vek0nfdt-O3Fq_AVA8U5K3hKsogFxcw)
+ * [Slack](https://join.slack.com/t/simulationand-8oj1186/shared_invite/zt-1fo8ro735-wOyefeE0Pv_ZBi492flpBQ)
  * [Zoom](https://sterrewachtleiden.zoom.us/j/6439524591?pwd=YnhGSWY1eFZiRm81Qzd4YlBoUHViZz09)
  * [BS course page](https://brightspace.universiteitleiden.nl/d2l/home/95328)
  * [git](https://github.com/spzwart/SMA-Lecture-Notes/wiki/Welcome)
