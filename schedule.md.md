@@ -68,7 +68,7 @@ Radiative transport
  * 
 
 ### 9 November: 
- * 
+ * Teacher abroad
 
 ### 16 November:
  * No lectures
