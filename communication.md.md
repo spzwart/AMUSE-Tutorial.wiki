@@ -5,7 +5,7 @@ Communication
 
  * [git](https://github.com/spzwart/AMUSE-Tutorial)
  * [slack](https://comp-astro.slack.com/)
- * [SMA slack channel](https://join.slack.com/t/slack-owe7725/shared_invite/zt-vek0nfdt-O3Fq_AVA8U5K3hKsogFxcw)
+ * [SMA slack channel](https://join.slack.com/t/simulationand-8oj1186/shared_invite/zt-1fo8ro735-wOyefeE0Pv_ZBi492flpBQ)
  * [Brightspace](https://brightspace.universiteitleiden.nl/d2l/home/95328)
  * e-mail:
    * Teacher: [Simon Portegies Zwart](mailto:spz@strw.leidenuniv.nl)
