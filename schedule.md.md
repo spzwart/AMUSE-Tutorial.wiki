@@ -2,7 +2,7 @@ Lectures and workshops
 -------------------------
 
 ### Lectures are on Wednesday's from 7 September to 9 November:
- * from 11:00 to 12:30 (lecture)
+ * from 11:00 to 12:45 (lecture)
  * from 13:30 to 16:00 (working lecture)
  
 ### 7 September: 
