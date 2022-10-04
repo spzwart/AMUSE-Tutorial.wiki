@@ -71,7 +71,7 @@ Radiative transport
  * Teacher abroad
 
 ### 16 November:
- * No lectures
+ * Lecture by Martijn Wilhelm on the hydrodynamics of star-forming regions
 
 ### 23 November:
  * design final simulations
