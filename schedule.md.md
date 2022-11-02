@@ -61,13 +61,13 @@ Radiative transport
 
 ### 26 October:
  * Present project idea:
-   * 10 minutes per team 
-   * 5 minutes discussion.
+   * 15 minutes per team 
+   * 10 minutes discussion.
 
 ### 2 November:
  * Present project idea:
-   * 10 minutes per team 
-   * 5 minutes discussion.
+   * 15 minutes per team 
+   * 10 minutes discussion.
  * Assignment: make team git repository
 
 ### 9 November: 
@@ -92,7 +92,7 @@ Radiative transport
  * Finalize presentations
 
 ### 14 December:
- * Presentations 20 minutes plus 10 minutes discussion
+ * Presentations 20 minutes plus 10 minutes of discussion
 
 **Submit final data release: 16 December before 24:00 Amsterdam time**
 
