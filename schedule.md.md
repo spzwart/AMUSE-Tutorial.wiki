@@ -65,12 +65,14 @@ Radiative transport
    * 5 minutes discussion.
 
 ### 2 November:
- * Project presentations
- * Assignment: make team git
+ * Present project idea:
+   * 10 minutes per team 
+   * 5 minutes discussion.
+ * Assignment: make team git repository
 
 ### 9 November: 
  * Teacher abroad: work on your project
- * Assignment: submit project plan
+ * Assignment: submit final project plan
 
 ### 16 November:
  * Teacher still abroad.
