@@ -65,12 +65,15 @@ Radiative transport
    * 5 minutes discussion.
 
 ### 2 November:
- * 
+ * Project presentations
+ * Assignment: make team git
 
 ### 9 November: 
- * Teacher abroad
+ * Teacher abroad: work on your project
+ * Assignment: submit project plan
 
 ### 16 November:
+ * Teacher still abroad.
  * Lecture by Martijn Wilhelm on the hydrodynamics of star-forming regions
 
 ### 23 November:
