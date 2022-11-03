@@ -25,4 +25,6 @@ We will be using [AMUSE](http://www.amusecode.org).
 
 Ensure all the required software is properly installed on your computer before the start of the course.
 
+Latex template for proposal and report
+
 
