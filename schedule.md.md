@@ -94,9 +94,9 @@ Radiative transport
 ### 14 December:
  * Presentations 20 minutes plus 10 minutes of discussion
 
-**Submit final data release: 16 December before 24:00 Amsterdam time**
+**Submit final data release: 23 December before 24:00 Amsterdam time**
 
-**Submit final code release: 16 December before 24:00 Amsterdam time**
+**Submit final code release: 23 December before 24:00 Amsterdam time**
 
-**Submit final project report: 16 December before 24:00 Amsterdam time**
+**Submit final project report: 23 December before 24:00 Amsterdam time**
 
