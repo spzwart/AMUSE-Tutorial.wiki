@@ -16,7 +16,7 @@ As deliverables for the course, we expect you to
  * write a ~12-page project report.
 
 Requirements for each of these ingredients:
- * Presentation. On December 15 you and your team will present your results in a 15 min classroom presentation. Note that the other teams will also present their work, and your participation (by asking questions and joining the discussion) during this session is important for your final score.
+ * Presentation. On December 14 you and your team will present your results in a 15 min classroom presentation. Note that the other teams will also present their work, and your participation (by asking questions and joining the discussion) during this session is important for your final score.
  * A git that can be used to reproduce your results.
      - All scripts are required to run your simulations and make your plots.
           - Make sure they run on any system, so there are no system-specific file paths! You can always use an option parser.
