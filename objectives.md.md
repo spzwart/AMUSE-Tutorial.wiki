@@ -46,13 +46,13 @@ out, reporting on the results and being critically reviewed by your
 peers. In the end, you get the opportunity to present the results to
 your fellow students.
 
-For the eventual assessment, we made a brief overview of the
-[criterial](rubic_MSA.md).
+<!--For the eventual assessment, we made a brief overview of the
+[criterial](rubic_MSA.md). -->
 
 ## What does it mean to do a project?
 
 You start a project by defining and describing the main question.
 Then you are going to design an experiment. Since this is a computer experiment,
 it requires a methodology (physics solver), input data, output, and analysis tools.
-Eventually, your project will have to comply with the modern [SMART](SMART.md)
+Eventually, your project will have to comply with the modern SMART
 way of working, and it will be judged as such.
