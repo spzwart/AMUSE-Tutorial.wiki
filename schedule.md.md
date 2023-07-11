@@ -5,7 +5,9 @@ Lectures and workshops
  * from 11:00 to 12:45 (lecture)
  * from 13:30 to 16:00 (working lecture)
 
-##### The tutorials have to be submitted before 5pm of the Monday after the working lecture.
+##### Important information:
+- The tutorials have to be submitted before 5pm of the Monday after the working lecture.
+- If needed for your project, you can get an ALICE account by sending [e-mail](mailto:helpdesk@alice.leidenuniv.nl?subject=Account%20ALICE).
  
 ### 6 September: 
 #### [Introduction](introduction.md)
@@ -17,7 +19,6 @@ Lectures and workshops
 - Working lecture
   - Setup the infrastructure
   - Install [AMUSE](https://amuse.readthedocs.io/en/latest/install/howto-install-AMUSE.html)
-  - get an ALICE account by sending [e-mail](mailto:helpdesk@alice.leidenuniv.nl?subject=Account%20ALICE).
   - Assignment 1: Supercomputers500. Find a top500 supercomputer and figure out its carbon footprint per flop.
 
 
@@ -79,7 +80,7 @@ Lectures and workshops
 - Working lecture:
   - Define the project (discuss project plans within team and with the TAs)
   - Discussion of the week tutorials
-  - Look at tutorial: `running_hydrodynamics.ipynb`
+  - Make tutorial: `running_hydrodynamics.ipynb`
   - Look at tutorial: `bridge_gravity_with_hydro.ipynb`
 
 ### 25 October:
