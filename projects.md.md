@@ -7,7 +7,7 @@
 * **Dynamical stability of tilted inner disks** Observations of protoplanetary disks reveal systems with a relative inclination between an inner disk and an outer disk. Use hydrodynamical simulations to investigate the dynamical stability of these systems; how massive can the disk and how small can the gap be for the system to remain stable?
 * **Common envelope outcome of the inner solar system** The Sun will end its life as a red giant star, expanding to engulf Mercury, Venus, and potentially even the Earth. If these planets physically survive being engulfed, do they also survive the inspiral due to the friction of the Sun's envelope? If they can survive, does this depend on their remaining mass?
 
-# Last year's projects
+# Previous years' projects
 
 These projects were performed last year and can provide some idea of what suitable projects are like. If you're interested in a specific problem, talk to us about follow-up!
 
