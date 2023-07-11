@@ -11,18 +11,20 @@ The minimum score to pass is 55 points, which will translate to a 6.0
 as a final score (note that a score of 56 to 60 will also result in a final score of 6.0). The rest of the scores are determined by linear interpolation and rounding to integers and half points.
 
 As deliverables for the course, we expect you to
+ * Hand-in the supercomputer500 assignment
+ * Hand-in the weekly tutorials before the discussion
  * Present with your team the results of your project (Each team member should get the opportunity to speak)
- * have a clear and clean git repository
- * write a ~12-page project report.
+ * Have a clear and clean git repository
+ * Write a ~12-page project report.
 
 Requirements for each of these ingredients:
- * Presentation. On December 14 you and your team will present your results in a 15 min classroom presentation. Note that the other teams will also present their work, and your participation (by asking questions and joining the discussion) during this session is important for your final score.
+ * Presentation. On December 20 you and your team will present your results in a 15 min classroom presentation. Note that the other teams will also present their work, and your participation (by asking questions and joining the discussion) during this session is important for your final score.
  * A git that can be used to reproduce your results.
-     - All scripts are required to run your simulations and make your plots.
+     - All scripts are required to run your simulations and make your plots. They should be .py format.
           - Make sure they run on any system, so there are no system-specific file paths! You can always use an option parser.
      - A README that instructs which scripts to run in which order.
      - If your runs are expensive, think about including a way to run a simple example (e.g., low resolution, a single point in parameter space).
- * A more extensive written report (delivered in the form of a pdf file) should be presented. The report should not contain the source code (which is in the python notebook and on the git repository) but should contain an:
+ * A more extensive written report (delivered in the form of a .pdf file) should be presented. The report should not contain the source code (which is in the python notebook and on the git repository) but should contain an:
      - Introduction with a motivation for the selected topic
      - Assumptions with a description and motivation for the various ingredients and their coupling (should include a flow-chart and doodle of the astrophysical setup)
      - Choice of model parameters and initial conditions (with a doodle of the initial parameter space)
