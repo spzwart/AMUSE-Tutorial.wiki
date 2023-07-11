@@ -17,6 +17,7 @@ Lectures and workshops
   - Familiarize yourself with style guides, git, etc.
   - Join the slack channel of the course.
 - Working lecture
+  - Become familiar with the wiki of the course
   - Setup the infrastructure
   - Install [AMUSE](https://amuse.readthedocs.io/en/latest/install/howto-install-AMUSE.html)
   - Assignment 1: Supercomputers500. Find a top500 supercomputer and figure out its carbon footprint per flop.
@@ -94,6 +95,7 @@ Lectures and workshops
 ### 1 November:
 - Lecture:
 - Working lecture:
+  - Coding good practices mini-lecture
   - Look at tutorial: `running_radiative_transport.ipynb`
   - Make team git repository and share with teacher and TA's
 
