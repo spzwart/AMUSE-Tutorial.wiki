@@ -35,7 +35,7 @@ Here are some links to resources you might want to read.
 ### AMUSE:
  * [Astrophysical Recipes](https://iopscience.iop.org/book/978-0-7503-1320-9)\
 (note: you should not pay more than 25$ for this book).
- * [AMUSE documentation](https://www.amusecode.org/
+ * [AMUSE documentation](https://www.amusecode.org/)
 
 ### Slack:
  * [Slack quick-start](https://slack.com/intl/en-nl/resources/using-slack/your-quick-start-guide-to-slack)
