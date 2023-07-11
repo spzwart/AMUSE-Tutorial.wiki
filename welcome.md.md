@@ -36,7 +36,7 @@ Your final score will reflect your ability to use the simulation
 environment, how to conduct scientific computations, and research in
 general.
 
-Our first live session is on September 7 at 11:15, in room HL411
+Our first live session is on September 6 at 11:00, in room HL411
 
  * We will do an introductory round.
  * Then we will do a little test (Don't panic: you cannot fail).
