@@ -19,7 +19,7 @@ Lectures and workshops
 - Working lecture
   - Become familiar with the wiki of the course
   - Setup the infrastructure
-  - Install [AMUSE](https://amuse.readthedocs.io/en/latest/install/howto-install-AMUSE.html)
+  - Ensure you have a working install of [AMUSE](https://amuse.readthedocs.io/en/latest/install/howto-install-AMUSE.html) and run the script/notebook `amuse-course-tests` without errors.
   - Assignment 1: Supercomputers500. Find a top500 supercomputer and figure out its carbon footprint per flop.
 
 
