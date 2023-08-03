@@ -6,7 +6,7 @@ Lectures and workshops
  * from 13:30 to 16:00 (working lecture)
 
 ##### Important information:
-- The tutorials have to be submitted before 5pm of the Monday after the working lecture.
+- The tutorials have to be submitted as pdf via Brightspace before 6pm of the Monday after the working lecture.
 - If needed for your project, you can get an ALICE account by sending [e-mail](mailto:helpdesk@alice.leidenuniv.nl?subject=Account%20ALICE).
  
 ### 6 September: 
