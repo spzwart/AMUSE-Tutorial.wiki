@@ -43,7 +43,7 @@ Our first live session is on September 6 at 11:00, in room HL411
  * We use the test results to judge your initial expertise.
  * The lectures are not recorded.
 
-URL overview:
+<!--* URL overview: -->
  <!--* [Wiki](https://github.com/spzwart/AMUSE-Tutorial/wiki) -->
  <!--* [Notebooks](https://github.com/spzwart/AMUSE-Tutorial) -->
  <!--* [Slack](https://join.slack.com/t/simulationand-8oj1186/shared_invite/zt-1fo8ro735-wOyefeE0Pv_ZBi492flpBQ) -->
