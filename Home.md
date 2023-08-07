@@ -16,8 +16,8 @@ projects and present their work.
  * [timetable](https://www.student.universiteitleiden.nl/en/study--studying/study/educational-information/schedules/science/astronomy-msc?cd=astronomy-msc&cf=science#tab-2)
 
 ### Lectures are weekly on Wednesdays from 6 September to 13 December:
- * from 11:00-11:45 and 12:00-12:45 (lectures)
- * from 13:30 to 16:00 (working lecture)
+ * 11:00-11:45 and 12:00-12:45 (lectures)
+ * 13:30-16:00 (working lecture)
  
 ### Final evaluation: Report and Presentations
  * Preliminary: 20 December
