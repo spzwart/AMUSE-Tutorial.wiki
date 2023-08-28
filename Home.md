@@ -3,8 +3,7 @@
 
 ### Instructors:
  * Teacher: [Simon Portegies Zwart](mailto:spz@strw.leidenuniv.nl)
- * Assistants: [Veronica Saz Ulibarrena](mailto:ulibarrena@strw.leidenuniv.nl), [Erwan Hochart](mailto:erwan@strw.leidenuniv.nl), and [Gijs Vermariën](mailto:vermarien@strw.leidenuniv.nl) 
-
+ * Assistants: [Veronica Saz Ulibarrena](mailto:ulibarrena@strw.leidenuniv.nl), and [Erwan Hochart](mailto:erwan@strw.leidenuniv.nl)
 ### Objectives:
 This course teaches you how to perform research with existing
 computational tools and simulation codes. This will be done using the
