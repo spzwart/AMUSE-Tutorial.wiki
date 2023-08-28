@@ -1,7 +1,7 @@
 ## Requirements
 
 This course is unsuitable for students with little or no affinity for programming or astrophysics. To successfully finish this course, you will need
- * Know-how and expertise in:
+ - Know-how and expertise in:
   - A BSc in astronomy or astrophysics
   - fundamental knowledge of LINUX
   - Basic knowledge of the Python programming language
