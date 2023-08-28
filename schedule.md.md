@@ -1,7 +1,7 @@
 Lectures and workshops
 -------------------------
 
-### Lectures are on Wednesday's from 6 September to 13 December (Except 14 November):
+### Lectures are on Wednesday's from 6 September to 13 December (Except 15 November):
  * from 11:00 to 12:45 (lecture)
  * from 13:30 to 16:00 (working lecture)
 
