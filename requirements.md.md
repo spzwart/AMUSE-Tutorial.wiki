@@ -7,7 +7,7 @@ This course is unsuitable for students with little or no affinity for programmin
   - Basic knowledge of the Python programming language
 
 ### Hardware: 
-You will require some software to follow the course. Ideally, you own a desktop or laptop computer, but in principle, all calculations can be performed with a simple university student account. The assignments are specifically tuned for small computers and hardly require more than a few minutes (or a few hours for the more challenging assignments) of computing time.
+You will require some software to follow the course. Ideally, you own a desktop or laptop computer, but in principle, all calculations can be performed with a simple university student account. The assignments are tuned explicitly for small computers and hardly require more than a few minutes (or a few hours for the more challenging assignments) of computing time. In case of more demanding calculations, we will make a 64-core workstation available and the ALICE Tier-2 supercomputer. For seriously challenging tasks, we will use the national supercomputer Cartesius (this requires the writing of a proposal)
 
 ### Software:
  * **Operating system:** \
