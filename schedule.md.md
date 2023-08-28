@@ -29,8 +29,8 @@ Lectures and workshops
 -Presentations
 
 ### 20 December:
-- Presentations 20 minutes plus 10 minutes of discussion
-- Submit presentation slides
+ - Presentations 20 minutes plus 10 minutes of discussion
+ - Submit presentation slides
 
 **Submit final code release: 24 December before 23:59 Amsterdam time**
 **Submit final project report: 24 December before 23:59 Amsterdam time**
