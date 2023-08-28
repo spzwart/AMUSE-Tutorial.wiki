@@ -9,5 +9,4 @@ Communication
  * e-mail:
    * Teacher: [Simon Portegies Zwart](mailto:spz@strw.leidenuniv.nl)
    * Assistant: [Veronica Saz Ulibarrena](mailto:ulibarrena@strw.leidenuniv.nl)
-   * Assistant: [Erwan Hochart)(mailto:hochart@strw.leidenuniv.nl)
-   * Assistant: [Gijs Varmarien](mailto:vermarien@strw.leidenuniv.nl)
+   * Assistant: [Erwan Hochart](mailto:hochart@strw.leidenuniv.nl)
