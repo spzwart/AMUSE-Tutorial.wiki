@@ -1,11 +1,10 @@
 ## Requirements
 
 This course is unsuitable for students with little or no affinity for programming or astrophysics. To successfully finish this course, you will need
-
-### Know-how and expertise:
- * A BSc in astronomy or astrophysics
- * A fundamental knowledge of LINUX
- * Basic knowledge of the Python programming language
+ * Know-how and expertise in:
+  -A BSc in astronomy or astrophysics
+  -fundamental knowledge of LINUX
+  -Basic knowledge of the Python programming language
 
 ### Hardware: 
 You will require some software to follow the course. Ideally, you own a desktop or laptop computer, but in principle, all calculations can be performed with a simple university student account. The assignments are specifically tuned for small computers and hardly require more than a few minutes (or a few hours for the more challenging assignments) of computing time.
