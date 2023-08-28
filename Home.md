@@ -12,7 +12,7 @@ AMUSE software. Students, in small groups, will work on various
 projects and present their work.
 
 ### Further information:
- * [e-Prospectus link](https://studiegids.universiteitleiden.nl/courses/110667/simulation-and-modeling-in-astrophysics-amuse)
+ * [e-Prospectus link](https://studiegids.universiteitleiden.nl/en/courses/117612/simulation-and-modeling-in-astrophysics-amuse)
  * [timetable](https://www.student.universiteitleiden.nl/en/study--studying/study/educational-information/schedules/science/astronomy-msc?cd=astronomy-msc&cf=science#tab-2)
 
 ### Lectures are weekly on Wednesdays from 6 September to 13 December:
