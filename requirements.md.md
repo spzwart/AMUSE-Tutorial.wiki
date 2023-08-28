@@ -12,7 +12,7 @@ You will require some software to follow the course. Ideally, you own a desktop 
 ### Software:
  * **Operating system:** \
 You will be running the course software on a LINUX machine. It is not recommended to use any commercial operating system (ever).
-The software works on any LINUX distro, but we have tested the assignments using [Ubuntu Linux version 20.04 LTS](https://releases.ubuntu.com/22.04/)
+The software works on any LINUX distro, but we have tested the assignments using [Ubuntu Linux version 22.04 LTS](https://releases.ubuntu.com/22.04/)
 
  * **Plotting package** \
    Most plotting is done with the *matplotlib* or *seaborn* plotting packages, but you can use other packages.
