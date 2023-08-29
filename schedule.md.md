@@ -17,13 +17,12 @@ Lectures and workshops
 ### 27 September
 ### 4 October:
 ### 11 October:
+ - Guest lecture dr. Steven Rieder: AMUSE for simulating young star cluster
 ### 18 October:
 ### 25 October:
 ### 1 November:
-### 11 November:
- - Guest lecture dr. Steven Rieder: AMUSE for simulating young star cluster
-
-### 18 November:
+### 8 November
+### 15 November: no lectures
 ### 22 November:
 ### 29 November:
 ### 6 December:
