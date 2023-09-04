@@ -100,5 +100,6 @@ Lectures and workshops
  - Submit presentation slides
 
 **Submit final code release: 22 December before 23:59 Amsterdam time**
+
 **Submit final project report: 22 December before 23:59 Amsterdam time**
 
