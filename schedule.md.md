@@ -1,7 +1,7 @@
 Lectures and workshops
 -------------------------
 
-### Lectures are on Wednesday's from 6 September to 13 December (Except 15 November):
+### Lectures are on Wednesdays from 6 September to 13 December (Except 15 November):
  * from 11:00 to 12:45 (lecture)
  * from 13:15 to 16:00 (working lecture)
 
@@ -14,7 +14,7 @@ Lectures and workshops
 - Install AMUSE
 - read chapter 1 of the AMUSE book
 - Discuss and make the week's tutorials: scalar_units.ipynb and particles.ipynb
-- chose a top500 supercomputer to report on concerning it's energy consumption
+- chose a top500 supercomputer to report on concerning its energy consumption
 
 ### 13 September
 - Lecture: gravitational dynamics
@@ -34,14 +34,14 @@ Lectures and workshops
 
 ### 4 October:
  - Guest lecture: dr. Thomas Wijnen: circum-stellar disks interacting with the interstellar medium.
+  - Read the paper: [Changes in orientation and shape of protoplanetary discs moving through an ambient medium](https://ui.adsabs.harvard.edu/abs/2017A%26A...604A..88W/abstract)
  - Lecture: Hydrodynamics
- - Discuss and make the week's tutorial: hydro.ipynb
+ - Discuss and make the week's tutorial: running_hydrodynamics.ipynb
 - Preparation for the lecture
    - Deadline for Assignment 1: Supercomputers500
    - Read chapter 5: Hydrodynamics
 - Working lecture:
-  - Discussion of the week tutorials
-  - Make tutorial: `running_hydrodynamics.ipynb`
+  - Discussion of the week's tutorials
   - Assemble teams, brainstorming session
 
 ### 11 October:
@@ -50,7 +50,7 @@ Lectures and workshops
   - Read the paper: [The formation and early evolution of embedded star clusters in spiral galaxies](https://ui.adsabs.harvard.edu/abs/2022MNRAS.509.6155R/abstract)
   - Make triples
 - Working lecture:
-  - Discussion of the week tutorials
+  - Discussion of the week's tutorials
   - Make tutorial: `running_Nbody_with_collisions.ipynb`
   - Make tutorial: `bridged_Nbody_with_Galaxy.ipynb`
 
@@ -59,22 +59,22 @@ Lectures and workshops
 - Preparation for the lecture:
  - Read chapter 6: Radiative transfer
 - Working lecture:
-  - Define the project (discuss project plans within team and with the TAs)
-  - Discussion of the week tutorials
-  - Make at tutorial: bridge_gravity_with_hydro.ipynb
+  - Define the project (discuss project plans within the team and with the TAs)
+  - Discussion of the week's tutorials
+  - Make the tutorial: bridge_gravity_with_hydro.ipynb
 
 ### 25 October:
 - Lecture: presentation of project ideas:
    - 15 minutes per team 
    - 15 minutes discussion.
 - Working lecture: 
-  - Make at tutorial: running_radiative_transport.ipynb
+  - Make the tutorial: running_radiative_transport.ipynb
 
 ### 1 November:
 - Lecture:
 - Working lecture:
-  - Make team git repository and share with teacher and TA's
-  - Make at tutorial: high_order_bridge.ipynb and hierachical_bridges.ipynb
+  - Make team-git repository and share it with teacher and TAs
+  - Make the tutorial: high_order_bridge.ipynb and hierachical_bridges.ipynb
 
 ### 8 November:
 - Mainly work on the project
@@ -84,7 +84,7 @@ Lectures and workshops
 - determine passing grade performance on project
 
 ### 22 November:
- - Mid-project individual progress-meeting.
+ - Mid-project individual progress meeting.
 
 ### 29 November:
 - Work on the project
