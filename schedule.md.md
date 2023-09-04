@@ -10,29 +10,95 @@ Lectures and workshops
 - If needed for your project, you can get an ALICE account by sending [e-mail](mailto:helpdesk@alice.leidenuniv.nl?subject=Account%20ALICE).
  
 ### 6 September: 
+- Introducing Simulation and Modeling in Astrophysics
 - Install AMUSE
+- read chapter 1 of the AMUSE book
+- Discuss and make the week's tutorials: scalar_units.ipynb and particles.ipynb
+- chose a top500 supercomputer to report on concerning it's energy consumption
 
 ### 13 September
+- Lecture: gravitational dynamics
+- Prepare for lecture: read chapter 2.
+- Discuss and make the week's tutorial: running_an_Nbody_code.ipynb
+
 ### 20 September
+- Lecture: Stellar evolution
+- Prepare for lecture: read chapter 3.
+- Discuss and make the week's tutorial: Nemesis_and_the_Sun.ipynb and running_stellar_evolution.ipynb
+
 ### 27 September
+- Lecture: Fundamental coupling strategies
+- Prepare for lecture: read chapter 4
+- Deadline for Assignment on Supercomputers
+- Discuss and make the week's tutorial: running_Nbody_with_stellar.ipynb
+
 ### 4 October:
+ - Guest lecture: dr. Thomas Wijnen: circum-stellar disks interacting with the interstellar medium.
+ - Lecture: Hydrodynamics
+ - Discuss and make the week's tutorial: hydro.ipynb
+- Preparation for the lecture
+   - Deadline for Assignment 1: Supercomputers500
+   - Read chapter 5: Hydrodynamics
+- Working lecture:
+  - Discussion of the week tutorials
+  - Make tutorial: `running_hydrodynamics.ipynb`
+  - Assemble teams, brainstorming session
+
 ### 11 October:
- - Guest lecture dr. Steven Rieder: AMUSE for simulating young star cluster
+- Lecture: Guest lecture: dr. Steven Rieder
+- Preparation for the lecture:
+  - Read the paper: [The formation and early evolution of embedded star clusters in spiral galaxies](https://ui.adsabs.harvard.edu/abs/2022MNRAS.509.6155R/abstract)
+  - Make triples
+- Working lecture:
+  - Discussion of the week tutorials
+  - Make tutorial: `running_Nbody_with_collisions.ipynb`
+  - Make tutorial: `bridged_Nbody_with_Galaxy.ipynb`
+
 ### 18 October:
+- Lecture: Radiative transport and advanced coupling strategies
+- Preparation for the lecture:
+ - Read chapter 6: Radiative transfer
+- Working lecture:
+  - Define the project (discuss project plans within team and with the TAs)
+  - Discussion of the week tutorials
+  - Make at tutorial: bridge_gravity_with_hydro.ipynb
+
 ### 25 October:
+- Lecture: presentation of project ideas:
+   - 15 minutes per team 
+   - 15 minutes discussion.
+- Working lecture: 
+  - Make at tutorial: running_radiative_transport.ipynb
+
 ### 1 November:
-### 8 November
-### 15 November: no lectures
+- Lecture:
+- Working lecture:
+  - Make team git repository and share with teacher and TA's
+  - Make at tutorial: high_order_bridge.ipynb and hierachical_bridges.ipynb
+
+### 8 November:
+- Mainly work on the project
+
+### 15 November:
+- Work on the project
+- determine passing grade performance on project
+
 ### 22 November:
+ - Mid-project individual progress-meeting.
+
 ### 29 November:
+- Work on the project
+ 
 ### 6 December:
-### 13 December: 
--Presentations
+- Work on the project
+
+### 13 December:
+- Work on the project
 
 ### 20 December:
  - Presentations 20 minutes plus 10 minutes of discussion
  - Submit presentation slides
 
-**Submit final code release: 24 December before 23:59 Amsterdam time**
-**Submit final project report: 24 December before 23:59 Amsterdam time**
+**Submit final code release: 22 December before 23:59 Amsterdam time**
+**Submit final project report: 22 December before 23:59 Amsterdam time**
 
