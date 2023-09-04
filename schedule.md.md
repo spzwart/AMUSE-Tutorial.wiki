@@ -29,8 +29,8 @@ Lectures and workshops
 ### 27 September
 - Lecture: Fundamental coupling strategies
 - Prepare for lecture: read chapter 4
-- Deadline for Assignment on Supercomputers
 - Discuss and make the week's tutorial: running_Nbody_with_stellar.ipynb
+- Submit: **Report on top500 supercomputer**
 
 ### 4 October:
  - Guest lecture: dr. Thomas Wijnen: circum-stellar disks interacting with the interstellar medium.
@@ -97,7 +97,7 @@ Lectures and workshops
 
 ### 20 December:
  - Presentations 20 minutes plus 10 minutes of discussion
- - Submit presentation slides
+ - **Submit presentation slides**
 
 ### 22 December:
 - **Submit final code release before 23:59 Amsterdam time**
