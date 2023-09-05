@@ -19,7 +19,7 @@ source name_of_this_virtual_environment/bin/activate
 ```
 The primary benefit of this is that now your virtual environment is in the same directory as your project (if you ran the command in the right spot). Now you can continue to install things, don't forget to load Python and the virtual environment on every reopening of your terminal!
 
-## Installation from source:
+## Installation AMUSE from source:
 Please refer to [this page](https://amuse.readthedocs.io/en/latest/install/howto-install-AMUSE.html) for the complete installation instructions. This is preferable if you have a personal system that you want to use AMUSE on.
 ### Notes on installation from pypi
 Sometimes the installer of the default `amuse` package will fail to install some packages and not install everything, in this case you can always install AMUSE by just installing each package you need:
@@ -30,7 +30,7 @@ pip install amuse-$(community_code_name)
 ### Notes on compilation from scratch
 You will only succesfully install packages you have the right dependencies for, make sure you have gcc, fortran, nvidia installed correctly before attempting this. At the end, verify that the codes for the course are in the list. If not they are not, check out the error for the specific code.
 
-## Using AMUSE on Leiden Observatory systems
+## Using AMUSE on Leiden Observatory systems without installing
 At the Leiden observatory, most scientific software is available via the `module` system. To see which software you can access on the pc, use the following command:
 ```bash
 module available
