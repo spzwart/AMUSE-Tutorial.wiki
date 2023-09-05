@@ -61,11 +61,11 @@ Now we need to make sure that we actually use the correct python (the one that h
 → which python
 /easybuild/easybuild/fc37/software/AMUSE/2023.5.1/bin/python
 ```
-[!NOTE]  
-When you create a virtual environment you need to make sure you can access the parent packages, you can do so by adding the --system-site-packages flag to your virtual environment:
-```bash
-python -m venv --system-site-packages your_virtual_environment_with_amuse_from_module_installed
-```
+> [!NOTE]  
+> When you create a virtual environment you need to make sure you can access the parent packages, you can do so by adding the --system-site-packages flag to your virtual environment:
+> ```bash
+> python -m venv --system-site-packages your_virtual_environment_with_amuse_from_module_installed
+> ```
 
 ## Using Visual Studio Code to work remotely on observatory systems
 Here I will briefly schedule a workflow that I personally use to effectively use the observatory systems. 
