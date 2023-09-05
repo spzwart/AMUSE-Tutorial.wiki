@@ -11,7 +11,7 @@ Lectures and workshops
  
 ### 6 September: 
 - Introducing Simulation and Modeling in Astrophysics
-- Install AMUSE
+- Install AMUSE [installAMUSE.md]
 - read chapter 1 of the AMUSE book
 - Discuss and make the week's tutorials: scalar_units.ipynb and particles.ipynb
 - chose a top500 supercomputer to report on concerning its energy consumption
