@@ -103,7 +103,7 @@ Now we need to make sure that we actually use the correct python (the one that h
 Here I will briefly schedule a workflow that I personally use to effectively use the observatory systems. 
 You will need to install the following things:
 - [Visual studio code](https://code.visualstudio.com/)
-- [Add your ssh key to the observatory system](https://helpdesk.strw.leidenuniv.nl/wiki/doku.php?id=services:2fa:sshkeys)
+- [Add your ssh key to the observatory system](https://helpdesk.strw.leidenuniv.nl/wiki/doku.php?id=services:2fa:sshkeys) (only for macOS/linux)
 - [Install the vscode ssh plugin](https://code.visualstudio.com/docs/remote/troubleshooting#_installing-a-supported-ssh-client)
 Then you can follow [these instructions](https://code.visualstudio.com/docs/remote/ssh-tutorial) to login to your pczaal.ssh.strw.leidenuniv.nl of choice! 
 
