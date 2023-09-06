@@ -1,4 +1,25 @@
 # Installing AMUSE
+## Why even install AMUSE?
+AMUSE encapsulates over 50 codes and allows you to combine many of them to simulate scenarios that could easily take years of custom integration were you to combine the codes by hand. Compiling all 50 packages combined in AMUSE separately would take a considerable effort, so AMUSE definitely improves on the user experience (not to speak about the joy of interacting directly with fortran code!). Still, choosing the right path to installing AMUSE can save you a headache. This guide is tailored towards Leiden observatory graduate students, so maybe not *all* codes will compile, but enough will compile to get your started on a trajectory of computational astrophysics. Below I will briefly outline my installation recommendations for your own laptop and a common usage scenario of using the university workstations or local clusters like ALICE. Read briefly the outline of the use cases and the recommended installation instructions and then proceed to the corresponding section.
+
+## Choosing a path of least resistance.
+### Leiden Observatory student/staff
+You might be taking the course "Simulation and Modeling in Astrophysics", this means you are a student at the Leiden observatory, and IT will have provided you with an install of AMUSE. You can use the Leiden workstations (pczaalXX, studentXX, or any "staff" workstation with the name of a Dutch lake, with permission of the user!), the [virtual desktop](https://helpdesk.strw.leidenuniv.nl/wiki/doku.php?id=manuals:virtualdesktopserver) or the [ALICE tier 2 cluster](https://wiki.alice.universiteitleiden.nl/index.php?title=Getting_an_account). Please go [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/installAMUSE.md/_edit#using-amuse-on-leiden-observatory-systems-without-installing)
+### MacOS (arm64/Intel)
+Being the owner of a Macbook you can successfully use a portion of the AMUSE pacakges. The best user experience is using the conda package manager, since it can install the compilers such as clang, gfortran and other dependencies in the environment. Please proceed to the instructions [here (to be uploaded))]
+
+More to follow
+### Windows
+In this case I recommend to use the windows subsystem for Linux to install AMUSE in.
+
+More to follow
+
+### Linux
+You can just follow the instructions for installing your dependencies and then install everything via pip / compile from scratch.
+
+More to follow
+
+
 ## On conda and virtual environments:
 First of all, let me advice you to always use virtual environments. It costs you only one command every time you open the terminal to activate the right environment, but breaking your installation (without any noticeable errors!) because you are doing 2-3-4-...-N projects with your one golden Python install is just bad practice and easy to avoid! 
 
@@ -18,18 +39,29 @@ After creating this a `name_of_this_virtual_environment` directory is created wi
 source name_of_this_virtual_environment/bin/activate
 ```
 The primary benefit of this is that now your virtual environment is in the same directory as your project (if you ran the command in the right spot). Now you can continue to install things, don't forget to load Python and the virtual environment on every reopening of your terminal!
-
-## Installation AMUSE from source:
-Please refer to [this page](https://amuse.readthedocs.io/en/latest/install/howto-install-AMUSE.html) for the complete installation instructions. This is preferable if you have a personal system that you want to use AMUSE on.
++
+## Installation AMUSE with the right dependencies
+This is preferable if you have a personal system that you want to use AMUSE on. Pip installation is great for linux as many wheels are built for this target, in the case of MacOS and other platforms you will need to compile from source.
 ### Notes on installation from pypi
 Sometimes the installer of the default `amuse` package will fail to install some packages and not install everything, in this case you can always install AMUSE by just installing each package you need:
 ```
 pip install amuse-framework
 pip install amuse-$(community_code_name)
 ```
-### Notes on compilation from scratch
-You will only succesfully install packages you have the right dependencies for, make sure you have gcc, fortran, nvidia installed correctly before attempting this. At the end, verify that the codes for the course are in the list. If not they are not, check out the error for the specific code.
+### Notes on compilation from the source 
+You will only succesfully install packages you have the right dependencies for, make sure you have gcc, fortran, nvidia installed correctly before attempting this. At the end, verify that the codes that you need are in the succesfully installed list. If not they are not, check out the error for the specific code. 
 
+In order to install from the source you first need to clone amuse from github:
+```
+git clone https://github.com/amusecode/amuse.git
+```
+After that you need to go into the directory, pip install the package and run the develop_build (which actually tries to compile all packages!):
+```
+cd amuse
+pip install -r requirements.txt
+pip install -e .
+python setup.py develop_build
+```
 ## Using AMUSE on Leiden Observatory systems without installing
 At the Leiden observatory, most scientific software is available via the `module` system. To see which software you can access on the pc, use the following command:
 ```bash
@@ -75,3 +107,8 @@ You will need to install the following things:
 - [Install the vscode ssh plugin](https://code.visualstudio.com/docs/remote/troubleshooting#_installing-a-supported-ssh-client)
 Then you can follow [these instructions](https://code.visualstudio.com/docs/remote/ssh-tutorial) to login to your pczaal.ssh.strw.leidenuniv.nl of choice! 
 
+
+
+
+### Footnote
+Please refer to [this page](https://amuse.readthedocs.io/en/latest/install/howto-install-AMUSE.html) for the complete installation instructions.
