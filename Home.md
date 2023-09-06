@@ -14,8 +14,8 @@ projects and present their work.
  * [e-Prospectus link](https://studiegids.universiteitleiden.nl/en/courses/117612/simulation-and-modeling-in-astrophysics-amuse)
 
 ### Lectures are weekly on Wednesdays from 6 September to 13 December (except 15 November):
- * 11:00-12:45 (lectures)
- * 13:15-16:15 (working lecture)
+ * 11:00-12:45 (lectures) HL411
+ * 13:15-16:15 (working lecture) HL411
  
 ### Final evaluation: Report and Presentations
  * Preliminary: 20 December
