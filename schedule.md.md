@@ -12,23 +12,25 @@ Lectures and workshops
 ### 6 September: 
 - Introducing Simulation and Modeling in Astrophysics
 - Install AMUSE [instructions here](installAMUSE.md)
-- read chapter 1 of the AMUSE book
+- Read Chapter 1 of the AMUSE book
 - Discuss and make the week's tutorials: scalar_units.ipynb and particles.ipynb
 - chose a top500 supercomputer to report on concerning its energy consumption
 
 ### 13 September
-- Lecture: gravitational dynamics
-- Prepare for lecture: read chapter 2.
+- You should have accomplished: read chapter 1 and make the notebooks.
+- Prepare for the lecture: read chapter 2.
+- Lecture: Gravitational dynamics and principle coding skills
+- first report on selected TOP500 computer
 - Discuss and make the week's tutorial: running_an_Nbody_code.ipynb
 
 ### 20 September
 - Lecture: Stellar evolution
-- Prepare for lecture: read chapter 3.
+- Prepare for the lecture: read chapter 3.
 - Discuss and make the week's tutorial: Nemesis_and_the_Sun.ipynb and running_stellar_evolution.ipynb
 
 ### 27 September
 - Lecture: Fundamental coupling strategies
-- Prepare for lecture: read chapter 4
+- Prepare for the lecture: read chapter 4
 - Discuss and make the week's tutorial: running_Nbody_with_stellar.ipynb
 - Submit: **Report on top500 supercomputer**
 
