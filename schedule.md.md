@@ -39,7 +39,6 @@ Lectures and workshops
  - Lecture: Hydrodynamics
 - Discuss and make the week's tutorial: running_Nbody_with_stellar.ipynb
 - Preparation for the lecture
-   - Deadline for Assignment 1: Supercomputers500
    - Read chapter 5: Hydrodynamics
 - Working lecture:
   - Discussion of the week's tutorials
