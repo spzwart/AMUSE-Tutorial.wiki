@@ -13,7 +13,6 @@ Lectures and workshops
 - Introducing Simulation and Modeling in Astrophysics
 - Install AMUSE [instructions here](installAMUSE.md)
 - Read Chapter 1 of the AMUSE book
-- Discuss and make the week's tutorials: scalar_units.ipynb and particles.ipynb
 - chose a top500 supercomputer to report on concerning its energy consumption
 
 ### 13 September
@@ -21,24 +20,24 @@ Lectures and workshops
 - Prepare for the lecture: read chapter 2.
 - Lecture: Gravitational dynamics and principle coding skills
 - first report on selected TOP500 computer
-- Discuss and make the week's tutorial: running_an_Nbody_code.ipynb
+- Discuss and make the week's tutorials: scalar_units.ipynb and particles.ipynb
 
 ### 20 September
 - Lecture: Stellar evolution
 - Prepare for the lecture: read chapter 3.
-- Discuss and make the week's tutorial: Nemesis_and_the_Sun.ipynb and running_stellar_evolution.ipynb
+- Discuss and make the week's tutorial: running_an_Nbody_code.ipynb
 
 ### 27 September
 - Lecture: Fundamental coupling strategies
 - Prepare for the lecture: read chapter 4
-- Discuss and make the week's tutorial: running_Nbody_with_stellar.ipynb
+- Discuss and make the week's tutorial: Nemesis_and_the_Sun.ipynb and running_stellar_evolution.ipynb
 - Submit: **Report on top500 supercomputer**
 
 ### 4 October:
  - Guest lecture: dr. Thomas Wijnen: circum-stellar disks interacting with the interstellar medium.
   - Read the paper: [Changes in orientation and shape of protoplanetary discs moving through an ambient medium](https://ui.adsabs.harvard.edu/abs/2017A%26A...604A..88W/abstract)
  - Lecture: Hydrodynamics
- - Discuss and make the week's tutorial: running_hydrodynamics.ipynb
+- Discuss and make the week's tutorial: running_Nbody_with_stellar.ipynb
 - Preparation for the lecture
    - Deadline for Assignment 1: Supercomputers500
    - Read chapter 5: Hydrodynamics
@@ -63,23 +62,24 @@ Lectures and workshops
 - Working lecture:
   - Define the project (discuss project plans within the team and with the TAs)
   - Discussion of the week's tutorials
-  - Make the tutorial: bridge_gravity_with_hydro.ipynb
+  - Make the tutorial: running_hydrodynamics.ipynb
 
 ### 25 October:
 - Lecture: presentation of project ideas:
    - 15 minutes per team 
    - 15 minutes discussion.
 - Working lecture: 
-  - Make the tutorial: running_radiative_transport.ipynb
+  - Make the tutorial: bridge_gravity_with_hydro.ipynb
 
 ### 1 November:
 - Lecture:
 - Working lecture:
   - Make team-git repository and share it with teacher and TAs
-  - Make the tutorial: high_order_bridge.ipynb and hierachical_bridges.ipynb
+  - Make the tutorial: running_radiative_transport.ipynb
 
 ### 8 November:
 - Mainly work on the project
+- Make tutorial: high_order_bridge.ipynb and hierachical_bridges.ipynb
 
 ### 15 November:
 - Work on the project
