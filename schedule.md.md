@@ -31,7 +31,6 @@ Lectures and workshops
 - Lecture: Fundamental coupling strategies
 - Prepare for the lecture: read chapter 4
 - Discuss and make the week's tutorial: Nemesis_and_the_Sun.ipynb and running_stellar_evolution.ipynb
-- Submit: **Report on top500 supercomputer**
 
 ### 4 October:
  - Guest lecture: dr. Thomas Wijnen: circum-stellar disks interacting with the interstellar medium.
@@ -43,6 +42,7 @@ Lectures and workshops
 - Working lecture:
   - Discussion of the week's tutorials
   - Assemble teams, brainstorming session
+- Submit: **Report on top500 supercomputer**
 
 ### 11 October:
 - Lecture: Guest lecture: dr. Steven Rieder
