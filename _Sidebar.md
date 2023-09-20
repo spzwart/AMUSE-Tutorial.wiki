@@ -3,6 +3,7 @@
  * [Communication](communication.md)
  * [Schedule](schedule.md)
  * [Requirements](requirements.md)
+ * [Assignments](assignments.md)
  * [Assessment](assessment.md)
  * [Documentation and manuals](manuals.md)
  * [Project inspiration](projects.md)
