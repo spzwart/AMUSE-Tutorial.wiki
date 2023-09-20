@@ -1,3 +1,3 @@
 # Assignments:
-. Green Supercomputer [greensuper_template](greensuper_template)
-. Write AMUSE script with the help of ChatGPT
+. Green Supercomputer [greensuper report template](greensuper_template.md)
+. Write AMUSE script with the help of ChatGPT (ChatGPT_assignment.md)
