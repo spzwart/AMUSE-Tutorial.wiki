@@ -64,21 +64,21 @@ Lectures and workshops
   - Make the tutorial: running_hydrodynamics.ipynb
 
 ### 25 October:
-- Lecture: presentation of project ideas:
-   - 15 minutes per team 
-   - 15 minutes discussion.
+- Working time: define your project
 - Working lecture: 
   - Make the tutorial: bridge_gravity_with_hydro.ipynb
 
 ### 1 November:
-- Lecture:
+- Lecture: presentation of project ideas:
+   - 15 minutes per team 
+   - 15 minutes discussion.
 - Working lecture:
   - Make team-git repository and share it with teacher and TAs
-  - Make the tutorial: running_radiative_transport.ipynb
+  - Make the tutorial (optional): running_radiative_transport.ipynb
 
 ### 8 November:
 - Mainly work on the project
-- Make tutorial: high_order_bridge.ipynb and hierachical_bridges.ipynb
+- Make tutorial (optional): high_order_bridge.ipynb and hierachical_bridges.ipynb
 
 ### 15 November:
 - Work on the project
