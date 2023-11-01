@@ -73,6 +73,7 @@ Lectures and workshops
    - 15 minutes per team 
    - 15 minutes discussion.
 - Working lecture:
+  - Upload your slides to your team git repository.
   - Make team-git repository and share it with teacher and TAs
   - Make the tutorial (optional): running_radiative_transport.ipynb
 
