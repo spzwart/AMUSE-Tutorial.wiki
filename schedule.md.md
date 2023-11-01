@@ -95,6 +95,7 @@ Lectures and workshops
 
 ### 13 December:
 - Work on the project
+- Presentation of group 3
 
 ### 20 December:
  - Presentations 20 minutes plus 10 minutes of discussion
