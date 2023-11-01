@@ -83,7 +83,6 @@ Lectures and workshops
 
 ### 15 November:
 - Work on the project
-- determine passing grade performance on project
 
 ### 22 November:
  - Mid-project individual progress meeting.
