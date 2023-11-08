@@ -82,13 +82,13 @@ Lectures and workshops
 - Make tutorial (optional): high_order_bridge.ipynb and hierachical_bridges.ipynb
 
 ### 15 November:
-- Mid-project individual progress meeting for groups 1-4.
+- No class
 
 ### 22 November:
- - Mid-project individual progress meeting for groups 5-8.
+ - Mid-project individual progress meeting for groups 1-4.
 
 ### 29 November:
-- Work on the project
+ - Mid-project individual progress meeting for groups 4-8.
  
 ### 6 December:
 - Work on the project
