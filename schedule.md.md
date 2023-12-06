@@ -98,7 +98,7 @@ Lectures and workshops
 - Presentation of group 3
 
 ### 20 December:
- - Presentations 20 minutes plus 10 minutes of discussion
+ - Presentations 15 minutes plus 10 minutes of discussion
  - **Submit presentation slides**
 
 ### 22 December:
