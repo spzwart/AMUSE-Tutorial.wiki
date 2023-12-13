@@ -104,30 +104,37 @@ Lectures and workshops
 SCHEDULE
 
 11:00 - 11:15. Presentation *Group 7.
+
 11:15 - 11:25. Questions.
 
 11:30 - 11:45. Presentation Group 5.
+
 11:45 - 11:55. Questions.
 
 COFFEE BREAK 
 
 12:15 - 12:30. Presentation Group 1.
+
 12:30 - 12:40. Questions.
 
 LUNCH BREAK
 
 13:30 - 13:45. Presentation Group 8.
+
 13:45 - 13:55. Questions.
 
 14:00 - 14:15. Presentation Group 6.
+
 14:15 - 14:25. Questions.
 
 COFFEE BREAK
 
 14:45 - 15:00. Presentation Group 4.
+
 15:00 - 15:10. Questions.
 
 15:10 - 15:25. Presentation Group 2.
+
 15:25 - 15:35. Questions.
 
 ### 22 December:
