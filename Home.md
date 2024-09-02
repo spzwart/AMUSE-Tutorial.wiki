@@ -12,7 +12,7 @@ projects and present their work.
 
 ### Further information:
  * [e-Prospectus link](https://studiegids.universiteitleiden.nl/en/courses/130588/simulation-and-modeling-in-astrophysics-amuse)
- * [Brightspace](https://brightspace.universiteitleiden.nl/d2l/home/331539)
+ * [Brightspace](https://brightspace.universiteitleiden.nl/d2l/home/331539) (but we won't be using it much)
 
 ### Lectures are weekly on Wednesdays from 6 September to 13 December (except 15 November):
  * 11:00-12:45 (lectures) BW0.29  (on Sept 4, 18, Oct 2, and Dec 4), and in BW0.18 (on Sept 11, 25, Oct 9, 16, 23, 30, Nov 13, 20, 27, and Dec 11)
