@@ -13,7 +13,7 @@ an enormously broad spectrum of calculations.
 
 AMUSE focuses on simulations in which one or more of the
 following phenomena dominate: gravity, hydrodynamics, stellar
-evolution, and radiative transport. Some problems will prove to be
+evolution, radiative transport or chemistry. Some problems will prove to be
 harder than others. 
 
 We will assess the complexity of your selected problem, but more
