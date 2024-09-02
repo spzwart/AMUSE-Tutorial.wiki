@@ -51,7 +51,6 @@ Here are some links to resources you might want to read.
 
 ## SMART:
  * [Basic instructions](https://www.smartsheet.com/blog/essential-guide-writing-smart-goals)
- * [Objective helper](https://www.pcpgj.com/wp-content/uploads/2013/01/SMART-Goal-Packet-PCP.pdf)
 
 ## Project management:
  * [Agile project management](https://www.atlassian.com/agile/project-management)
