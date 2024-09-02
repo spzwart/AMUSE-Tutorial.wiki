@@ -6,7 +6,7 @@ completed the installation of AMUSE and have conducted preliminary
 assignments using units and particles. However, at this stage, you
 haven't yet engaged in a fully rewarding numerical simulation.
 
-To better prepare for our lecture on September 27th, we encourage you
+To better prepare for our lecture on September 11th, we encourage you
 to utilize ChatGPT to enhance your understanding of AMUSE.
 
 Please follow these steps:
