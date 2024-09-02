@@ -6,4 +6,5 @@
 
 1. ChatGPT assignmnet
    1. [Write AMUSE script with the help of ChatGPT](ChatGPT_assignment.md).
-   1. ddd
+   1. [Write AMUSE script with the help of ChatGPT](ChatGPT_AMUSEscript.md).
+   1. [Analyze a challanging proposition](chatGPT_proposition.md).
