@@ -9,30 +9,30 @@ Lectures and workshops
 - The tutorials have to be submitted as pdf via Brightspace before 6pm of the Monday after the working lecture.
 - If needed for your project, you can get an ALICE account by sending [e-mail](mailto:helpdesk@alice.leidenuniv.nl?subject=Account%20ALICE).
  
-### 6 September: 
+### 3 September: 
 - Introducing Simulation and Modeling in Astrophysics
 - Install AMUSE [instructions here](installAMUSE.md)
 - Read Chapter 1 of the AMUSE book
 - chose a top500 supercomputer to report on concerning its energy consumption
 
-### 13 September
+### 11 September
 - You should have accomplished: read chapter 1 and make the notebooks.
 - Prepare for the lecture: read chapter 2.
 - Lecture: Gravitational dynamics and principle coding skills
 - first report on selected TOP500 computer
 - Discuss and make the week's tutorials: scalar_units.ipynb and particles.ipynb
 
-### 20 September
+### 18 September
 - Lecture: Stellar evolution
 - Prepare for the lecture: read chapter 3.
 - Discuss and make the week's tutorial: running_an_Nbody_code.ipynb
 
-### 27 September
+### 25 September
 - Lecture: Fundamental coupling strategies
 - Prepare for the lecture: read chapter 4
 - Discuss and make the week's tutorial: Nemesis_and_the_Sun.ipynb and running_stellar_evolution.ipynb
 
-### 4 October:
+### 2 October:
  - Guest lecture: dr. Thomas Wijnen: circum-stellar disks interacting with the interstellar medium.
   - Read the paper: [Changes in orientation and shape of protoplanetary discs moving through an ambient medium](https://ui.adsabs.harvard.edu/abs/2017A%26A...604A..88W/abstract)
  - Lecture: Hydrodynamics
@@ -44,7 +44,7 @@ Lectures and workshops
   - Assemble teams, brainstorming session
 - Submit: **Report on top500 supercomputer**
 
-### 11 October:
+### 9 October:
 - Lecture: Guest lecture: dr. Steven Rieder
 - Preparation for the lecture:
   - Read the paper: [The formation and early evolution of embedded star clusters in spiral galaxies](https://ui.adsabs.harvard.edu/abs/2022MNRAS.509.6155R/abstract)
@@ -54,7 +54,7 @@ Lectures and workshops
   - Make tutorial: `running_Nbody_with_collisions.ipynb`
   - Make tutorial: `bridged_Nbody_with_Galaxy.ipynb`
 
-### 18 October:
+### 16 October:
 - Lecture: Radiative transport and advanced coupling strategies
 - Preparation for the lecture:
  - Read chapter 6: Radiative transfer
@@ -63,12 +63,12 @@ Lectures and workshops
   - Discussion of the week's tutorials
   - Make the tutorial: running_hydrodynamics.ipynb
 
-### 25 October:
+### 23 October:
 - Working time: define your project
 - Working lecture: 
   - Make the tutorial: bridge_gravity_with_hydro.ipynb
 
-### 1 November:
+### 30 October:
 - Lecture: presentation of project ideas:
    - 15 minutes per team 
    - 15 minutes discussion.
@@ -77,63 +77,59 @@ Lectures and workshops
   - Make team-git repository and share it with teacher and TAs
   - Make the tutorial (optional): running_radiative_transport.ipynb
 
-### 8 November:
+### 13 November:
 - Mainly work on the project
 - Make tutorial (optional): high_order_bridge.ipynb and hierachical_bridges.ipynb
 
-### 15 November:
+### 20 November:
 - No class
 
-### 22 November:
+### 27 November:
  - Mid-project individual progress meeting for groups 1-4.
 
-### 29 November:
+### 4 November:
  - Mid-project individual progress meeting for groups 4-8.
  
-### 6 December:
+### 11 December:
 - Work on the project
 
-### 13 December:
-- Work on the project
-- Presentation of group 3
-
-### 20 December:
+### 18 December:
  - Presentations 15 minutes plus 10 minutes of discussion
- - **Submit presentation slides to your Github**
+ - **Submit presentation slides to your GitHub**
 
 SCHEDULE
 
-11:00 - 11:15. Presentation *Group 7.
+11:00 - 11:15. Presentation Group 1
 
 11:15 - 11:25. Questions.
 
-11:30 - 11:45. Presentation Group 5.
+11:30 - 11:45. Presentation Group 2.
 
 11:45 - 11:55. Questions.
 
 COFFEE BREAK 
 
-12:15 - 12:30. Presentation Group 1.
+12:15 - 12:30. Presentation Group 3.
 
 12:30 - 12:40. Questions.
 
 LUNCH BREAK
 
-13:30 - 13:45. Presentation Group 8.
+13:30 - 13:45. Presentation Group 4.
 
 13:45 - 13:55. Questions.
 
-14:00 - 14:15. Presentation Group 6.
+14:00 - 14:15. Presentation Group 5.
 
 14:15 - 14:25. Questions.
 
 COFFEE BREAK
 
-14:45 - 15:00. Presentation Group 4.
+14:45 - 15:00. Presentation Group 6.
 
 15:00 - 15:10. Questions.
 
-15:10 - 15:25. Presentation Group 2.
+15:10 - 15:25. Presentation Group 7.
 
 15:25 - 15:35. Questions.
 
