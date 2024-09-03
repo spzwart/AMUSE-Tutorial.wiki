@@ -16,7 +16,7 @@ Lectures and workshops
 - make assignments 2, 3 and 4 from [here](assignments.md)
 
 ### 11 September
-- You should have accomplished: read chapter 1 and make the notebooks [assignment 2](assignments.md).
+- You should have accomplished: read chapter 1 and make the notebooks [assignment 3](assignments.md).
 - Prepare for the lecture: read chapter 2.
 - Lecture: Gravitational dynamics and principle coding skills
 - first report on selected TOP500 computer
