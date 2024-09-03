@@ -1,6 +1,7 @@
 # Assignments:
 
 1. Install AMUSE on your laptop, and test your installation.
+[Here](https://github.com/LourensVeen/amuse-course) are some instructions.
 
 1. Green Supercomputer [greensuper report template](greensuper_template.md).
 
