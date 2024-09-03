@@ -16,6 +16,7 @@ Lectures and workshops
 - make assignments 2, 3 and 4 from [here](assignments.md)
 
 ### 11 September
+- Guest lecture by Lourens Veen
 - You should have accomplished: read chapter 1 and make the notebooks [assignment 3](assignments.md).
 - Prepare for the lecture: read chapter 2.
 - Lecture: principle coding skills
@@ -33,9 +34,8 @@ Lectures and workshops
 - Discuss and make the week's tutorial: Nemesis_and_the_Sun.ipynb and running_stellar_evolution.ipynb
 
 ### 2 October:
- - Guest lecture: dr. Thomas Wijnen: circum-stellar disks interacting with the interstellar medium.
-  - Read the paper: [Changes in orientation and shape of protoplanetary discs moving through an ambient medium](https://ui.adsabs.harvard.edu/abs/2017A%26A...604A..88W/abstract)
- - Lecture: Fundamental coupling strategies
+- Lecture: Fundamental coupling strategies
+- Read the paper: [Changes in orientation and shape of protoplanetary discs moving through an ambient medium](https://ui.adsabs.harvard.edu/abs/2017A%26A...604A..88W/abstract)
 - Discuss and make the week's tutorial: running_Nbody_with_stellar.ipynb
 - Preparation for the lecture
    - Read chapter 5: Hydrodynamics
@@ -45,7 +45,7 @@ Lectures and workshops
 - Submit: **Report on top500 supercomputer**
 
 ### 9 October:
-- Lecture: Radiative transfer
+- Guest lecture: dr. Thomas Wijnen: circum-stellar disks interacting with the interstellar medium.
 - Preparation for the lecture:
   - Read the paper: [The formation and early evolution of embedded star clusters in spiral galaxies](https://ui.adsabs.harvard.edu/abs/2022MNRAS.509.6155R/abstract)
   - Make triples
@@ -55,7 +55,7 @@ Lectures and workshops
   - Make tutorial: `bridged_Nbody_with_Galaxy.ipynb`
 
 ### 16 October:
-- Lecture: advanced coupling strategies
+- Lecture: Radiative transfer
 - Preparation for the lecture:
  - Read chapter 6: Radiative transfer
 - Working lecture:
@@ -64,6 +64,7 @@ Lectures and workshops
   - Make the tutorial: running_hydrodynamics.ipynb
 
 ### 23 October:
+- Lecture: advanced coupling strategies
 - Working time: define your project
 - Working lecture: 
   - Make the tutorial: bridge_gravity_with_hydro.ipynb
@@ -82,7 +83,7 @@ Lectures and workshops
 - Make tutorial (optional): high_order_bridge.ipynb and hierachical_bridges.ipynb
 
 ### 20 November:
-- No class
+- Work on project
 
 ### 27 November:
  - Mid-project individual progress meeting for groups 1-4.
