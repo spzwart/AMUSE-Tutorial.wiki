@@ -13,6 +13,7 @@ Lectures and workshops
 - Introducing Simulation and Modeling in Astrophysics
 - Install AMUSE [instructions here](https://github.com/LourensVeen/amuse-course)
 - Read Chapter 1 of the AMUSE book
+- make assignments 2, 3 and 4 from [here](assignments.md)
 - chose a top500 supercomputer to report on concerning its energy consumption
 
 ### 11 September
