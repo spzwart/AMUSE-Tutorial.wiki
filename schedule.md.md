@@ -9,7 +9,7 @@ Lectures and workshops
 - The tutorials have to be submitted as pdf via Brightspace before 6pm of the Monday after the working lecture.
 - If needed for your project, you can get an ALICE account by sending [e-mail](mailto:helpdesk@alice.leidenuniv.nl?subject=Account%20ALICE).
  
-### 3 September: 
+### 4 September: 
 - Introducing Simulation and Modeling in Astrophysics
 - Install AMUSE [instructions here](https://github.com/LourensVeen/amuse-course)
 - Read Chapter 1 of the AMUSE book
