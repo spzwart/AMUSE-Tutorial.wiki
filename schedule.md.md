@@ -18,24 +18,24 @@ Lectures and workshops
 ### 11 September
 - You should have accomplished: read chapter 1 and make the notebooks [assignment 3](assignments.md).
 - Prepare for the lecture: read chapter 2.
-- Lecture: Gravitational dynamics and principle coding skills
+- Lecture: principle coding skills
 - first report on selected TOP500 computer
 - Discuss and make the week's tutorials: scalar_units.ipynb and particles.ipynb
 
 ### 18 September
-- Lecture: Stellar evolution
+- Lecture: Gravitational dynamics
 - Prepare for the lecture: read chapter 3.
 - Discuss and make the week's tutorial: running_an_Nbody_code.ipynb
 
 ### 25 September
-- Lecture: Fundamental coupling strategies
+- Lecture: Stellar evolution
 - Prepare for the lecture: read chapter 4
 - Discuss and make the week's tutorial: Nemesis_and_the_Sun.ipynb and running_stellar_evolution.ipynb
 
 ### 2 October:
  - Guest lecture: dr. Thomas Wijnen: circum-stellar disks interacting with the interstellar medium.
   - Read the paper: [Changes in orientation and shape of protoplanetary discs moving through an ambient medium](https://ui.adsabs.harvard.edu/abs/2017A%26A...604A..88W/abstract)
- - Lecture: Hydrodynamics
+ - Lecture: Fundamental coupling strategies
 - Discuss and make the week's tutorial: running_Nbody_with_stellar.ipynb
 - Preparation for the lecture
    - Read chapter 5: Hydrodynamics
@@ -45,7 +45,7 @@ Lectures and workshops
 - Submit: **Report on top500 supercomputer**
 
 ### 9 October:
-- Lecture: Guest lecture: dr. Steven Rieder
+- Lecture: Radiative transfer
 - Preparation for the lecture:
   - Read the paper: [The formation and early evolution of embedded star clusters in spiral galaxies](https://ui.adsabs.harvard.edu/abs/2022MNRAS.509.6155R/abstract)
   - Make triples
@@ -55,7 +55,7 @@ Lectures and workshops
   - Make tutorial: `bridged_Nbody_with_Galaxy.ipynb`
 
 ### 16 October:
-- Lecture: Radiative transport and advanced coupling strategies
+- Lecture: advanced coupling strategies
 - Preparation for the lecture:
  - Read chapter 6: Radiative transfer
 - Working lecture:
