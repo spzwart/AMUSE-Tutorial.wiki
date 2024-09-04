@@ -19,4 +19,5 @@ projects and present their work.
  * 13:15-16:15 (working lecture) BW0.08
  
 ### Final evaluation: Report and Presentations
- * Preliminary: 18 December
+ * Presentations: December 18th during the lectures.
+ * Report and code deadline (no commits to repository after this!): December 22nd 23:59 CET
