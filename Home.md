@@ -17,8 +17,9 @@ projects and present their work.
 ### Lectures are weekly on Wednesdays from 6 September to 13 December (except 15 November):
  * 11:00-12:45 (lectures) BW0.29  (on Sept 4, 18, Oct 2, and Dec 4), and in BW0.18 (on Sept 11, 25, Oct 9, 16, 23, 30, Nov 13, 20, 27, and Dec 11)
  * 13:15-16:15 (working lecture) BW0.08
-A full schedule of the lectures, topics and exercises can be found here: [schedule]
- 
+
+A full schedule of the lectures, topics and exercises can be found [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/schedule.md) 
+
 ### Final evaluation: Report and Presentations
  * Presentations: December 18th during the lectures.
  * Report and code deadline (no commits to repository after this!): December 22nd 23:59 CET
