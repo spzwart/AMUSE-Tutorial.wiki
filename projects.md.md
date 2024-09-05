@@ -2,8 +2,9 @@
 
 ## Inspiration from papers published in 2024
 
-* In [An Earth-Mass Planet and a Brown Dwarf in Orbit Around a White Dwarf](https://arxiv.org/abs/2409.02157) the authors discuss the discovery of a planet and a brown dwarf orbiting a white dwarf. They arrive at two possible scenario's for the formation of this system. By modeling the gravitational, stellar and hydrodynamical evolution of the system, one can use the eccentricities of the two orbiting minor bodies to constrain which of the two scenario's is most feasible, or at least have a prediction for furture observations.
+* In [An Earth-Mass Planet and a Brown Dwarf in Orbit Around a White Dwarf](https://arxiv.org/abs/2409.02157) the authors discuss the discovery of a planet and a brown dwarf orbiting a white dwarf. They arrive at two possible scenarios for the formation of this system. By modeling the gravitational, stellar and hydrodynamical evolution of the system, one can use the eccentricities of the two orbiting minor bodies to constrain which of the two scenarios is most feasible, or at least have a prediction for future observations.
 
+* in [Quasi-periodic X-ray eruptions years after a nearby tidal disruption event](https://arxiv.org/abs/2409.02181_ the authors argue that quasi-periodic x-ray eruptions may be the result of the spaghettification of a star when it gets to close to a central galactic black hole. Part of the star accretes onto the black hole, resulting in x-ray flares. This process can be simulated with a combination of gravity and hydrodynamics, modelling the spaghettification of the star, and the subsequent formation of a clumpy accretion disk.
 
 ## Other possible projects
 
