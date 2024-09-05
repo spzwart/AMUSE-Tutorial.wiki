@@ -2,7 +2,7 @@
 
 ## Inspiration from papers published in 2024
 
-in [An Earth-Mass Planet and a Brown Dwarf in Orbit Around a White Dwarf](https://arxiv.org/abs/2409.02157) the authors discuss the discovery of a planet and a brown dwarf orbiting a white dwarf. They arrive at two possible scenario's for the formation of this system. By modeling the gravitational, stellar and hydrodynamical evolution of the system, one can use the eccentricities of the two orbiting minor bodies to constrain which of the two scenario's is most feasible, or at least have a prediction for furture observations.
+* In [An Earth-Mass Planet and a Brown Dwarf in Orbit Around a White Dwarf](https://arxiv.org/abs/2409.02157) the authors discuss the discovery of a planet and a brown dwarf orbiting a white dwarf. They arrive at two possible scenario's for the formation of this system. By modeling the gravitational, stellar and hydrodynamical evolution of the system, one can use the eccentricities of the two orbiting minor bodies to constrain which of the two scenario's is most feasible, or at least have a prediction for furture observations.
 
 
 ## Other possible projects
