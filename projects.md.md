@@ -1,5 +1,12 @@
 # Project Inspiration
 
+## Inspiration from papers published in 2024
+
+in [An Earth-Mass Planet and a Brown Dwarf in Orbit Around a White Dwarf](https://arxiv.org/abs/2409.02157) the authors discuss the discovery of a planet and a brown dwarf orbiting a white dwarf. They arrive at two possible scenario's for the formation of this system. By modeling the gravitational, stellar and hydrodynamical evolution of the system, one can use the eccentricities of the two orbiting minor bodies to constrain which of the two scenario's is most feasible, or at least have a prediction for furture observations.
+
+
+## Other possible projects
+
 * **Star formation history through double white dwarfs with LISA** The future LISA space-based gravitational wave detector can detect tens of thousands of double white dwarfs in the Milky Way, enabling population statistics. Use stellar evolution models to simulate this population. Can the properties of this population tell us something about the Milky Way's star formation history? For background on the gravitational wave aspect, ask Martijn.
 * **Dynamical evolution of clusters in dispersing clouds** Use gravitational dynamics coupled to a background potential to simulate the dynamics of a star cluster embedded in a dispersing gas cloud. Does the cluster remain bound? Does it shrink or expand? How does this depend on the ratio of the cloud mass versus the cluster mass?
 * **GMC dispersal by stellar wind feedback from runaway stars** Massive stars can be ejected from their birth clusters at high velocities and potentially affect the interstellar medium with feedback from stellar winds or radiation feedback. If a runaway star encounters a collapsing giant molecular cloud (GMC) that is about to form stars, can its stellar winds disrupt the process of star formation? How does this depend on the cloud mass, runaway star mass, or velocity?
