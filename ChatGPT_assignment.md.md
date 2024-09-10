@@ -36,7 +36,7 @@ intended objectives. If there are any errors, troubleshoot and rectify
 them until the script runs successfully with the desired parameters.
 
 Next, extend the script to search for binaries every 1 million years
-(1 Myr). When the first 10,000 binaries are found, halt the code and
+(1 Myr). When the first 20 binaries are found, halt the code and
 save the last snapshot.
 
 Write a new script that reads this final snapshot, identifies the binary (which you know should exist), and calculates its Keplerian (orbital) elements.
