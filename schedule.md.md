@@ -81,8 +81,6 @@ Lectures and workshops
 ### 30 October:
 - Student Lecture: Code-coupling strategies and bridge
      - Britt, Lucas and Sanne
-     - 15 minutes per team 
-     - 15 minutes discussion.
 - Working lecture:
   - Upload your slides to your team git repository.
   - Make team-git repository and share it with teacher and TAs
