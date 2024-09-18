@@ -53,8 +53,8 @@ Lectures and workshops
   - Make triples
 - Working lecture:
   - Discussion of the week's tutorials
-  - Make tutorial: `running_Nbody_with_collisions.ipynb`
-  - Make tutorial: `bridged_Nbody_with_Galaxy.ipynb`
+  - Make tutorial: [07 - Running_Nbody_with_collisions.ipynb](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
+  - Make tutorial: [08 - Bridged_Nbody_with_Galaxy.ipynb](https://github.com/amusecode/Tutorial/blob/main/08%20-%20Bridged_Nbody_with_Galaxy.ipynb)
 
 ### 16 October:
 - Lecture: Radiative transfer
@@ -63,7 +63,7 @@ Lectures and workshops
 - Working lecture:
   - Define the project (discuss project plans within the team and with the TAs)
   - Discussion of the week's tutorials
-  - Make the tutorial: running_hydrodynamics.ipynb
+  - Make the tutorial: [running_hydrodynamics.ipynb](https://github.com/amusecode/Tutorial/blob/main/running_hydrodynamics.ipynb)
 
 ### 23 October:
 - Lecture: advanced coupling strategies
@@ -78,7 +78,7 @@ Lectures and workshops
 - Working lecture:
   - Upload your slides to your team git repository.
   - Make team-git repository and share it with teacher and TAs
-  - Make the tutorial (optional): running_radiative_transport.ipynb
+  - Make the tutorial (optional): [20 - Radiative_transfer_preparations.ipynb](https://github.com/amusecode/Tutorial/blob/main/20%20-%20Radiative_transfer_preparations.ipynb)
 
 ### 13 November:
 - Mainly work on the project
