@@ -26,7 +26,9 @@ Lectures and workshops
 ### 18 September
 - Lecture: Gravitational dynamics
 - Prepare for the lecture: read chapter 3.
-- Discuss and make the week's tutorial: running_an_Nbody_code.ipynb
+- Discuss and make the week's tutorial: 
+  - [03 - Nemesis_and_the_Sun.ipynb[(https://github.com/amusecode/Tutorial/blob/main/03%20-%20Nemesis_and_the_Sun.ipynb)
+  - [04 - running_an_Nbody_code.ipynb](https://github.com/amusecode/Tutorial/blob/main/04%20-%20Running_an_Nbody_code.ipynb)
 
 ### 25 September
 - Lecture: Stellar evolution
