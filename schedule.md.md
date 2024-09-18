@@ -18,7 +18,6 @@ Lectures and workshops
 ### 11 September
 - Guest lecture by Lourens Veen
 - You should have accomplished: read chapter 1 and make the notebooks [assignment 3](assignments.md).
-- Prepare for the lecture: read chapter 2.
 - Lecture: principle coding skills
 - first report on selected TOP500 computer
 - Make tutorials: 
@@ -28,14 +27,13 @@ Lectures and workshops
 
 ### 18 September
 - Lecture: General discussion
-- Prepare for the lecture: read chapter 3.
 - Discuss and make the week's tutorial: 
   - [03 - Nemesis_and_the_Sun.ipynb](https://github.com/amusecode/Tutorial/blob/main/03%20-%20Nemesis_and_the_Sun.ipynb)
   - [04 - running_an_Nbody_code.ipynb](https://github.com/amusecode/Tutorial/blob/main/04%20-%20Running_an_Nbody_code.ipynb)
 
 ### 25 September
 - Lecture: Start projects
-- Prepare for the lecture: read chapter 4
+- Preparation for next week's lecture: read Chapter 2 'Gravitational Dynamics'
 - Discuss and make the week's tutorial.
 
 ### 2 October:
@@ -43,8 +41,7 @@ Lectures and workshops
    - Yannick, Lucas, Tim and Marco, Leonor
 - Read the paper: [Changes in orientation and shape of protoplanetary discs moving through an ambient medium](https://ui.adsabs.harvard.edu/abs/2017A%26A...604A..88W/abstract)
 - Discuss and make the week's tutorial: running_Nbody_with_stellar.ipynb
-- Preparation for the lecture
-   - Read chapter 5: Hydrodynamics
+- Preparation for next week's lecture: read Chapter 3 'Stellar Structure and Evolution'
 - Working lecture:
   - Discussion of the week's tutorials
   - Assemble teams, brainstorming session
@@ -53,8 +50,7 @@ Lectures and workshops
 ### 9 October:
 - Student lecture: Stellar evolution
     - Sowmya, Chloe, Tessa
-- Preparation for the lecture:
-  - Read the paper: [The formation and early evolution of embedded star clusters in spiral galaxies](https://ui.adsabs.harvard.edu/abs/2022MNRAS.509.6155R/abstract)
+- Preparation for next week's lecture: read Chapter 5 'Hydrodynamics'
   - Make triples
 - Working lecture:
   - Discussion of the week's tutorials
@@ -65,8 +61,7 @@ Lectures and workshops
 ### 16 October:
 - Student lecture: Hydrodynamics
    - Valerie, Benson and Niels.
-- Preparation for the lecture:
- - Read chapter 6: Radiative transfer
+- Preparation for next week's lecture: read Chapter 6 'Radiative transfer'
 - Working lecture:
   - Define the project (discuss project plans within the team and with the TAs)
   - Discussion of the week's tutorials
@@ -77,6 +72,7 @@ Lectures and workshops
 - Student lecture: Radiative transfer
    - Nadia, Daan and Isis
 - Working time: define your project
+- Preparation for next week's lecture: read chapter 4 'Elementary Coupling Strategies' and chapter 7 'Hierarchical Coupling Strategies'
 - Working lecture: 
   - Make the tutorials: 
     - [bridge_gravity_with_hydro.ipynb](https://github.com/amusecode/Tutorial/blob/main/bridge_gravity_with_hydro.ipynb)
