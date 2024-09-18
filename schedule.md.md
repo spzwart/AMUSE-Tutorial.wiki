@@ -21,7 +21,10 @@ Lectures and workshops
 - Prepare for the lecture: read chapter 2.
 - Lecture: principle coding skills
 - first report on selected TOP500 computer
-- Discuss and make the week's tutorials: scalar_units.ipynb and particles.ipynb
+- Make tutorials: 
+  - [00 - Getting Started.ipynb](https://github.com/amusecode/Tutorial/blob/main/00%20-%20Getting%20Started.ipynb)
+  - [01 - Units and Quantities.ipynb](https://github.com/amusecode/Tutorial/blob/main/01%20-%20Units%20and%20Quantities.ipynb)
+  - [02 - Particles.ipynb](https://github.com/amusecode/Tutorial/blob/main/02%20-%20Particles.ipynb)
 
 ### 18 September
 - Lecture: Gravitational dynamics
@@ -33,7 +36,7 @@ Lectures and workshops
 ### 25 September
 - Lecture: Stellar evolution
 - Prepare for the lecture: read chapter 4
-- Discuss and make the week's tutorial: Nemesis_and_the_Sun.ipynb and running_stellar_evolution.ipynb
+- Discuss and make the week's tutorial.
 
 ### 2 October:
 - Lecture: Fundamental coupling strategies
@@ -53,8 +56,9 @@ Lectures and workshops
   - Make triples
 - Working lecture:
   - Discussion of the week's tutorials
-  - Make tutorial: [07 - Running_Nbody_with_collisions.ipynb](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
-  - Make tutorial: [08 - Bridged_Nbody_with_Galaxy.ipynb](https://github.com/amusecode/Tutorial/blob/main/08%20-%20Bridged_Nbody_with_Galaxy.ipynb)
+  - Make tutorials:
+    - [07 - Running_Nbody_with_collisions.ipynb](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
+    - [08 - Bridged_Nbody_with_Galaxy.ipynb](https://github.com/amusecode/Tutorial/blob/main/08%20-%20Bridged_Nbody_with_Galaxy.ipynb)
 
 ### 16 October:
 - Lecture: Radiative transfer
@@ -63,13 +67,15 @@ Lectures and workshops
 - Working lecture:
   - Define the project (discuss project plans within the team and with the TAs)
   - Discussion of the week's tutorials
-  - Make the tutorial: [running_hydrodynamics.ipynb](https://github.com/amusecode/Tutorial/blob/main/running_hydrodynamics.ipynb)
+  - Make the tutorial: 
+    - [running_hydrodynamics.ipynb](https://github.com/amusecode/Tutorial/blob/main/running_hydrodynamics.ipynb)
 
 ### 23 October:
 - Lecture: advanced coupling strategies
 - Working time: define your project
 - Working lecture: 
-  - Make the tutorial: bridge_gravity_with_hydro.ipynb
+  - Make the tutorials: 
+    - [bridge_gravity_with_hydro.ipynb](https://github.com/amusecode/Tutorial/blob/main/bridge_gravity_with_hydro.ipynb)
 
 ### 30 October:
 - Lecture: presentation of project ideas:
@@ -78,11 +84,13 @@ Lectures and workshops
 - Working lecture:
   - Upload your slides to your team git repository.
   - Make team-git repository and share it with teacher and TAs
-  - Make the tutorial (optional): [20 - Radiative_transfer_preparations.ipynb](https://github.com/amusecode/Tutorial/blob/main/20%20-%20Radiative_transfer_preparations.ipynb)
+  - Make the tutorial (optional): 
+    - [20 - Radiative_transfer_preparations.ipynb](https://github.com/amusecode/Tutorial/blob/main/20%20-%20Radiative_transfer_preparations.ipynb)
 
 ### 13 November:
 - Mainly work on the project
-- Make tutorial (optional): high_order_bridge.ipynb and hierachical_bridges.ipynb
+- Make tutorial (optional): 
+  - [high_order_bridge.ipynb](https://github.com/amusecode/Tutorial/blob/main/high_order_bridge.ipynb)
 
 ### 20 November:
 - Work on project
