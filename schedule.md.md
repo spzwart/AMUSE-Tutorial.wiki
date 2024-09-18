@@ -34,7 +34,8 @@ Lectures and workshops
 ### 25 September
 - Lecture: Start projects
 - Preparation for next week's lecture: read Chapter 2 'Gravitational Dynamics'
-- Discuss and make the week's tutorial.
+- Discuss and make the week's tutorial:
+    - [07 - Running_Nbody_with_collisions.ipynb](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
 
 ### 2 October:
 - Student lecture: gravity 
@@ -55,8 +56,8 @@ Lectures and workshops
 - Working lecture:
   - Discussion of the week's tutorials
   - Make tutorials:
-    - [07 - Running_Nbody_with_collisions.ipynb](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
-    - [08 - Bridged_Nbody_with_Galaxy.ipynb](https://github.com/amusecode/Tutorial/blob/main/08%20-%20Bridged_Nbody_with_Galaxy.ipynb)
+      - [05 - Running_stellar_evolution.ipynb](https://github.com/amusecode/Tutorial/blob/main/05%20-%20Running_stellar_evolution.ipynb)
+      - [06 - Running_Nbody_with_stellar.ipynb](https://github.com/amusecode/Tutorial/blob/main/06%20-%20Running_Nbody_with_stellar.ipynb)
 
 ### 16 October:
 - Student lecture: Hydrodynamics
