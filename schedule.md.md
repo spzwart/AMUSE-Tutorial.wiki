@@ -40,7 +40,7 @@ Lectures and workshops
 
 ### 2 October:
 - Student lecture: gravity 
- - Yannick, Lucas, Tim and Marco, Leonor
+   - Yannick, Lucas, Tim and Marco, Leonor
 - Read the paper: [Changes in orientation and shape of protoplanetary discs moving through an ambient medium](https://ui.adsabs.harvard.edu/abs/2017A%26A...604A..88W/abstract)
 - Discuss and make the week's tutorial: running_Nbody_with_stellar.ipynb
 - Preparation for the lecture
@@ -52,7 +52,7 @@ Lectures and workshops
 
 ### 9 October:
 - Student lecture: Stellar evolution
- - Sowmya, Chloe, Tessa
+    - Sowmya, Chloe, Tessa
 - Preparation for the lecture:
   - Read the paper: [The formation and early evolution of embedded star clusters in spiral galaxies](https://ui.adsabs.harvard.edu/abs/2022MNRAS.509.6155R/abstract)
   - Make triples
@@ -64,7 +64,7 @@ Lectures and workshops
 
 ### 16 October:
 - Student lecture: Hydrodynamics
- - Valerie, Benson and Niels.
+   - Valerie, Benson and Niels.
 - Preparation for the lecture:
  - Read chapter 6: Radiative transfer
 - Working lecture:
@@ -75,7 +75,7 @@ Lectures and workshops
 
 ### 23 October:
 - Student lecture: Radiative transfer
- - Nadia, Daan and Isis
+   - Nadia, Daan and Isis
 - Working time: define your project
 - Working lecture: 
   - Make the tutorials: 
@@ -83,9 +83,9 @@ Lectures and workshops
 
 ### 30 October:
 - Student Lecture: Code-coupling strategies and bridge
-   - Britt, Lucas and Sanne
-   - 15 minutes per team 
-   - 15 minutes discussion.
+     - Britt, Lucas and Sanne
+     - 15 minutes per team 
+     - 15 minutes discussion.
 - Working lecture:
   - Upload your slides to your team git repository.
   - Make team-git repository and share it with teacher and TAs
