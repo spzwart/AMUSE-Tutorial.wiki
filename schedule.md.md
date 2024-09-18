@@ -27,19 +27,19 @@ Lectures and workshops
   - [02 - Particles.ipynb](https://github.com/amusecode/Tutorial/blob/main/02%20-%20Particles.ipynb)
 
 ### 18 September
-- Lecture: Gravitational dynamics
+- Lecture: General discussion
 - Prepare for the lecture: read chapter 3.
 - Discuss and make the week's tutorial: 
   - [03 - Nemesis_and_the_Sun.ipynb](https://github.com/amusecode/Tutorial/blob/main/03%20-%20Nemesis_and_the_Sun.ipynb)
   - [04 - running_an_Nbody_code.ipynb](https://github.com/amusecode/Tutorial/blob/main/04%20-%20Running_an_Nbody_code.ipynb)
 
 ### 25 September
-- Lecture: Stellar evolution
+- Lecture: Start projects
 - Prepare for the lecture: read chapter 4
 - Discuss and make the week's tutorial.
 
 ### 2 October:
-- Lecture: Fundamental coupling strategies
+- Student lecture: gravity 
 - Read the paper: [Changes in orientation and shape of protoplanetary discs moving through an ambient medium](https://ui.adsabs.harvard.edu/abs/2017A%26A...604A..88W/abstract)
 - Discuss and make the week's tutorial: running_Nbody_with_stellar.ipynb
 - Preparation for the lecture
@@ -50,7 +50,7 @@ Lectures and workshops
 - Submit: **Report on top500 supercomputer**
 
 ### 9 October:
-- Guest lecture: dr. Thomas Wijnen: circum-stellar disks interacting with the interstellar medium.
+- Student lecture: Hydrodynamics
 - Preparation for the lecture:
   - Read the paper: [The formation and early evolution of embedded star clusters in spiral galaxies](https://ui.adsabs.harvard.edu/abs/2022MNRAS.509.6155R/abstract)
   - Make triples
@@ -61,7 +61,7 @@ Lectures and workshops
     - [08 - Bridged_Nbody_with_Galaxy.ipynb](https://github.com/amusecode/Tutorial/blob/main/08%20-%20Bridged_Nbody_with_Galaxy.ipynb)
 
 ### 16 October:
-- Lecture: Radiative transfer
+- Student lecture: Stellar evolution
 - Preparation for the lecture:
  - Read chapter 6: Radiative transfer
 - Working lecture:
@@ -71,14 +71,14 @@ Lectures and workshops
     - [running_hydrodynamics.ipynb](https://github.com/amusecode/Tutorial/blob/main/running_hydrodynamics.ipynb)
 
 ### 23 October:
-- Lecture: advanced coupling strategies
+- Student lecture: Radiative transfer
 - Working time: define your project
 - Working lecture: 
   - Make the tutorials: 
     - [bridge_gravity_with_hydro.ipynb](https://github.com/amusecode/Tutorial/blob/main/bridge_gravity_with_hydro.ipynb)
 
 ### 30 October:
-- Lecture: presentation of project ideas:
+- Lecture: Code-coupling strategies and bridge
    - 15 minutes per team 
    - 15 minutes discussion.
 - Working lecture:
