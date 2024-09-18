@@ -34,8 +34,9 @@ Lectures and workshops
 ### 25 September
 - Lecture: Start projects
 - Preparation for next week's lecture: read Chapter 2 'Gravitational Dynamics'
-- Discuss and make the week's tutorial:
-    - [07 - Running_Nbody_with_collisions.ipynb](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
+- Working lecture:
+  - Discussion of the week's tutorials
+  - Assemble teams, brainstorming session
 
 ### 2 October:
 - Student lecture: gravity 
@@ -44,8 +45,7 @@ Lectures and workshops
 - Discuss and make the week's tutorial: running_Nbody_with_stellar.ipynb
 - Preparation for next week's lecture: read Chapter 3 'Stellar Structure and Evolution'
 - Working lecture:
-  - Discussion of the week's tutorials
-  - Assemble teams, brainstorming session
+    - [07 - Running_Nbody_with_collisions.ipynb](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
 - Submit: **Report on top500 supercomputer**
 
 ### 9 October:
@@ -75,8 +75,8 @@ Lectures and workshops
 - Working time: define your project
 - Preparation for next week's lecture: read chapter 4 'Elementary Coupling Strategies' and chapter 7 'Hierarchical Coupling Strategies'
 - Working lecture: 
-  - Make the tutorials: 
-    - [bridge_gravity_with_hydro.ipynb](https://github.com/amusecode/Tutorial/blob/main/bridge_gravity_with_hydro.ipynb)
+  - Make the tutorial (optional): 
+    - [20 - Radiative_transfer_preparations.ipynb](https://github.com/amusecode/Tutorial/blob/main/20%20-%20Radiative_transfer_preparations.ipynb)
 
 ### 30 October:
 - Student Lecture: Code-coupling strategies and bridge
@@ -86,8 +86,8 @@ Lectures and workshops
 - Working lecture:
   - Upload your slides to your team git repository.
   - Make team-git repository and share it with teacher and TAs
-  - Make the tutorial (optional): 
-    - [20 - Radiative_transfer_preparations.ipynb](https://github.com/amusecode/Tutorial/blob/main/20%20-%20Radiative_transfer_preparations.ipynb)
+  - Make the tutorials: 
+    - [bridge_gravity_with_hydro.ipynb](https://github.com/amusecode/Tutorial/blob/main/bridge_gravity_with_hydro.ipynb)
 
 ### 13 November:
 - Student Lecture: Paper Discussion
