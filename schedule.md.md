@@ -50,7 +50,7 @@ Lectures and workshops
 - Submit: **Report on top500 supercomputer**
 
 ### 9 October:
-- Student lecture: Hydrodynamics
+- Student lecture: Stellar evolution
 - Preparation for the lecture:
   - Read the paper: [The formation and early evolution of embedded star clusters in spiral galaxies](https://ui.adsabs.harvard.edu/abs/2022MNRAS.509.6155R/abstract)
   - Make triples
@@ -61,7 +61,7 @@ Lectures and workshops
     - [08 - Bridged_Nbody_with_Galaxy.ipynb](https://github.com/amusecode/Tutorial/blob/main/08%20-%20Bridged_Nbody_with_Galaxy.ipynb)
 
 ### 16 October:
-- Student lecture: Stellar evolution
+- Student lecture: Hydrodynamics
 - Preparation for the lecture:
  - Read chapter 6: Radiative transfer
 - Working lecture:
