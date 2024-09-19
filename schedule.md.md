@@ -85,7 +85,7 @@ Lectures and workshops
   - Upload your slides to your team git repository.
   - Make team-git repository and share it with teacher and TAs
   - Make the tutorials: 
-    - [bridge_gravity_with_hydro.ipynb](https://github.com/amusecode/Tutorial/blob/main/bridge_gravity_with_hydro.ipynb)
+    - [08 - Bridged_Nbody_with_Galaxy.ipynb](https://github.com/amusecode/Tutorial/blob/main/08%20-%20Bridged_Nbody_with_Galaxy.ipynb)
 
 ### 13 November:
 - Student Lecture: Paper Discussions
