@@ -40,7 +40,7 @@ Lectures and workshops
 
 ### 2 October:
 - Student lecture: gravity 
-   - Yannick, Lucas, Tim and Marco, Leonor
+   - Yannick, Lucas, Tim
 - Read the paper: [Changes in orientation and shape of protoplanetary discs moving through an ambient medium](https://ui.adsabs.harvard.edu/abs/2017A%26A...604A..88W/abstract)
 - Discuss and make the week's tutorial: running_Nbody_with_stellar.ipynb
 - Preparation for next week's lecture: read Chapter 3 'Stellar Structure and Evolution'
@@ -88,8 +88,8 @@ Lectures and workshops
     - [bridge_gravity_with_hydro.ipynb](https://github.com/amusecode/Tutorial/blob/main/bridge_gravity_with_hydro.ipynb)
 
 ### 13 November:
-- Student Lecture: Paper Discussion
-  - Katsikogiannis, Iason and Lysandros
+- Student Lecture: Paper Discussions
+  - {Katsikogiannis, Iason and Lysandros} and {Marco and Leonor}
 - Mainly work on the project
 - Make tutorial (optional): 
   - [high_order_bridge.ipynb](https://github.com/amusecode/Tutorial/blob/main/high_order_bridge.ipynb)
