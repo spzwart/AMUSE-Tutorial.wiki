@@ -83,3 +83,6 @@ Here are some links to resources you might want to read.
 ## Unsolved problems in astronomy
  * [list of unsolved problems](https://en.wikipedia.org/wiki/Category:Unsolved_problems_in_astronomy)
  * [unsolved problems in physics](https://www.wikiwand.com/en/List_of_unsolved_problems_in_physics)
+
+## AMUSE textbook (new version)
+ * [chapter 1]()
