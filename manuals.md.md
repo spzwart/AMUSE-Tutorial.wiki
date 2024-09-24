@@ -33,8 +33,7 @@ Here are some links to resources you might want to read.
  * [ASCL](https://ascl.net/)
 
 ### AMUSE:
- * [Astrophysical Recipes](https://iopscience.iop.org/book/978-0-7503-1320-9)\
-(note: you should not pay more than 25$ for this book).
+ * [Astrophysical Recipes](https://catalogue.leidenuniv.nl/permalink/31UKB_LEU/rdnp04/cdi_iop_ebooks_9780750313209)
  * [AMUSE documentation](https://www.amusecode.org/)
 
 ### Slack:
