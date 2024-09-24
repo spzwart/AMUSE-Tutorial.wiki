@@ -85,4 +85,7 @@ Here are some links to resources you might want to read.
  * [unsolved problems in physics](https://www.wikiwand.com/en/List_of_unsolved_problems_in_physics)
 
 ## AMUSE textbook (new version)
- * [chapter 1]()
+ * [chapter 1: Introduction](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter1.pdf)
+ * [chapter 2: Initial conditions](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter2.pdf)
+ * [chapter 3: Gravitational dynamics](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter3.pdf)
+ * [chapter 4: Stellar evolution](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter4.pdf)
