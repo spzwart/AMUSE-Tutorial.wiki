@@ -17,7 +17,7 @@ Lectures and workshops
 
 ### 11 September
 - Guest lecture by Lourens Veen
-- You should have accomplished: read chapter 1 and make the notebooks [assignment 3](assignments.md).
+- You should have accomplished: read [chapter 1](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter1.pdf) and make the notebooks [assignment 3](assignments.md).
 - Lecture: principle coding skills
 - first report on selected TOP500 computer
 - Make tutorials: 
@@ -33,7 +33,7 @@ Lectures and workshops
 
 ### 25 September
 - Lecture: Start projects
-- Preparation for next week's lecture: read Chapter 2 'Gravitational Dynamics'
+- Preparation for next week's lecture: read [Chapter 2 'Initial Conditions'](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter2.pdf) and [Chapter 3 'Gravitational Dynamics'](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter3.pdf)
 - Working lecture:
   - Discussion of the week's tutorials
   - Assemble teams, brainstorming session
@@ -43,7 +43,7 @@ Lectures and workshops
    - Yannick, Lucas, Tim
 - Read the paper: [Changes in orientation and shape of protoplanetary discs moving through an ambient medium](https://ui.adsabs.harvard.edu/abs/2017A%26A...604A..88W/abstract)
 - Discuss and make the week's tutorial: running_Nbody_with_stellar.ipynb
-- Preparation for next week's lecture: read Chapter 3 'Stellar Structure and Evolution'
+- Preparation for next week's lecture: read [Chapter 4 'Stellar Structure and Evolution'](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter4.pdf)
 - Working lecture:
     - [07 - Running_Nbody_with_collisions.ipynb](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
 - Submit: **Report on top500 supercomputer**
