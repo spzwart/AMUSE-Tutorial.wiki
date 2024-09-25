@@ -36,7 +36,7 @@ Lectures and workshops
 - Preparation for next week's lecture: read [Chapter 2 'Initial Conditions'](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter2.pdf) and [Chapter 3 'Gravitational Dynamics'](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter3.pdf)
 - Working lecture:
   - Discussion of the week's tutorials
-  - Assemble teams, brainstorming session
+    - [07 - Running_Nbody_with_collisions.ipynb](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
 
 ### 2 October:
 - Student lecture: gravity 
@@ -45,6 +45,7 @@ Lectures and workshops
 - Discuss and make the week's tutorial: running_Nbody_with_stellar.ipynb
 - Preparation for next week's lecture: read [Chapter 4 'Stellar Structure and Evolution'](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter4.pdf)
 - Working lecture:
+  - Assemble teams, brainstorming session
     - [07 - Running_Nbody_with_collisions.ipynb](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
 - Submit: **Report on top500 supercomputer**
 
