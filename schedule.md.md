@@ -46,7 +46,6 @@ Lectures and workshops
 - Preparation for next week's lecture: read [Chapter 4 'Stellar Structure and Evolution'](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter4.pdf)
 - Working lecture:
   - Assemble teams, brainstorming session
-- Submit: **Report on top500 supercomputer**
 
 ### 9 October:
 - Student lecture: Stellar evolution
