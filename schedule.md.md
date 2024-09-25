@@ -46,7 +46,6 @@ Lectures and workshops
 - Preparation for next week's lecture: read [Chapter 4 'Stellar Structure and Evolution'](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter4.pdf)
 - Working lecture:
   - Assemble teams, brainstorming session
-    - [07 - Running_Nbody_with_collisions.ipynb](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
 - Submit: **Report on top500 supercomputer**
 
 ### 9 October:
