@@ -39,13 +39,14 @@ Lectures and workshops
     - [07 - Running_Nbody_with_collisions.ipynb](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
 
 ### 2 October:
-- Student lecture: gravity 
+- Student lecture: gravity (Slides are found on Brightspace!) 
    - Yannick, Lucas, Tim
 - Read the paper: [Changes in orientation and shape of protoplanetary discs moving through an ambient medium](https://ui.adsabs.harvard.edu/abs/2017A%26A...604A..88W/abstract)
 - Discuss and make the week's tutorial: running_Nbody_with_stellar.ipynb
 - Preparation for next week's lecture: read [Chapter 4 'Stellar Structure and Evolution'](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter4.pdf)
 - Working lecture:
   - Assemble teams, brainstorming session
+  - Review previous tutorials + catch-up
 
 ### 9 October:
 - Student lecture: Stellar evolution
