@@ -52,7 +52,6 @@ Lectures and workshops
 - Student lecture: Stellar evolution
     - Sowmya, Chloe, Tessa
 - Preparation for next week's lecture: read Chapter 5 'Hydrodynamics'
-  - Make triples
 - Working lecture:
   - Discussion of the week's tutorials
   - Make tutorials:
