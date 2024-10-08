@@ -86,21 +86,21 @@ Lectures and workshops
   - Make the tutorials: 
     - [08 - Bridged_Nbody_with_Galaxy.ipynb](https://github.com/amusecode/Tutorial/blob/main/08%20-%20Bridged_Nbody_with_Galaxy.ipynb)
 
-### 13 November:
+### 6 November:
 - Student Lecture: Paper Discussions
   - {Katsikogiannis, Iason and Lysandros} and {Marco and Leonor}
 - Mainly work on the project
 - Make tutorial (optional): 
   - [high_order_bridge.ipynb](https://github.com/amusecode/Tutorial/blob/main/high_order_bridge.ipynb)
 
+### 13 November:
+ - Mid-project individual progress meeting for groups 4-8.
+
 ### 20 November:
 - Work on project
 
 ### 27 November:
  - Mid-project individual progress meeting for groups 1-4.
-
-### 4 November:
- - Mid-project individual progress meeting for groups 4-8.
  
 ### 11 December:
 - Work on the project
