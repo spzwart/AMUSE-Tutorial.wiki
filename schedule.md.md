@@ -95,12 +95,14 @@ Lectures and workshops
 
 ### 13 November:
  - Mid-project individual progress meeting for groups 4-8.
+ - Work on project
 
 ### 20 November:
-- Work on project
+ - Mid-project individual progress meeting for groups 1-4.
+ - Work on project
 
 ### 27 November:
- - Mid-project individual progress meeting for groups 1-4.
+ - Work on project
  
 ### 11 December:
 - Work on the project
