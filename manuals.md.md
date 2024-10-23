@@ -90,3 +90,4 @@ Here are some links to resources you might want to read.
  * [chapter 3: Gravitational dynamics](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter3.pdf)
  * [chapter 4: Stellar evolution](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter4.pdf)
  * [chapter 5: Stellar evolution](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter5.pdf)
+ * [chapter 6: Stellar evolution](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter6.pdf)
