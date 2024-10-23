@@ -78,8 +78,7 @@ Lectures and workshops
     - [20 - Radiative_transfer_preparations.ipynb](https://github.com/amusecode/Tutorial/blob/main/20%20-%20Radiative_transfer_preparations.ipynb)
 
 ### 30 October:
-- Student Lecture: Code-coupling strategies and bridge
-     - Britt, Lucas and Sanne
+- No lecture.
 - Working lecture:
   - Upload your slides to your team git repository.
   - Make team-git repository and share it with teacher and TAs
@@ -87,14 +86,13 @@ Lectures and workshops
     - [08 - Bridged_Nbody_with_Galaxy.ipynb](https://github.com/amusecode/Tutorial/blob/main/08%20-%20Bridged_Nbody_with_Galaxy.ipynb)
 
 ### 6 November:
-- Student Lecture: Paper Discussions
-  - {Katsikogiannis, Iason and Lysandros} and {Marco and Leonor}
-- Mainly work on the project
-- Make tutorial (optional): 
-  - [high_order_bridge.ipynb](https://github.com/amusecode/Tutorial/blob/main/high_order_bridge.ipynb)
+- No lecture and no working lecture
 
 ### 13 November:
- - Mid-project individual progress meeting for groups 4-8.
+- Student Lecture: Code-coupling strategies and bridge
+     - Britt, Lucas and Sanne
+- Student Lecture: Paper Discussions
+  - {Katsikogiannis, Iason and Lysandros} and {Marco and Leonor}
  - Work on project
 
 ### 20 November:
@@ -102,6 +100,7 @@ Lectures and workshops
  - Work on project
 
 ### 27 November:
+ - Mid-project individual progress meeting for groups 4-8.
  - Work on project
  
 ### 11 December:
