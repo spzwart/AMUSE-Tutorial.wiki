@@ -96,17 +96,20 @@ Lectures and workshops
  - Work on project
 
 ### 20 November:
- - Mid-project individual progress meeting for groups 1-4.
  - Work on project
 
 ### 27 November:
- - Mid-project individual progress meeting for groups 4-8.
+ - Mid-project individual progress meeting for groups 1-3.
  - Work on project
  
 ### 11 December:
-- Work on the project
+ - Mid-project individual progress meeting for groups 4-6.
+ - Work on the project
 
 ### 18 December:
+ - Work on project
+
+### TO BE CONFIRMED: ~2nd Week January:
  - Presentations 15 minutes plus 10 minutes of discussion
  - **Submit presentation slides to your GitHub**
 
