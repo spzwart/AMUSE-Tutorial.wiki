@@ -23,9 +23,11 @@
    1. Carry out the project, use GitHub to keep track of code changes and simulation results (make sure that Teacher and TAs have access).
    1. Present the results at the SMA conference day.
    1. Write a report in [Nature style](https://www.nature.com/nature-portfolio/for-authors/write).
+      1. The [abstract](https://www.nature.com/documents/nature-summary-paragraph.pdf) should comply to Nature format.
+      1. The [report](https://www.nature.com/articles/d41586-018-02404-4) should comply to the Nature guidelines.
 
 1. Submit for the final grading:
    1. The GitHub page with the complete code scripts, figures, and latex files.
-   1. Data repository on Zenodo with meta-data and description.
+   1. Data repository on Zenodo with meta-data and description. Use the following [guidelines](file:///home/spz/Downloads/fact_sheet_research_data_repositories.pdf).
    1. The Nature-style report.
 
