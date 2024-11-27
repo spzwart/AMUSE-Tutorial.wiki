@@ -15,7 +15,7 @@
    1. [Analyze a challenging proposition](chatGPT_proposition.md).
    1. [generate challenging proposition with the help of ChatGPT](chatGPT_generate_proposition.md).
 
-1. Present a chapter from the AMUSE book, or from a paper which used AMUSE.
+1. Present a chapter from the AMUSE book, or a paper which used AMUSE.
 
 1. Write a report on your simulation project and report on it through by presentation and paper.
    1. Choose a topic for your project (projects should contain at least two solvers bridged together).
