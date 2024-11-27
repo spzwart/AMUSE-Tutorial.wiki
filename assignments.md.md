@@ -14,3 +14,18 @@
    1. [Write AMUSE script with the help of ChatGPT](ChatGPT_AMUSEscript.md).
    1. [Analyze a challenging proposition](chatGPT_proposition.md).
    1. [generate challenging proposition with the help of ChatGPT](chatGPT_generate_proposition.md).
+
+1. Present a chapter from the AMUSE book, or from a paper which used AMUSE.
+
+1. Write a report on your simulation project and report on it through by presentation and paper.
+   1. Choose a topic for your project (projects should contain at least two solvers bridged together).
+   1. Discuss the topic and simulation with the teacher and TAs to construct a minimum-passing grade objective.
+   1. Carry out the project, use GitHub to keep track of code changes and simulation results (make sure that Teacher and TAs have access).
+   1. Present the results at the SMA conference day.
+   1. Write a report in [Nature style](https://www.nature.com/nature-portfolio/for-authors/write).
+
+1. Submit for the final grading:
+   1. The GitHub page with the complete code scripts, figures, and latex files.
+   1. Data repository on Zenodo with meta-data and description.
+   1. The Nature-style report.
+
