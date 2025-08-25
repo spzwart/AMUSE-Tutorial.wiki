@@ -4,21 +4,35 @@
 ### Instructors:
  * Teacher: [Simon Portegies Zwart](mailto:spz@strw.leidenuniv.nl)
  * Assistants: [Erwant Hochart](mailto:ehochart@gmail.com) and [Gijs Vermariën](mailto:vermarien@strw.leidenuniv.nl)
+
 ### Objectives:
-This course teaches you how to perform research with existing
+This course teaches you how to perform research and evaluate results using existing
 computational tools and simulation codes. This will be done using the
-AMUSE software. Students, in small groups, will work on various
-projects and present their work.
+AMUSE software. Students, in small groups, will work on various projects and present their work.
+
+### Focus of the course ###
+ * Discuss and evaluate scientific problems.
+ * To learn setting up and performing a simulation and analyzing the results.
 
 ### Further information:
- * [e-Prospectus link](https://studiegids.universiteitleiden.nl/en/courses/130588/simulation-and-modeling-in-astrophysics-amuse)
- * [Brightspace](https://brightspace.universiteitleiden.nl/d2l/home/331539) (but we won't be using it much)
+ * [e-Prospectus link](https://studiegids.universiteitleiden.nl/en/courses/130588/simulation-and-modeling-in-astrophysics-amuseh)
+ * [Brightspace](https://brightspace.universiteitleiden.nl/d2l/home/388168)
 
-### Lectures are weekly on Wednesdays from 6 September to 13 December (except 15 November):
- * 11:00-12:45 (lectures) BW0.29  (on Sept 4, 18, Oct 2, and Dec 4), and in BW0.18 (on Sept 11, 25, Oct 9, 16, 23, 30, Nov 13, 20, 27, and Dec 11)
- * 13:15-15:15 (working lecture) BW0.08
+### Lectures are weekly on Wednesdays (from 11:00 to 12:45 and from 13:15 to 16:00)
+ * Wednesdays: from 24 September to 11 December (except 5 November)
+ * lectures loction: BE0.17 / BW0.31 / BM0.19 / etc.
+ * Practicum: DM1.19
 
-A full schedule of the lectures, topics and exercises can be found [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/schedule.md) 
+### presentations ###
+17 December at 13:15
+
+
+### Level ###
+500
+
+### Credits ###
+
+6 EC
 
 ### Final evaluation: Report and Presentations
  * Presentations: December 18th during the lectures.
