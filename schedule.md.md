@@ -1,15 +1,57 @@
 Lectures and workshops
 -------------------------
 
-### Lectures are on Wednesdays from 6 September to 13 December (Except 15 November):
+### Lectures are on Wednesdays from 24 September to 11 December (Except 5 November):
  * from 11:00 to 12:45 (lecture)
- * from 13:15 to 16:00 (working lecture)
+ * from 13:15 to 16:00 (practicum)
 
-##### Important information:
-- The tutorials have to be submitted as pdf via Brightspace before 6pm of the Monday after the working lecture.
 - If needed for your project, you can get an ALICE account by sending [e-mail](mailto:helpdesk@alice.leidenuniv.nl?subject=Account%20ALICE).
  
-### 4 September: 
++-------------+--------------+--------+
+| Date        | Time         | Room   |
++=============+==============+========+
+| Wed 24 Sept| 11:00 - 12:45 | BE.0.17|
++-------------+--------------+--------+
+| Wed  1 Oct | 11:00 - 12:45 | BW.0.31| 
+|            | 13:15 - 16:00 | DM.1.19| 
++-------------+--------------+--------+
+| Wed  8 Oct | 11:00 - 12:45 | BW.0.19| 
+|            | 13:15 - 16:00 | DM.1.19| 
++-------------+--------------+--------+
+| Wed 15 Oct | 11:00 - 12:45 | EM.1.09| 
+|            | 13:15 - 16:00 | DM.1.19| 
++-------------+--------------+--------+
+| Wed 22 Oct | 11:00 - 12:45 | BW.0.31| 
+|            | 13:15 - 16:00 | DM.1.19| 
++-------------+--------------+--------+
+| Wed 29 Oct | 11:00 - 12:45 | BW.0.31| 
+|            | 13:15 - 16:00 | DM.1.19| 
++-------------+--------------+--------+
+| Wed 12 Nov | 11:00 - 12:45 | EM.1.09| 
+|            | 13:15 - 16:00 | DM.1.19| 
++-------------+--------------+--------+
+| Wed 19 Nov | 11:00 - 12:45 | BW.0.07| 
+|            | 13:15 - 16:00 | DM.1.19| 
++-------------+--------------+--------+
+| Wed 26 Nov | 11:00 - 12:45 |        | 
+|            | 13:15 - 16:00 | DM.1.19| 
++-------------+--------------+--------+
+| Wed  3 Dec | 11:00 - 12:45 | BW.0.07| 
+|            | 13:15 - 16:00 | DM.1.19| 
++-------------+--------------+--------+
+| Wed 10 Dec | 11:00 - 12:45 | BW.0.07| 
+|            | 13:15 - 16:00 | DM.1.19| 
++-------------+--------------+--------+
+| Fri 12 Dec | 13:15 - 16:00 | BW.0.06| 
++-------------+--------------+--------+
+| Wed 17 Dec | 13:15 - 17:15 | BW.0.07| 
+|            | 17:15 - 17:30 |        |
++-------------+--------------+--------+
+| Wed 28 Jan | 17:15 - 17:30 |        |
++-------------+--------------+--------+
+
+
+### 24 September () 
 - Introducing Simulation and Modeling in Astrophysics
 - Install AMUSE [instructions here](https://github.com/LourensVeen/amuse-course)
 - Read Chapter 1 of the AMUSE book
