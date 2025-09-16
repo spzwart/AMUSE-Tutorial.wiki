@@ -38,6 +38,9 @@ Lectures and workshops
 **Week 1 (24/09, BE 0.17):** Introduction
 * Lecture Goals:
 * Homework:
+    * [Install AMUSE](https://github.com/spzwart/AMUSE-Tutorial/wiki/installAMUSE.md) on your local station
+    * Apply for an [ALICE](https://www.universiteitleiden.nl/en/research/research-facilities/alice-leiden-computer-cluster) account.
+    * Read chapters [1](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter1.pdf), [2](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter2.pdf) and [3](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter3.pdf) of the AMUSE book.
 
 **Week 2 (01/10, BW 0.31 & DM 1.19):**
 * Lecture Goals:
