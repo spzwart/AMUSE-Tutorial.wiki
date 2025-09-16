@@ -1,1 +1,0 @@
-A challenging proposition is composed of a number of elements.
