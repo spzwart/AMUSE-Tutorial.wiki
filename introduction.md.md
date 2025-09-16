@@ -12,22 +12,18 @@ However, chances are that it's the first time you heard of slurm.
 Therefore, we have been collecting a number of short tutorials in the form of documents and cheat-sheets. The latter are most handy to print out, the former you probably want to read and keep at hand.
 
 ### Objectives for this week:
- * Write a short introduction to yourself in the [slack channel(https://comp-astro.slack.com/home).
-   We, the teacher and TA will use this introduction to divide you into groups.
+ * Join the [slack channel](https://comp-astro.slack.com/home).
  * Since lecture time is short this week, you will have to work for yourself.
    Please perform the following tasks: 
   - Make a virtual machine (using anaconda) for the course.
   - Install python (version 3.5 or higher is recommended).
   - Set up your (virtual) computing infrastructure: `python`, `conda`, `jupyter`, `git`, `slack`, `editor`, etc.
   - Familiarize yourself with the style guides for python programming, git, emacs (or another editor) etc.
-  - install amuse. This can be done by downloading the source (and install *all* prerequisites) or by installing via `pip`
-  - Read chapter 1 (chanter 2 would be good too) of the textbook *Astrophysical Recipes*.
+  - Install amuse. Go [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/installAMUSE.md) for the steps.
+  - Read chapter 1, 2 and 3 of the textbook *Astrophysical Recipes*. Chapters can be found on the [main page](https://github.com/spzwart/AMUSE-Tutorial) of this repository.
   - Make the two tutorials `scalar_units.ipynb` and `particles.ipynb` for your first steps in amuse.
-  - Configure your ALICE account.
-  - make an ssh tunnel to your ALICE account.
+  - Configure your ALICE account and test its connection.
   - Read the SLURM documentation.
-  - Read the python style documentation.
-  - Setup Anaconda and Jupyter environments.
 
 ### Assignments
  * Enter your personal bio information and introduction in the general [slack](https://comp-astro.slack.com/)
