@@ -5,7 +5,7 @@ During this course, you will work in teams on a project.  The education
 is supported by python notebooks, which will help you with the
 fundamentals of the software environment we will use during the
 course. The idea, however, is that you work as a team on a project.
-The evaluation is assessed through a [metric](rubic_SMA.md)
+The evaluation is assessed through a [metric](rubic_SMA.md).
 
 The minimum score to pass is 55 points, which will translate to a 6.0 
 as a final score (note that a score of 56 to 64 will also result in a final score of 6.0). The rest of the scores are determined by linear interpolation and rounding to integers and half points.
@@ -18,7 +18,7 @@ As deliverables for the course, we expect you to:
  * Write a project report of less than 2001 words (including captions) with at most 7 figures.
 
 Requirements for each of these ingredients:
- * Presentation. On January 15 you and your team will present your results in a 15 min classroom presentation. Note that the other teams will also present their work, and your participation (by asking questions and joining the discussion) during this session is important for your final score.
+ * Presentation. On December 7th you and your team will present your results in a 15 min classroom presentation. Note that the other teams will also present their work, and your participation (by asking questions and joining the discussion) during this session is important for your final score.
  * A git that can be used to reproduce your results.
      - All scripts are required to run your simulations and make your plots. They should be .py format.
           - Make sure they run on any system, so there are no system-specific file paths! You can always use an option parser.
