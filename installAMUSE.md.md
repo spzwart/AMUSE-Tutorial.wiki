@@ -38,28 +38,9 @@ source name_of_this_virtual_environment/bin/activate
 ```
 The primary benefit of this is that now your virtual environment is in the same directory as your project (if you ran the command in the right spot). Now you can continue to install things, don't forget to load Python and the virtual environment on every reopening of your terminal!
 
-## Installation with pip
-This is preferable if you have a personal system that you want to use AMUSE on. Pip installation is great for linux as many wheels are built for this target, in the case of MacOS you can try pip, but you might get more success with compilation from source.
-### Notes on installation from pypi
-Sometimes the installer of the default `amuse` package will fail to install some packages and not install everything, in this case you can always install AMUSE by just installing each package you need:
-```
-pip install amuse-framework
-pip install amuse-$(community_code_name)
-```
-### Installation from source
-You will only succesfully install packages you have the right dependencies for, make sure you have gcc, fortran, nvidia installed correctly before attempting this. At the end, verify that the codes that you need are in the succesfully installed list. If not they are not, check out the error for the specific code. 
+## Installing
 
-In order to install from the source you first need to clone amuse from github:
-```
-git clone https://github.com/amusecode/amuse.git
-```
-After that you need to go into the directory, pip install the package and run the develop_build (which actually tries to compile all packages!):
-```
-cd amuse
-pip install -r requirements.txt
-pip install -e .
-python setup.py develop_build
-```
+The recipe to installing AMUSE can be found in the code's official [page](https://amuse.readthedocs.io/en/latest/install/installing.html). Select the section most relevant to you. An outdated but nevertheless helpful resource can also be found [here](https://github.com/LourensVeen/amuse-course/tree/main).
 
 
 ## Using AMUSE on vdesk or a strw system (NOVICE)
