@@ -3,7 +3,7 @@
 
 ### Instructors:
  * Teacher: [Simon Portegies Zwart](mailto:spz@strw.leidenuniv.nl)
- * Assistants: [Erwant Hochart](mailto:ehochart@gmail.com) and [Gijs Vermariën](mailto:vermarien@strw.leidenuniv.nl)
+ * Assistants: [Erwan Hochart](mailto:ehochart@gmail.com) and [Gijs Vermariën](mailto:vermarien@strw.leidenuniv.nl)
 
 ### Objectives:
 This course teaches you how to perform research and evaluate results using existing
@@ -12,7 +12,7 @@ AMUSE software. Students, in small groups, will work on various projects and pre
 
 ### Focus of the course ###
  * Discuss and evaluate scientific problems.
- * To learn setting up and performing a simulation and analyzing the results.
+ * To learn how to set up and perform a simulation and analyzing the results.
 
 ### Further information:
  * [e-Prospectus link](https://studiegids.universiteitleiden.nl/en/courses/130588/simulation-and-modeling-in-astrophysics-amuseh)
@@ -20,7 +20,7 @@ AMUSE software. Students, in small groups, will work on various projects and pre
 
 ### Lectures are weekly on Wednesdays (from 11:00 to 12:45 and from 13:15 to 16:00)
  * Wednesdays: from 24 September to 11 December (except 5 November)
- * lectures loction: BE0.17 / BW0.31 / BM0.19 / etc.
+ * lectures location: First three weeks: BE0.17 / BW0.31 / BM0.19. See [MyTimetable](https://rooster.universiteitleiden.nl/schedule) for full schedule.
  * Practicum: DM1.19
 
 ### presentations ###
