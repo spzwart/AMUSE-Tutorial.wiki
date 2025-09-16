@@ -20,7 +20,7 @@ AMUSE software. Students, in small groups, will work on various projects and pre
 
 ### Lectures are weekly on Wednesdays (from 11:00 to 12:45 and from 13:15 to 16:00)
  * Wednesdays: from 24 September to 11 December (except 5 November)
- * lectures location: First three weeks: BE0.17 / BW0.31 / BM0.19. See [MyTimetable](https://rooster.universiteitleiden.nl/schedule) for full schedule.
+ * lectures location: First three weeks: BE0.17 / BW0.31 / BM0.19. See [MyTimetable](https://rooster.universiteitleiden.nl/schedule) for full schedule or this [git page](https://github.com/spzwart/AMUSE-Tutorial/wiki/schedule.md).
  * Practicum: DM1.19
 
 ### presentations ###
