@@ -35,5 +35,69 @@ Lectures and workshops
 |            | 17:15 - 17:30 |        |
 | Wed 28 Jan | 17:15 - 17:30 |        |
 
+Week 1 (24/09, BE 0.17): Introduction
+* Lecture Goals:
+* Homework:
 
+Week 2 (01/10, BW 0.31 & DM 1.19): 
+* Lecture Goals:
+* Tutorial Goals:
+* Homework:
 
+Week 3 (01/10, BW 0.31 & DM 1.19): 
+* Lecture Goals:
+* Tutorial Goals:
+* Homework:
+
+Week 4 (08/10, BW 0.19 & DM 1.19): 
+* Lecture Goals:
+* Tutorial Goals:
+* Homework:
+
+Week 5 (15/10, EM 1.09 & DM 1.19): 
+* Lecture Goals:
+* Tutorial Goals:
+* Homework:
+
+Week 6 (22/10, BW 0.31 & DM 1.19): 
+* Lecture Goals:
+* Tutorial Goals:
+* Homework:
+
+Week 7 (29/10, BW 0.31 & DM 1.19): 
+* Lecture Goals:
+* Tutorial Goals:
+* Homework:
+
+Week 8 (12/11, EM 1.09 & DM 1.19): 
+* Lecture Goals:
+* Tutorial Goals:
+* Homework:
+
+Week 9 (19/11, BW 0.07 & DM 1.19): 
+* Lecture Goals:
+* Tutorial Goals:
+* Homework:
+
+Week 10 (26/11, -- & DM 1.19): 
+* Lecture Goals:
+* Tutorial Goals:
+* Homework:
+
+Week 11 (03/12, BW 0.07 & DM 1.19): 
+* Lecture Goals:
+* Tutorial Goals:
+* Homework:
+
+Week 12.I (10/12, BW 0.07 & DM 1.19): 
+* Lecture Goals:
+* Tutorial Goals:
+* Homework:
+
+Week 12.II (12/12, BW 0.06): 
+* Lecture Goals:
+* Tutorial Goals:
+* Homework:
+
+Week 13 (17/12, BW 0.07): 
+* Final presentations
