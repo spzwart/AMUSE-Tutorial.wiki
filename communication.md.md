@@ -8,4 +8,4 @@ Communication
  * Contact between students and with TA's can be done through email or via Slack. Emails:
    * Teacher: [Simon Portegies Zwart](mailto:spz@strw.leidenuniv.nl)
    * Assistant: [Gijs Vermarien](mailto:vermarien@strw.leidenuniv.nl)
-   * Assistant: [Erwan Hochart](mailto:hochart@strw.leidenuniv.nl)
+   * Assistant: [Erwan Hochart](mailto:hochart@strw.leidenuniv.nl) (Room BW 4.14)
