@@ -1,13 +1,13 @@
 # Welcome to the course material Simulation and Modeling in Astrophysics
 # Useful links, course content below
-[Brightspace](...)
-[Book chapters](https://github.com/spzwart/AMUSE-Tutorial)
-[Tutorials](https://github.com/amusecode/Tutorial/tree/main)
-[Course requirements](https://github.com/spzwart/AMUSE-Tutorial/wiki/requirements.md)
-[Assignments](https://github.com/spzwart/AMUSE-Tutorial/wiki/assignments.md)
-[Grading](https://github.com/spzwart/AMUSE-Tutorial/wiki/assessment.md)
-[Useful manuals](https://github.com/spzwart/AMUSE-Tutorial/wiki/manuals.md)
-[Project inspiration](https://github.com/spzwart/AMUSE-Tutorial/wiki/projects.md)
+* [Brightspace](...)
+* [Book chapters](https://github.com/spzwart/AMUSE-Tutorial)
+* [Tutorials](https://github.com/amusecode/Tutorial/tree/main)
+* [Course requirements](https://github.com/spzwart/AMUSE-Tutorial/wiki/requirements.md)
+* [Assignments](https://github.com/spzwart/AMUSE-Tutorial/wiki/assignments.md)
+* [Grading](https://github.com/spzwart/AMUSE-Tutorial/wiki/assessment.md)
+* [Useful manuals](https://github.com/spzwart/AMUSE-Tutorial/wiki/manuals.md)
+* [Project inspiration](https://github.com/spzwart/AMUSE-Tutorial/wiki/projects.md)
 
 
 
