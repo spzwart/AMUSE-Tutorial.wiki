@@ -11,7 +11,7 @@ The minimum score to pass is 55 points, which will translate to a 6.0
 as a final score (note that a score of 56 to 64 will also result in a final score of 6.0). The rest of the scores are determined by linear interpolation and rounding to integers and half points.
 
 As deliverables for the course, we expect you to:
- * Hand-in the supercomputer500 assignment in markdown or .pdf.
+ * Participate in weekly paper and topical discussions
  * Hand-in the weekly tutorials before the discussion in .pynb, markdown or .pdf.
  * Present with your team the results of your project (Each team member should get the opportunity to speak).
  * Have a clear and clean git repository.
