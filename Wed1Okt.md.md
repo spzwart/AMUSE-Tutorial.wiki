@@ -1,4 +1,4 @@
-Discussion 8 October 2025
+Discussion 1 October 2025
 -------------------------
 
 The use of Large-Language models in academic education and research.
