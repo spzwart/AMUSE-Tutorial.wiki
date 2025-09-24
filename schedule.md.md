@@ -48,15 +48,10 @@ Lectures and workshops
     * Read chapters [1](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter1.pdf), [2](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter2.pdf) and [3](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter3.pdf) of the AMUSE book.
 
 **Week 2 (01/10, BW 0.31 & DM 1.19):**
-* Lecture Goals:
+* Lecture Goals: Discuss the use of LLM in academic learning and research
 * Tutorial Goals:
 * Homework:
 * Colloquium: 02/10 Joyeeta Gupta: Sharing Our Earth: Focus on Climate (room)
-
-**Week 3 (01/10, BW 0.31 & DM 1.19):**
-* Lecture Goals:
-* Tutorial Goals:
-* Homework:
 
 **Week 4 (08/10, BW 0.19 & DM 1.19):**
 * Lecture Goals:
