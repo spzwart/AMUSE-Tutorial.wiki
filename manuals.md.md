@@ -94,3 +94,7 @@ Here are some links to resources you might want to read.
  * [chapter 7: Radiative Transfer](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter7.pdf)
  * [chapter 8: Elementary Coupling Strategies](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter8.pdf)
  * [chapter 9: Advanced Coupling Strategies](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter9.pdf)
+
+### Fun
+ * [Is this title real](https://snarxiv.org/vs-arxiv)
+
