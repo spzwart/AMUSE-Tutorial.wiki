@@ -4,8 +4,7 @@ Discussion 8 October 2025
 The use of Large-Language models in academic education and research.
 
 For all to read:
- * [Large Language Models and OpenLogos: An Educational Case Scenario by Andrijana Pavlova, Branislav Gerazov, and Anabela Barreiro](Discussion/AndrijanaPavlova_etal2024)
-.pdf)
+ * [Large Language Models and OpenLogos: An Educational Case Scenario by Andrijana Pavlova, Branislav Gerazov, and Anabela Barreiro](Discussion/AndrijanaPavlova_etal2024.pdf)
 
 Two papers to discuss:
 
