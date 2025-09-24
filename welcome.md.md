@@ -1,3 +1,4 @@
+(Welcome message from last year, but still relevant)
 Dear Student,
 
 Welcome to the course on Simulation and Modeling in Astrophysics.
