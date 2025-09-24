@@ -13,7 +13,7 @@ Lectures and workshops
 | Wed  1 Oct | 11:00 - 12:45 | BW.0.31| 
 |            | 13:15 - 16:00 | DM.1.19|
 | Thu  2 Oct | 11:00 - 11:45 | Colloquium|
-| Wed  8 Oct | 11:00 - 12:45 | BW.0.19| 
+| [Wed  8 Oct](Wed8Okt.md) | 11:00 - 12:45 | BW.0.19| 
 |            | 13:15 - 16:00 | DM.1.19| 
 | Thu  9 Oct | 11:00 - 11:45 | Colloquium|
 | Wed 15 Oct | 11:00 - 12:45 | EM.1.09| 
