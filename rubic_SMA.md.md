@@ -1,4 +1,4 @@
-Rubric for the assessment of Modeling and Simulation in Astrophysics
+Rubric for the assessment the report of Modeling and Simulation in Astrophysics
 -------------
 
 Each of the following 7 subcategories will be graded with a score from 0 to 10 based on the objectives. These numbers will be added, with the scores for Method, Discussion & conclusion, and Code weighed double, for a total score between 0 and 100. A score of 55 points or more is a passing score. Your final mark will be your score divided by 10, rounded to the nearest half point (except for scores of 55-57, which will be rounded to a 6).
