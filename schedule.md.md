@@ -53,52 +53,52 @@ Lectures and workshops
 * Homework:
 * Colloquium: 02/10 Joyeeta Gupta: Sharing Our Earth: Focus on Climate (room)
 
-**Week 4 (08/10, BW 0.19 & DM 1.19):**
+**Week 3 (08/10, BW 0.19 & DM 1.19):**
 * Lecture Goals:
 * Tutorial Goals:
 * Homework:
 * Colloquium: 09/10 Enrico di Teodoro: Unveiling the cold outflow from the nucleus of the Milky Way [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
 
-**Week 5 (15/10, EM 1.09 & DM 1.19):**
+**Week 4 (15/10, EM 1.09 & DM 1.19):**
 * Lecture Goals:
 * Tutorial Goals:
 * Homework:
 * Colloquium 16/10 Silvia Galli Cosmology from CMB observations of the South Pole Telescope SPT-3G [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
 
-**Week 6 (22/10, BW 0.31 & DM 1.19):**
+**Week 5 (22/10, BW 0.31 & DM 1.19):**
 * Lecture Goals:
 * Tutorial Goals:
 * Homework:
 
-**Week 7 (29/10, BW 0.31 & DM 1.19):**
+**Week 6 (29/10, BW 0.31 & DM 1.19):**
 * Lecture Goals:
 * Tutorial Goals:
 * Homework:
 * Colloquium 30/10 Anastasia Fialkov: 21-cm cosmology: first stars and beyond [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
 
-**Week 8 (12/11, EM 1.09 & DM 1.19):**
+**Week 7 (12/11, EM 1.09 & DM 1.19):**
 * Lecture Goals:
 * Tutorial Goals:
 * Homework:
 * Colloquium: 13/11 Ji Wang: Collage of Exoplanets on the Mass-Period Diagram [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
 
-**Week 9 (19/11, BW 0.07 & DM 1.19):**
+**Week 8 (19/11, BW 0.07 & DM 1.19):**
 * Lecture Goals:
 * Tutorial Goals:
 * Homework:
 * Colloquium 20/11 Almudena Alonso Herrero: Mid-Infrared Characterization of Nearby Iconic galaxy Centers [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
 
-**Week 10 (26/11, -- & DM 1.19):**
+**Week 9 (26/11, -- & DM 1.19):**
 * Lecture Goals:
 * Tutorial Goals:
 * Homework:
 
-**Week 11 (03/12, BW 0.07 & DM 1.19):**
+**Week 10 (03/12, BW 0.07 & DM 1.19):**
 * Lecture Goals:
 * Tutorial Goals:
 * Homework:
 
-**Week 12.I (10/12, BW 0.07 & DM 1.19):**
+**Week 11.I (10/12, BW 0.07 & DM 1.19):**
 * Lecture Goals:
 * Tutorial Goals:
 * Homework:
