@@ -11,17 +11,22 @@ Lectures and workshops
 | --- | --- | --- |
 | Wed 24 Sept| 11:00 - 12:45 | BE.0.17|
 | Wed  1 Oct | 11:00 - 12:45 | BW.0.31| 
-|            | 13:15 - 16:00 | DM.1.19| 
+|            | 13:15 - 16:00 | DM.1.19|
+| Thu  2 Oct | 11:00 - 11:45 | Colloquium|
 | Wed  8 Oct | 11:00 - 12:45 | BW.0.19| 
 |            | 13:15 - 16:00 | DM.1.19| 
+| Thu  9 Oct | 11:00 - 11:45 | Colloquium|
 | Wed 15 Oct | 11:00 - 12:45 | EM.1.09| 
 |            | 13:15 - 16:00 | DM.1.19| 
+| Thu 16 Oct | 11:00 - 11:45 | Colloquium|
 | Wed 22 Oct | 11:00 - 12:45 | BW.0.31| 
 |            | 13:15 - 16:00 | DM.1.19| 
 | Wed 29 Oct | 11:00 - 12:45 | BW.0.31| 
 |            | 13:15 - 16:00 | DM.1.19| 
+| Thu 20 Oct | 11:00 - 11:45 | Colloquium|
 | Wed 12 Nov | 11:00 - 12:45 | EM.1.09| 
 |            | 13:15 - 16:00 | DM.1.19| 
+| Thu 13 Nov | 11:00 - 11:45 | Colloquium|
 | Wed 19 Nov | 11:00 - 12:45 | BW.0.07| 
 |            | 13:15 - 16:00 | DM.1.19| 
 | Wed 26 Nov | 11:00 - 12:45 |        | 
@@ -46,6 +51,7 @@ Lectures and workshops
 * Lecture Goals:
 * Tutorial Goals:
 * Homework:
+* Colloquium: 02/10 Joyeeta Gupta: Sharing Our Earth: Focus on Climate (room)
 
 **Week 3 (01/10, BW 0.31 & DM 1.19):**
 * Lecture Goals:
@@ -56,11 +62,13 @@ Lectures and workshops
 * Lecture Goals:
 * Tutorial Goals:
 * Homework:
+* Colloquium: 09/10 Enrico di Teodoro: Unveiling the cold outflow from the nucleus of the Milky Way [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
 
 **Week 5 (15/10, EM 1.09 & DM 1.19):**
 * Lecture Goals:
 * Tutorial Goals:
 * Homework:
+* Colloquium 16/10 Silvia Galli Cosmology from CMB observations of the South Pole Telescope SPT-3G [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
 
 **Week 6 (22/10, BW 0.31 & DM 1.19):**
 * Lecture Goals:
@@ -71,16 +79,19 @@ Lectures and workshops
 * Lecture Goals:
 * Tutorial Goals:
 * Homework:
+* Colloquium 30/10 Anastasia Fialkov: 21-cm cosmology: first stars and beyond [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
 
 **Week 8 (12/11, EM 1.09 & DM 1.19):**
 * Lecture Goals:
 * Tutorial Goals:
 * Homework:
+* Colloquium: 13/11 Ji Wang: Collage of Exoplanets on the Mass-Period Diagram [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
 
 **Week 9 (19/11, BW 0.07 & DM 1.19):**
 * Lecture Goals:
 * Tutorial Goals:
 * Homework:
+* Colloquium 20/11 Almudena Alonso Herrero: Mid-Infrared Characterization of Nearby Iconic galaxy Centers [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
 
 **Week 10 (26/11, -- & DM 1.19):**
 * Lecture Goals:
@@ -104,3 +115,5 @@ Lectures and workshops
 
 **Week 13 (17/12, BW 0.07):**
 * Final presentations
+
+
