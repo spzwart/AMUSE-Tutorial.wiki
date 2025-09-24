@@ -18,7 +18,7 @@ As deliverables for the course, we expect you to:
  * Write a project report of less than 2001 words (including captions) with at most 7 figures.
 
 Requirements for each of these ingredients:
- * Presentation. On December 7th you and your team will present your results in a 15 min classroom presentation. Note that the other teams will also present their work, and your participation (by asking questions and joining the discussion) during this session is important for your final score.
+ * Presentation. On December 7th you and your team will present your results in a 5 min poster pitch (no more than 3 slides with main results) presentation. Note that the other teams will also present their work, and your participation (by asking questions and joining the discussion) during this session is important for your final score.
  * A git that can be used to reproduce your results.
      - All scripts are required to run your simulations and make your plots. They should be .py format.
           - Make sure they run on any system, so there are no system-specific file paths! You can always use an option parser.
