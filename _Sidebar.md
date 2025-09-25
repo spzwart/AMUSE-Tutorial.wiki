@@ -1,6 +1,5 @@
  * [Welcome](welcome.md)
  * [Objectives](objectives.md) 
- * [Communication](communication.md)
  * [Schedule](schedule.md)
  * [Requirements](requirements.md)
  * [Assignments](assignments.md)
