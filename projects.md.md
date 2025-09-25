@@ -26,3 +26,6 @@ These projects were performed last year and can provide some idea of what suitab
 * **Protoplanetary disk erosion due to stellar winds** Protoplanetary disks are not often found around massive stars. Could this be due to erosion by their strong stellar winds?
 * **Oort cloud formation due to migrating giant planets** According to the Grand Tack model, Jupiter and Saturn moved around the solar system during their formation. Could the orbits of planetesimals have been disturbed such that an Oort cloud could be created?
 * **The fate of the solar system during the Milky Way-Andromeda merger** The Milky Way and the Andromeda galaxy are expected to merge within a few Gyr. What is the probability of the solar system being ejected from the merger result?
+
+## From the AMUSE Book
+Throughout the AMUSE book, examples are provided to guide the reader on how to use AMUSE. These example scripts can be found [here](https://github.com/amusecode/amuse/tree/main/examples), and can act as inspiration.
