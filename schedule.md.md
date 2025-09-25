@@ -5,6 +5,7 @@ Lectures and workshops
  * from 11:00 to 12:45 (lecture)
  * from 13:15 to 16:00 (practicum)
 
+- Papers for the weekly discussions can be found [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics).
 - If needed for your project, you can get an ALICE account by sending [e-mail](mailto:helpdesk@alice.leidenuniv.nl?subject=Account%20ALICE).
  
 | Date        | Time         | Room   |
@@ -41,7 +42,7 @@ Lectures and workshops
 | Wed 28 Jan | 17:15 - 17:30 |        |
 
 **Week 1 (24/09, BE 0.17):** Introduction
-* Lecture Goals:
+* Lecture Goals: Introduction of the course.
 * Homework:
     * [Install AMUSE](https://github.com/spzwart/AMUSE-Tutorial/wiki/installAMUSE.md) on your local station
     * Apply for an [ALICE](https://www.universiteitleiden.nl/en/research/research-facilities/alice-leiden-computer-cluster) account.
