@@ -3,8 +3,6 @@
 1. Install AMUSE on your laptop, and test your installation.
 [Here](https://amuse.readthedocs.io/en/latest/install/installing.html) are some instructions. [Here](https://github.com/LourensVeen/amuse-course/tree/main) are some extra notes for install in case.
 
-1. Make the following notebooks (all before starting the project): https://github.com/amusecode/Tutorial
-
 1. Write a report on your simulation project and report on it through by presentation and paper.
    1. Choose a topic for your project (projects should contain at least two solvers bridged together).
    1. Discuss the topic and simulation with the teacher and TAs to construct a minimum-passing grade objective.
@@ -18,4 +16,6 @@
    1. The GitHub page with the complete code scripts, figures, and latex files.
    1. Data repository on Zenodo with meta-data and description. Use the following [guidelines](file:///home/spz/Downloads/fact_sheet_research_data_repositories.pdf).
    1. The Nature-style report.
+
+* Although not mandatory, tutorials to familiarise yourself with AMUSE are available [here](https://github.com/amusecode/Tutorial). The book also has plenty of examples whose scripts are found [here](https://github.com/amusecode/amuse/tree/main/examples). These may also act as inspiration for your own projects.
 
