@@ -11,7 +11,7 @@ The minimum score to pass is 55 points, which will translate to a 6.0
 as a final score (note that a score of 56 to 64 will also result in a final score of 6.0). The rest of the scores are determined by linear interpolation and rounding to integers and half points.
 
 As deliverables for the course, we expect you to:
- * Participate in weekly paper and topical discussions. The list of papers can be found [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics).
+ * Participate in weekly paper and topical discussions. The list of papers can be found [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics). These correspond to a pass/fail grade.
  * Present with your team the results of your project (Each team member should get the opportunity to speak).
  * Have a clear and clean git repository.
  * Write a project report of less than 2001 words (including captions) with at most 7 figures.
