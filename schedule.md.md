@@ -11,7 +11,7 @@ Lectures and workshops
 | Date        | Time         | Room   |
 | --- | --- | --- |
 | Wed 24 Sept| 11:00 - 12:45 | BE.0.17|
-| [Wed 1 Oct](Wed1Okt.md) | 11:00 - 12:45 | BW.0.31| 
+| Wed 1 Oct | 11:00 - 12:45 | BW.0.31| 
 |            | 13:15 - 16:00 | DM.1.19|
 | Thu  2 Oct | 11:00 - 11:45 | Colloquium|
 | Wed  8 Oct | 11:00 - 12:45 | BW.0.19| 
