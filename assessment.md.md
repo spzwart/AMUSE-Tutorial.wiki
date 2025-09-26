@@ -5,7 +5,7 @@ During this course, you will work in teams on a project.  The education
 is supported by python notebooks, which will help you with the
 fundamentals of the software environment we will use during the
 course. The idea, however, is that you work as a team on a project.
-The evaluation is assessed through a [metric](rubic_SMA.md).
+The evaluation is assessed through a [metric](https://github.com/spzwart/AMUSE-Tutorial/wiki/Report-rubric).
 
 The minimum score to pass is 55 points, which will translate to a 6.0 
 as a final score (note that a score of 56 to 64 will also result in a final score of 6.0). The rest of the scores are determined by linear interpolation and rounding to integers and half points.
