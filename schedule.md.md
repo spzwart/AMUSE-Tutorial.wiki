@@ -73,9 +73,9 @@ Lectures and workshops
     - :   Colloquium Enrico di Teodoro
     - :   Chair 
 * Tutorial/Homework:
-        * Discuss topics
-        * [02 - Particles](https://github.com/amusecode/Tutorial/blob/main/02%20-%20Particles.ipynb)
-        * [03 - Nemesis_and_the_Sun](https://github.com/amusecode/Tutorial/blob/main/03%20-%20Nemesis_and_the_Sun.ipynb).
+    * Discuss topics
+    * [02 - Particles](https://github.com/amusecode/Tutorial/blob/main/02%20-%20Particles.ipynb)
+    * [03 - Nemesis_and_the_Sun](https://github.com/amusecode/Tutorial/blob/main/03%20-%20Nemesis_and_the_Sun.ipynb).
 * Colloquium: 09/10 Enrico di Teodoro: Unveiling the cold outflow from the nucleus of the Milky Way [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
 
 **Week 4 (15/10, EM 1.09 & DM 1.19):**
