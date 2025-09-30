@@ -46,7 +46,7 @@ Lectures and workshops
 * Homework:
     * [Install AMUSE](https://github.com/spzwart/AMUSE-Tutorial/wiki/installAMUSE.md) on your local station
     * Apply for an [ALICE](https://www.universiteitleiden.nl/en/research/research-facilities/alice-leiden-computer-cluster) account.
-    * Read chapters [1](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter1.pdf), [2](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter2.pdf) and [3](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter3.pdf) of the AMUSE book.
+    * Read chapters [1](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter1.pdf) of the AMUSE book.
 
 **Week 2 (01/10, BW 0.31 & DM 1.19):**
 * Lecture Goals: Discuss the use of LLM in academic learning and research [download here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics):
@@ -72,7 +72,7 @@ Lectures and workshops
     - :   Against time reversibility in gravity
     - :   Colloquium Enrico di Teodoro
     - :   Chair 
-* Homework:
+* Tutorial/Homework:
         * Discuss topics
         * [02 - Particles](https://github.com/amusecode/Tutorial/blob/main/02%20-%20Particles.ipynb)
         * [03 - Nemesis_and_the_Sun](https://github.com/amusecode/Tutorial/blob/main/03%20-%20Nemesis_and_the_Sun.ipynb).
