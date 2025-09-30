@@ -11,5 +11,5 @@ Two papers to discuss:
 * [LLM-based collaborative programming: impact on students’ computational thinking and self-efﬁcacy](Discussion/D1_LLM/Yi-MiaoYan_etal2024.pdf) by Yi-Miao Yan, Chuang-Qi Chen, Yang-Bang Hu, and Xin-Dong Ye
 * [Art or Artifice? Large Language Models and the False Promise of Creativity](Discussion/D1_LLM/TuhinChakrabarty_etal2024.pdf)  by Tuhin Chakrabarty, Philippe Laban, Divyansh Agarwal, Smaranda Muresan, and Chien-Sheng Wu
 
-Collision discussion:
+Colloquium discussion:
 * [Earth system justice needed to identify and live within Earth system boundaries](Discussion/Colloquia/JGupta_etal2023.pdf) by Gupta, J., et. al. 2023
