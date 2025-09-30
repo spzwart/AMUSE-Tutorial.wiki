@@ -61,9 +61,9 @@ Lectures and workshops
         * [01 - Units and Quantities](https://github.com/amusecode/Tutorial/blob/main/01%20-%20Units%20and%20Quantities.ipynb)
         * [02 - Particles](https://github.com/amusecode/Tutorial/blob/main/02%20-%20Particles.ipynb)
         * [03 - Nemesis_and_the_Sun](https://github.com/amusecode/Tutorial/blob/main/03%20-%20Nemesis_and_the_Sun.ipynb).
+        *  **Note:** Tutorial notebooks (and questions within) are no longer mandatory to pass the course, but are still provided to help you familiarise yourself with AMUSE.
 * Colloquium: 02/10 Joyeeta Gupta: Sharing Our Earth: Focus on Climate (room)
 
-**Note:** Tutorial notebooks (and questions within) are no longer mandatory to pass the course, but are still provided to help you familiarise yourself with AMUSE.
 
 **Week 3 (08/10, BW 0.19 & DM 1.19):**
 * Lecture Goals:
