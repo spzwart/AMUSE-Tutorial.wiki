@@ -49,13 +49,14 @@ Lectures and workshops
     * Read chapters [1](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter1.pdf), [2](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter2.pdf) and [3](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter3.pdf) of the AMUSE book.
 
 **Week 2 (01/10, BW 0.31 & DM 1.19):**
-* Lecture Goals: Discuss the use of LLM in academic learning and research:
-    - Xavier:    For
-    - Lucia:    Against
-    - Maria:    Colloquium
-    - Roberto:    Chair 
+* Lecture Goals: Discuss the use of LLM in academic learning and research [download here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics):
+    - Xavier:   For LLM
+    - Lucia:    Against LLM
+    - Maria:    Colloquium J. Gupta
+    - Roberto:  Chair 
 * Tutorial Goals: 
     * [Install AMUSE](https://github.com/spzwart/AMUSE-Tutorial/wiki/installAMUSE.md) on your local station
+    * Assemble teams
     * Tutorial Notebooks: 
         * [00 - Getting Started](https://github.com/amusecode/Tutorial/blob/main/00%20-%20Getting%20Started.ipynb)
         * [01 - Units and Quantities](https://github.com/amusecode/Tutorial/blob/main/01%20-%20Units%20and%20Quantities.ipynb)
@@ -66,9 +67,15 @@ Lectures and workshops
 
 
 **Week 3 (08/10, BW 0.19 & DM 1.19):**
-* Lecture Goals:
-* Tutorial Goals:
+* Lecture Goals: Discuss the time reversibility in the laws of physics [download here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics):
+    - :   For time reversibility in gravity
+    - :   Against time reversibility in gravity
+    - :   Colloquium Enrico di Teodoro
+    - :   Chair 
 * Homework:
+        * Discuss topics
+        * [02 - Particles](https://github.com/amusecode/Tutorial/blob/main/02%20-%20Particles.ipynb)
+        * [03 - Nemesis_and_the_Sun](https://github.com/amusecode/Tutorial/blob/main/03%20-%20Nemesis_and_the_Sun.ipynb).
 * Colloquium: 09/10 Enrico di Teodoro: Unveiling the cold outflow from the nucleus of the Milky Way [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
 
 **Week 4 (15/10, EM 1.09 & DM 1.19):**
