@@ -2,6 +2,7 @@
 # Useful links, course content below
 * [Brightspace](...)
 * [Book chapters](https://github.com/spzwart/AMUSE-Tutorial)
+* [Installation](https://amuse.readthedocs.io/en/latest/install/index.html)
 * [Tutorials](https://github.com/amusecode/Tutorial/tree/main)
 * [Course requirements](https://github.com/spzwart/AMUSE-Tutorial/wiki/requirements.md)
 * [Schedule](https://github.com/spzwart/AMUSE-Tutorial/wiki/schedule.md)
