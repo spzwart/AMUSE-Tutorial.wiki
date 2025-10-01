@@ -51,9 +51,9 @@ Lectures and workshops
 **Week 2 (01/10, BW 0.31 & DM 1.19):**
 * Lecture Goals: Discuss the use of LLM in academic learning and research [download here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics):
     - Xavier:   For LLM
-    - Lucia:    Against LLM
+    - Lucia:    Chair
     - Maria:    Colloquium J. Gupta
-    - Roberto:  Chair 
+    - Roberto:  Against LLM 
 * Tutorial Goals: 
     * [Install AMUSE](https://github.com/spzwart/AMUSE-Tutorial/wiki/installAMUSE.md) on your local station
     * Assemble teams
