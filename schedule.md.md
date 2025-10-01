@@ -58,10 +58,9 @@ Lectures and workshops
     * [Install AMUSE](https://github.com/spzwart/AMUSE-Tutorial/wiki/installAMUSE.md) on your local station
     * Assemble teams
     * Tutorial Notebooks: 
-        * [00 - Getting Started](https://github.com/amusecode/Tutorial/blob/main/00%20-%20Getting%20Started.ipynb)
         * [01 - Units and Quantities](https://github.com/amusecode/Tutorial/blob/main/01%20-%20Units%20and%20Quantities.ipynb)
         * [02 - Particles](https://github.com/amusecode/Tutorial/blob/main/02%20-%20Particles.ipynb)
-        * [03 - Nemesis_and_the_Sun](https://github.com/amusecode/Tutorial/blob/main/03%20-%20Nemesis_and_the_Sun.ipynb).
+        * [03 - Nemesis_and_the_Sun](https://github.com/amusecode/Tutorial/blob/main/03%20-%20Nemesis_and_the_Sun.ipynb)
         *  **Note:** Tutorial notebooks (and questions within) are no longer mandatory to pass the course, but are still provided to help you familiarise yourself with AMUSE.
 * Colloquium: 02/10 Joyeeta Gupta: Sharing Our Earth: Focus on Climate (room)
 
@@ -76,7 +75,7 @@ Lectures and workshops
     * Discuss topics
     * Tutorial Notebooks: 
         * [02 - Particles](https://github.com/amusecode/Tutorial/blob/main/02%20-%20Particles.ipynb)
-        * [03 - Nemesis_and_the_Sun](https://github.com/amusecode/Tutorial/blob/main/03%20-%20Nemesis_and_the_Sun.ipynb).
+        * [03 - Nemesis_and_the_Sun](https://github.com/amusecode/Tutorial/blob/main/03%20-%20Nemesis_and_the_Sun.ipynb)
 * Colloquium: 09/10 Enrico di Teodoro: Unveiling the cold outflow from the nucleus of the Milky Way [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
 
 **Week 4 (15/10, EM 1.09 & DM 1.19):**
