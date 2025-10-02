@@ -76,6 +76,7 @@ Lectures and workshops
     * Tutorial Notebooks: 
         * [02 - Particles](https://github.com/amusecode/Tutorial/blob/main/02%20-%20Particles.ipynb)
         * [03 - Nemesis_and_the_Sun](https://github.com/amusecode/Tutorial/blob/main/03%20-%20Nemesis_and_the_Sun.ipynb)
+        * [04 - Running_an_Nbody_Code](https://github.com/amusecode/Tutorial/blob/main/04%20-%20Running_an_Nbody_code.ipynb)
 * Colloquium: 09/10 Enrico di Teodoro: Unveiling the cold outflow from the nucleus of the Milky Way [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
 
 **Week 4 (15/10, EM 1.09 & DM 1.19):**
