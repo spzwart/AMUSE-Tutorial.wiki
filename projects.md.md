@@ -28,4 +28,5 @@ These projects were performed last year and can provide some idea of what suitab
 * **The fate of the solar system during the Milky Way-Andromeda merger** The Milky Way and the Andromeda galaxy are expected to merge within a few Gyr. What is the probability of the solar system being ejected from the merger result?
 
 ## From the AMUSE Book
-Throughout the AMUSE book, examples are provided to guide the reader on how to use AMUSE. These example scripts can be found [here](https://github.com/amusecode/amuse/tree/main/examples), and can act as inspiration.
+* Throughout the AMUSE book, examples are provided to guide the reader on how to use AMUSE. These example scripts can be found [here](https://github.com/amusecode/amuse/tree/main/examples), and can act as inspiration.
+* Papers having cited AMUSE can be seen [here](https://ui.adsabs.harvard.edu/abs/2018araa.book.....P/citations) and [here](https://ui.adsabs.harvard.edu/abs/2013A%26A...557A..84P/abstract)
