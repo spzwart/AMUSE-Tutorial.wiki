@@ -8,5 +8,5 @@ Two papers to discuss:
 * [An interstellar origin for high-inclination Centaurs](Discussion/D2_Gravity/2020MNRAS.497L..46M.pdf) by Namouni & Morais 2020 
 
 Colloquium discussion:
-* [Unveiling the cold outflow from the nucleus of the Milky Way](Discussion/Colloquia/Enrico_di_Teodoro.pdf) Enrico di Teodoro et al. 
+* [Unveiling the cold outflow from the nucleus of the Milky Way](https://iopscience.iop.org/article/10.3847/1538-4357/aaad6a) Enrico di Teodoro et al. 
 	
