@@ -68,9 +68,9 @@ Lectures and workshops
 **Week 3 (08/10, BW 0.19 & DM 1.19):**
 * Lecture Goals: Discuss the time reversibility in the laws of physics [download here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics):
     - :   For time reversibility in gravity
-    - :   Against time reversibility in gravity
-    - :   Colloquium Enrico di Teodoro
-    - :   Chair 
+    - Rik:   Against time reversibility in gravity
+    - Eirini:   Colloquium Enrico di Teodoro
+    - Carlotta:   Chair 
 * Tutorial/Homework:
     * Discuss topics
     * Tutorial Notebooks: 
