@@ -80,14 +80,14 @@ Lectures and workshops
 * Colloquium: 09/10 Enrico di Teodoro: Unveiling the cold outflow from the nucleus of the Milky Way [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
 
 **Week 4 (15/10, EM 1.09 & DM 1.19):**
-* Lecture Goals:
+* Lecture Goals: Initial conditions and the interpretation of results [download here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics)
 * Tutorial/Homework:
+    - Bram:     Oort cloud Capture paper (Levison)
+    - Kristen:  Oort cloud ecology III (Portegies Zwart)
+    - Zuzanna:  Colloquium Silvia Galli
+    - Bora:     Chair 
     * Tutorial Notebooks: 
-        * [03 - Nemesis_and_the_Sun](https://github.com/amusecode/Tutorial/blob/main/03%20-%20Nemesis_and_the_Sun.ipynb)
-        * [04 - Running_an_Nbody_Code](https://github.com/amusecode/Tutorial/blob/main/04%20-%20Running_an_Nbody_code.ipynb)
-        * If your project uses stellar evolution: [05 - Running_stellar_evolution](https://github.com/amusecode/Tutorial/blob/main/05%20-%20Running_stellar_evolution.ipynb)
-        * If your project uses stellar evolution: [06 - Running_Nbody_with_stellar](https://github.com/amusecode/Tutorial/blob/main/06%20-%20Running_Nbody_with_stellar.ipynb)
-        * If your project uses hydrodynamics: [bridge_gravity_with_hydro](https://github.com/amusecode/Tutorial/blob/main/high_order_bridge.ipynb)
+        * Reach book chapter 2 on Initial Conditions
 * Colloquium 16/10 Silvia Galli Cosmology from CMB observations of the South Pole Telescope SPT-3G [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
 
 **Week 5 (22/10, BW 0.31 & DM 1.19):**
