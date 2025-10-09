@@ -67,7 +67,7 @@ Lectures and workshops
 
 **Week 3 (08/10, BW 0.19 & DM 1.19):**
 * Lecture Goals: Discuss the time reversibility in the laws of physics [download here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics):
-    - :   For time reversibility in gravity
+    - Dhwanil:   For time reversibility in gravity
     - Rik:   Against time reversibility in gravity
     - Eirini:   Colloquium Enrico di Teodoro
     - Carlotta:   Chair 
@@ -81,13 +81,18 @@ Lectures and workshops
 
 **Week 4 (15/10, EM 1.09 & DM 1.19):**
 * Lecture Goals:
-* Tutorial Goals:
-* Homework:
+* Tutorial Notebooks: 
+        * [03 - Nemesis_and_the_Sun](https://github.com/amusecode/Tutorial/blob/main/03%20-%20Nemesis_and_the_Sun.ipynb)
+        * [04 - Running_an_Nbody_Code](https://github.com/amusecode/Tutorial/blob/main/04%20-%20Running_an_Nbody_code.ipynb)
+        * If your project uses stellar evolution: [05 - Running_stellar_evolution)(https://github.com/amusecode/Tutorial/blob/main/05%20-%20Running_stellar_evolution.ipynb)
+        * If your project uses stellar evolution: [06 - Running_Nbody_with_stellar)(https://github.com/amusecode/Tutorial/blob/main/06%20-%20Running_Nbody_with_stellar.ipynb)
 * Colloquium 16/10 Silvia Galli Cosmology from CMB observations of the South Pole Telescope SPT-3G [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
 
 **Week 5 (22/10, BW 0.31 & DM 1.19):**
 * Lecture Goals:
 * Tutorial Goals:
+        * If your project uses stellar evolution: [05 - Running_stellar_evolution)(https://github.com/amusecode/Tutorial/blob/main/05%20-%20Running_stellar_evolution.ipynb)
+        * If your project uses stellar evolution: [06 - Running_Nbody_with_stellar)(https://github.com/amusecode/Tutorial/blob/main/06%20-%20Running_Nbody_with_stellar.ipynb)
 * Homework:
 
 **Week 6 (29/10, BW 0.31 & DM 1.19):**
