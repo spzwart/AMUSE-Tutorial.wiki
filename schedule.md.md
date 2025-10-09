@@ -87,7 +87,7 @@ Lectures and workshops
     - Zuzanna:  Colloquium Silvia Galli
     - Bora:     Chair 
     * Tutorial Notebooks: 
-        * Reach book chapter 2 on Initial Conditions
+        * Reach book chapter 3: Initial Conditions
 * Colloquium 16/10 Silvia Galli Cosmology from CMB observations of the South Pole Telescope SPT-3G [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
 
 **Week 5 (22/10, BW 0.31 & DM 1.19):**
