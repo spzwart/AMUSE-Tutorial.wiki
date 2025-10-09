@@ -101,7 +101,12 @@ Lectures and workshops
 
 **Week 6 (29/10, BW 0.31 & DM 1.19):**
 * Lecture Goals:
-* Tutorial Goals:
+* Tutorial/Homework:
+    * Tutorial Notebooks: 
+        * [07 - Running_Nbody_with_collisions](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
+        * If your project uses stellar evolution: [05 - Running_stellar_evolution](https://github.com/amusecode/Tutorial/blob/main/05%20-%20Running_stellar_evolution.ipynb)
+        * If your project uses stellar evolution: [06 - Running_Nbody_with_stellar](https://github.com/amusecode/Tutorial/blob/main/06%20-%20Running_Nbody_with_stellar.ipynb)
+        * If your project uses hydrodynamics: [bridge_gravity_with_hydro](https://github.com/amusecode/Tutorial/blob/main/high_order_bridge.ipynb)
 * Homework:
 * Colloquium 30/10 Anastasia Fialkov: 21-cm cosmology: first stars and beyond [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
 
