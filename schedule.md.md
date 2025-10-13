@@ -91,7 +91,12 @@ Lectures and workshops
 * Colloquium 16/10 Silvia Galli Cosmology from CMB observations of the South Pole Telescope SPT-3G [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
 
 **Week 5 (22/10, BW 0.31 & DM 1.19):**
-* Lecture Goals:
+* Lecture Goals: Discuss the evolution of supermassive stars [download here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics):
+* Tutorial/Homework:
+    - ...:  Central Object of the 30 Doradus Nebula, a Supermassive Star (Cassinelli)
+    - ...:  The Most Luminous Stars (Humphreys and Davidson)
+    - ...:  Two waves of massive stars running away from R136 (Stoop et. al)
+    - ...:  Chair 
 * Tutorial/Homework:
     * Tutorial Notebooks: 
         * [07 - Running_Nbody_with_collisions](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
