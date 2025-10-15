@@ -82,8 +82,8 @@ Lectures and workshops
 **Week 4 (15/10, EM 1.09 & DM 1.19):**
 * Lecture Goals: Initial conditions and the interpretation of results [download here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics)
 * Tutorial/Homework:
-    - Bram:     Oort cloud Capture paper (Levison)
-    - Kristen:  Oort cloud ecology III (Portegies Zwart)
+    - Kristen:     Oort cloud Capture paper (Levison)
+    - Bram:  Oort cloud ecology III (Portegies Zwart)
     - Zuzanna:  Colloquium Silvia Galli
     - Bora:     Chair 
     * Tutorial Notebooks: 
