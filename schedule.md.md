@@ -96,7 +96,7 @@ Lectures and workshops
     - Sanne:  Central Object of the 30 Doradus Nebula, a Supermassive Star (Cassinelli)
     - Rik:  The Most Luminous Stars (Humphreys and Davidson)
     - Roan:  Two waves of massive stars running away from R136 (Stoop et. al)
-    - ..:  Chair 
+    - Morris:  Chair 
 * Tutorial/Homework:
     * Tutorial Notebooks: 
         * [07 - Running_Nbody_with_collisions](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
