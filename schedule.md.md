@@ -24,7 +24,7 @@ Lectures and workshops
 |            | 13:15 - 16:00 | DM.1.19| 
 | Wed 29 Oct | 11:00 - 12:45 | BW.0.31| 
 |            | 13:15 - 16:00 | DM.1.19| 
-| Thu 20 Oct | 11:00 - 11:45 | Colloquium|
+| Thu 30 Oct | 11:00 - 11:45 | Colloquium|
 | Wed 12 Nov | 11:00 - 12:45 | EM.1.09| 
 |            | 13:15 - 16:00 | DM.1.19| 
 | Thu 13 Nov | 11:00 - 11:45 | Colloquium|
@@ -93,10 +93,10 @@ Lectures and workshops
 **Week 5 (22/10, BW 0.31 & DM 1.19):**
 * Lecture Goals: Discuss the evolution of supermassive stars [download here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics):
 * Tutorial/Homework:
-    - ...:  Central Object of the 30 Doradus Nebula, a Supermassive Star (Cassinelli)
-    - ...:  The Most Luminous Stars (Humphreys and Davidson)
-    - ...:  Two waves of massive stars running away from R136 (Stoop et. al)
-    - ...:  Chair 
+    - Sanne:  Central Object of the 30 Doradus Nebula, a Supermassive Star (Cassinelli)
+    - Rik:  The Most Luminous Stars (Humphreys and Davidson)
+    - Roan:  Two waves of massive stars running away from R136 (Stoop et. al)
+    - ..:  Chair 
 * Tutorial/Homework:
     * Tutorial Notebooks: 
         * [07 - Running_Nbody_with_collisions](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
