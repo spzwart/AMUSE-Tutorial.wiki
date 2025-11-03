@@ -108,6 +108,7 @@ Lectures and workshops
 **Week 6 (29/10, BW 0.31 & DM 1.19):**
 * Lecture Goals:
     * How to write an AMUSE scipt
+    [example script for simulating Saturn with ring](https://github.com/spzwart/AMUSE-Tutorial/wiki/example_script.py)
 * Tutorial/Homework:
     * Tutorial Notebooks: 
         * [07 - Running_Nbody_with_collisions](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
