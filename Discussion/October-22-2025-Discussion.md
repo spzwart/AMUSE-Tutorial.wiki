@@ -1,4 +1,4 @@
-Discussion 225 October 2025
+Discussion 22 October 2025
 ------------------------------
 
 Stellar evolution and the existence of supermassive stars
