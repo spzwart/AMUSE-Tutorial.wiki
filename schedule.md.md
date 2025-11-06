@@ -122,10 +122,10 @@ Lectures and workshops
 **Week 7 (12/11, EM 1.09 & DM 1.19):**
 * Lecture Goals: Discuss the difference between SPH and AMR [download here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics):
 * Tutorial/Homework:
-    - Mark:  Convergence of AMR and SPH simulations I. Hydrodynamical resolution and convergence tests (Hubber et al 2013)
+    - Marc:  Convergence of AMR and SPH simulations I. Hydrodynamical resolution and convergence tests (Hubber et al 2013)
     - Apostolos:  Direct collapse to supermassive black hole seeds: comparing the AMR
 and SPH approaches (Luo et al. 2016)
-    - Zouteng: colloquium by Ji Wang <wj198414@gmail.com>
+    - Zoutong: colloquium by Ji Wang <wj198414@gmail.com>
     - Colby: Chair
     
 * Lecture Goals:
