@@ -10,6 +10,7 @@ Three papers to discuss:
 * [Direct collapse to supermassive black hole seeds: comparing the AMR and SPH approaches](Discussion/D5_Hydrodynamics/2016MNRAS.459.3217L.pdf) (Luo et al. 2016)
 
 Colloquium discussion:
-* Colloquium by Ji Wang <wj198414@gmail.com>
+* Colloquium by Ji Wang [discussing Schultz et al 2024](Discussion/D5_Hydrodynamics/Schulze_2024_Planet._Sci._J._5_71.pdf)
+
 
 
