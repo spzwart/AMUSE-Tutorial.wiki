@@ -134,6 +134,7 @@ and SPH approaches (Luo et al. 2016)
 * Colloquium: 13/11 Ji Wang: Collage of Exoplanets on the Mass-Period Diagram [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
 
 **Week 8 (19/11, BW 0.07 & DM 1.19):**
+* Lecture Goals: Computational radiative transfer [download here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics):
 * Tutorial/Homework:
     - Matt:  Cosmological radiative transfer comparison project – II. The radiation-hydrodynamic tests (Iliev et al 2007)
     - Boyd: Solar atmosphere radiative transfer model comparison based on 3D MHD simulations (Haberreiter et al. 2021)
