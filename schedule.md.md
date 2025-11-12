@@ -30,6 +30,7 @@ Lectures and workshops
 | Thu 13 Nov | 11:00 - 11:45 | Colloquium|
 | Wed 19 Nov | 11:00 - 12:45 | BW.0.07| 
 |            | 13:15 - 16:00 | DM.1.19| 
+| Thu 20 Nov | 11:00 - 11:45 | Colloquium cancelled|
 | Wed 26 Nov | 11:00 - 12:45 | BW.0.30| 
 |            | 13:15 - 16:00 | DM.1.19| 
 | Wed  3 Dec | 11:00 - 12:45 | BW.0.07| 
@@ -133,10 +134,16 @@ and SPH approaches (Luo et al. 2016)
 * Colloquium: 13/11 Ji Wang: Collage of Exoplanets on the Mass-Period Diagram [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
 
 **Week 8 (19/11, BW 0.07 & DM 1.19):**
+* Tutorial/Homework:
+    - Matt:  Cosmological radiative transfer comparison project – II. The radiation-hydrodynamic tests (Iliev et al 2007)
+    - Boyd: Solar atmosphere radiative transfer model comparison based on 3D MHD simulations (Haberreiter et al. 2021)
+and SPH approaches (Luo et al. 2016)
+    - Jasper: Extra paper or colloquium ... tba ...
+    - Taotao: Chair
 * Lecture Goals:
 * Tutorial Goals:
 * Homework:
-* Colloquium 20/11 Almudena Alonso Herrero: Mid-Infrared Characterization of Nearby Iconic galaxy Centers [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
+* Colloquium 20/11 canecelled
 
 **Week 9 (26/11, BW 0.30 & DM 1.19):**
 * Lecture Goals:
