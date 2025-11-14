@@ -122,48 +122,44 @@ Lectures and workshops
 
 **Week 7 (12/11, EM 1.09 & DM 1.19):**
 * Lecture Goals: Discuss the difference between SPH and AMR [download here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics):
-* Tutorial/Homework:
     - Marc:  Convergence of AMR and SPH simulations I. Hydrodynamical resolution and convergence tests (Hubber et al 2013)
     - Apostolos:  Direct collapse to supermassive black hole seeds: comparing the AMR
 and SPH approaches (Luo et al. 2016)
     - Zoutong: colloquium by Ji Wang <wj198414@gmail.com>
     - Colby: Chair
-    
 * Lecture Goals:
 * Homework:
 * Colloquium: 13/11 Ji Wang: Collage of Exoplanets on the Mass-Period Diagram [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
 
 **Week 8 (19/11, BW 0.07 & DM 1.19):**
 * Lecture Goals: Computational radiative transfer [download here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics):
-* Tutorial/Homework:
     - Matt:  Cosmological radiative transfer comparison project – II. The radiation-hydrodynamic tests (Iliev et al 2007)
     - Boyd: Solar atmosphere radiative transfer model comparison based on 3D MHD simulations (Haberreiter et al. 2021)
 and SPH approaches (Luo et al. 2016)
     - Jasper: Extra paper or colloquium ... tba ...
     - Taotao: Chair
-* Lecture Goals:
-* Tutorial Goals:
+* Tutorial Goals: Work on projects.
 * Homework:
 * Colloquium 20/11 canecelled
 
 **Week 9 (26/11, BW 0.30 & DM 1.19):**
 * Lecture Goals:
-* Tutorial Goals:
+* Tutorial Goals: Work on projects.
 * Homework:
 
 **Week 10 (03/12, BW 0.07 & DM 1.19):**
 * Lecture Goals:
-* Tutorial Goals:
+* Tutorial Goals: Work on projects.
 * Homework:
 
 **Week 11.I (10/12, BW 0.07 & DM 1.19):**
 * Lecture Goals:
-* Tutorial Goals:
+* Tutorial Goals: Work on projects.
 * Homework:
 
 **Week 12.II (12/12, BW 0.06):**
 * Lecture Goals:
-* Tutorial Goals:
+* Tutorial Goals: Work on projects.
 * Homework:
 
 **Week 13 (17/12, BW 0.07):**
