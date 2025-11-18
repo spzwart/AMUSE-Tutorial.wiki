@@ -133,10 +133,9 @@ and SPH approaches (Luo et al. 2016)
 
 **Week 8 (19/11, BW 0.07 & DM 1.19):**
 * Lecture Goals: Computational radiative transfer [download here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics):
-    - Matt:  Cosmological radiative transfer comparison project – II. The radiation-hydrodynamic tests (Iliev et al 2007)
+    - Matt: Cosmological radiative transfer comparison project – II. The radiation-hydrodynamic tests (Iliev et al 2007)
     - Boyd: Solar atmosphere radiative transfer model comparison based on 3D MHD simulations (Haberreiter et al. 2021)
-and SPH approaches (Luo et al. 2016)
-    - Jasper: Extra paper or colloquium ... tba ...
+    - Jasper: Extra paper Three-dimensional unstructured grid generation via incremental insertion and local optimization  (Barth et al. 1992).
     - Taotao: Chair
 * Tutorial Goals: Work on projects.
 * Homework:
