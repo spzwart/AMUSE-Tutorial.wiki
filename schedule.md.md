@@ -31,7 +31,7 @@ Lectures and workshops
 | Wed 19 Nov | 11:00 - 12:45 | BW.0.07| 
 |            | 13:15 - 16:00 | DM.1.19| 
 | Thu 20 Nov | 11:00 - 11:45 | Colloquium cancelled|
-| Wed 26 Nov | 11:00 - 12:45 | BW.0.30| 
+| Wed 26 Nov | CANCELLED | CANCELLED | 
 |            | 13:15 - 16:00 | DM.1.19| 
 | Wed  3 Dec | 11:00 - 12:45 | BW.0.07| 
 |            | 13:15 - 16:00 | DM.1.19| 
@@ -142,7 +142,7 @@ and SPH approaches (Luo et al. 2016)
 * Colloquium 20/11 canecelled
 
 **Week 9 (26/11, BW 0.30 & DM 1.19):**
-* Lecture Goals: 
+* Lecture Goals: CANCELLED
 * Tutorial Goals: Work on projects.
 * Homework:
 
