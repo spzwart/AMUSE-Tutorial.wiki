@@ -142,12 +142,18 @@ and SPH approaches (Luo et al. 2016)
 * Colloquium 20/11 canecelled
 
 **Week 9 (26/11, BW 0.30 & DM 1.19):**
-* Lecture Goals:
+* Lecture Goals: 
 * Tutorial Goals: Work on projects.
 * Homework:
 
 **Week 10 (03/12, BW 0.07 & DM 1.19):**
-* Lecture Goals:
+* Lecture Goals: Code coupling strategies
+  - Chair: Noah
+  - Gokdeniz:  VENICE: A multi-scale operator-splitting algorithm for multi-physics simulations
+  - Lorenzo: Time-dilation methods for extreme multiscale timestepping problems
+  - Andrea Accelerating Ab Initio Quantum Mechanical and Molecular Mechanical (QM/MM) Molecular Dynamics Simulations with Multiple Time Step Integration and a Recalibrated Semiempirical QM/MM Hamiltonian
+
+
 * Tutorial Goals: Work on projects.
 * Homework:
 

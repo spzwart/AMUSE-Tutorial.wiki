@@ -11,4 +11,6 @@ Discussion Topics
 
 * [12st of November 2025](https://github.com/spzwart/AMUSE-Tutorial/wiki/November-12-2025-Discussion) 
 
-* [19st of November 2025](https://github.com/spzwart/AMUSE-Tutorial/wiki/November-19-2025-Discussion) 
+* [19st of November 2025](https://github.com/spzwart/AMUSE-Tutorial/wiki/November-19-2025-Discussion)
+
+* [3th of December 2025](https://github.com/spzwart/AMUSE-Tutorial/wiki/December3-2025-Discussion)
