@@ -19,6 +19,7 @@
 
 These projects were performed last year and can provide some idea of what suitable projects are like. If you're interested in a specific problem, talk to us about follow-up!
 
+* **Protoplanetary disk interactions** In a cluster environments, what are the outcomes of stellar encounters and how does this modify their protoplanetary disks?
 * **Accretion of a disk around Iapetus** Can the observed equatorial mountain range in Iapetus result from a ring around the moon?
 * **Dynamics of Molecular Cloud Collapse Near a Supermassive Black Hole** How is star formation regulated in galactic centers?
 * **Dynamic binary formation in tidal tails** Galaxy mergers produce tidal tails of stars, and some of these stars escape the newly merged galaxy. Is it possible for stars to form binaries after escaping?
