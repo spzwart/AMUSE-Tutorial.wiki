@@ -17,5 +17,5 @@
    1. Data repository on Zenodo with meta-data and description. Use the following [guidelines](file:///home/spz/Downloads/fact_sheet_research_data_repositories.pdf).
    1. The Nature-style report.
 
-* Although not mandatory, tutorials to familiarise yourself with AMUSE are available [here](https://github.com/amusecode/Tutorial). The book also has plenty of examples whose scripts are found [here](https://github.com/amusecode/amuse/tree/main/examples). These may also act as inspiration for your own projects.
+Although not mandatory, tutorials to familiarise yourself with AMUSE are available [here](https://github.com/amusecode/Tutorial). The book also has plenty of examples whose scripts are found [here](https://github.com/amusecode/amuse/tree/main/examples). These may also act as inspiration for your own projects.
 
