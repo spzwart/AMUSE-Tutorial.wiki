@@ -1,9 +1,7 @@
 (Welcome message from last year, but still relevant)
 Dear Student,
 
-Welcome to the course on Simulation and Modeling in Astrophysics.
-
-This course is based on live lectures and lab assignments. 
+Welcome to the course on Simulation and Modeling in Astrophysics. This course consists of live lectures and lab assignments. 
 The changes to the courses' structure,
 introduced in 2020, was well received by the students and
 we decided to keep the good aspects while abandoning the less well
@@ -14,19 +12,10 @@ received parts.
  * You will be working on a self-defined computational astrophysics project.
  * The environment used in these projects is AMUSE.
 
-There is a wiki with documentation
-about the course and a git page with educational material to support the educational material. 
-Then, there is the book (Astrophysical Recipes, still based on Python 2.7, but a new release is expected next year).
+All necessary information for the course can be found on this git repository. Familiarise yourself with the content.
+In understanding how to use AMUSE as a programming tools, tutorials are provided alongside the textbook which gives a deeper understanding of the codes, their techniques used, some free parameters influencing their integration and examples to show the capabilities.
 
-There are tutorials available in the form of Python notebooks. 
-Besides communicating via Brighspace, we will use git, and
-email. 
-
-The University wants us to use Brightspace, but we have an excellent experience 
-using Slack, git, and the wiki. If you are still getting familiar with any of these, ensure you know
-how they work before starting the course.
-
-All further information is available on the wiki.
+Communication on any updates regarding course material will be provided on the Brightspace, email, git or Slack. You can also contact the teaching assistants via Slack. All further information is available on the wiki.
 
 During this course, you will work on a research project using existing
 computational tools and state-of-the-art simulation codes. You will be using the AMUSE software. You will learn how to perform
