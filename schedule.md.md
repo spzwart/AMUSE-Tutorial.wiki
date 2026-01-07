@@ -48,6 +48,7 @@ Lectures and workshops
     * [Install AMUSE](https://github.com/spzwart/AMUSE-Tutorial/wiki/installAMUSE.md) on your local station
     * Apply for an [ALICE](https://www.universiteitleiden.nl/en/research/research-facilities/alice-leiden-computer-cluster) account.
     * Read chapters [1](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter1.pdf) of the AMUSE book.
+    * Familiarise yourself with the Python coding conventions ([PEP-8](https://peps.python.org/pep-0008/)).
 
 **Week 2 (01/10, BW 0.31 & DM 1.19):**
 * Lecture Goals: Discuss the use of LLM in academic learning and research [download here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics):
