@@ -1,6 +1,6 @@
 # Welcome to the course material Simulation and Modeling in Astrophysics
 # Useful links, course content below
-* [Brightspace](...)
+* [Brightspace](https://brightspace.universiteitleiden.nl/d2l/home/494909)
 * [Book chapters](https://github.com/spzwart/AMUSE-Tutorial)
 * [Installation](https://amuse.readthedocs.io/en/latest/install/index.html)
 * [Tutorials](https://github.com/amusecode/Tutorial/tree/main)
