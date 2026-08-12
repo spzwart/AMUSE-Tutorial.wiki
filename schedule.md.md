@@ -98,7 +98,7 @@ Lectures and workshops
 * Homework:
 
 **Final presentations**
- *Week 11 (9/12, BW 0.29): 13:15 to 15:00
- *Week 12 (16/12, BW 0.17): 13:15 to 17:30
+* Week 11 (9/12, BW 0.29): 13:15 to 15:00
+* Week 12 (16/12, BW 0.17): 13:15 to 17:30
 
 
