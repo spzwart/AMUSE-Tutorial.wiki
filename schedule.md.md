@@ -22,7 +22,7 @@ Lectures and workshops
     * Familiarise yourself with the Python coding conventions ([PEP-8](https://peps.python.org/pep-0008/)).
 
 **Week 2 (30/09, BW 0.17):**
-- Lecture Goals:
+- Lecture Goals: Initial Conditions
   - [Paper I]()
     - Guiding questions:
       - Question 1
@@ -46,7 +46,7 @@ Lectures and workshops
 
 **Week 3 (07/10, BW 0.17):**
 
-- Lecture Goals:
+- Lecture Goals: Gravitational Dynamics
   - [Paper I]()
     - Guiding questions:
       - Question 1
@@ -109,7 +109,7 @@ Lectures and workshops
 * Colloquium:
 
 **Week 6 (28/10, BW 0.17):**
-* Lecture Goals:
+* Lecture Goals: AI in Molecular Cloud Collapse
   - Book discussion (Chapter XYZ)
   - [Paper I]()
     - Guiding questions:
