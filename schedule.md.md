@@ -1,5 +1,6 @@
 Lectures and workshops
 -------------------------
+-------------------------
 
 ### Lectures are on Wednesdays from 23 September to 16 December (Except 4 November):
  * from 11:00 to 12:45 (lecture) in BW.0.17
@@ -7,7 +8,10 @@ Lectures and workshops
 
 - Papers for the weekly discussions can be found [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics).
 - If needed for your project, you can get an ALICE account by sending [e-mail](mailto:helpdesk@alice.leidenuniv.nl?subject=Account%20ALICE).
+- Tutorials are provided for convenience and to help you familiarise yourself with AMUSE but you do **NOT** require to complete them.
 
+
+-------------------------
 
 **Week 1 (23/09, BW 0.17):** Introduction
 * Lecture Goals: Introduction of the course.
@@ -18,19 +22,18 @@ Lectures and workshops
     * Familiarise yourself with the Python coding conventions ([PEP-8](https://peps.python.org/pep-0008/)).
 
 **Week 2 (30/09, BW 0.17):**
-* Lecture Goals:
-    - name:     moderator
-    - name:     colloquium 
-    - name:     paper I
-    - name:     paper II
-* Paper I guiding questions:
-    -
-    -
-    -
-* Paper II guiding questions:
-    -
-    -
-    -
+- Lecture Goals:
+  - [Paper I]()
+    - Guiding questions:
+      - Question 1
+      - Question 2
+      - Question 3
+  - [Paper II]()
+    - Guiding questions:
+      - Question 1
+      - Question 2
+      - Question 3
+
 * Tutorial Goals: 
     * [Install AMUSE](https://github.com/spzwart/AMUSE-Tutorial/wiki/installAMUSE.md) on your local station
     * Assemble teams
@@ -42,15 +45,19 @@ Lectures and workshops
 * Colloquium: 
 
 **Week 3 (07/10, BW 0.17):**
-* Lecture Goals:
-* Paper I guiding questions:
-    -
-    -
-    -
-* Paper II guiding questions:
-    -
-    -
-    -
+
+- Lecture Goals:
+  - [Paper I]()
+    - Guiding questions:
+      - Question 1
+      - Question 2
+      - Question 3
+  - [Paper II]()
+    - Guiding questions:
+      - Question 1
+      - Question 2
+      - Question 3
+    
 * Tutorial/Homework:
     * Discuss topics
     * Tutorial Notebooks: 
@@ -60,15 +67,20 @@ Lectures and workshops
 * Colloquium: 
 
 **Week 4 (14/10, BW 0.17):**
-* Lecture Goals:
-* Paper I guiding questions:
-    -
-    -
-    -
-* Paper II guiding questions:
-    -
-    -
-    -
+
+- Lecture Goals:
+  - Book discussion (Chapter XYZ)
+  - [Paper I]()
+    - Guiding questions:
+      - Question 1
+      - Question 2
+      - Question 3
+  - [Paper II]()
+    - Guiding questions:
+      - Question 1
+      - Question 2
+      - Question 3
+
 * Tutorial/Homework:
     * Tutorial Notebooks: 
         * Reach book chapter 3: Initial Conditions
@@ -76,14 +88,17 @@ Lectures and workshops
 
 **Week 5 (21/10, BW 0.17):**
 * Lecture Goals:
-* Paper I guiding questions:
-    -
-    -
-    -
-* Paper II guiding questions:
-    -
-    -
-    -
+  - Book discussion (Chapter XYZ)
+  - [Paper I]()
+    - Guiding questions:
+      - Question 1
+      - Question 2
+      - Question 3
+  - [Paper II]()
+    - Guiding questions:
+      - Question 1
+      - Question 2
+      - Question 3
 * Tutorial/Homework:
     * Tutorial Notebooks: 
         * [07 - Running_Nbody_with_collisions](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
@@ -95,14 +110,17 @@ Lectures and workshops
 
 **Week 6 (28/10, BW 0.17):**
 * Lecture Goals:
-* Paper I guiding questions:
-    -
-    -
-    -
-* Paper II guiding questions:
-    -
-    -
-    -
+  - Book discussion (Chapter XYZ)
+  - [Paper I]()
+    - Guiding questions:
+      - Question 1
+      - Question 2
+      - Question 3
+  - [Paper II]()
+    - Guiding questions:
+      - Question 1
+      - Question 2
+      - Question 3
 * Tutorial/Homework:
     * Tutorial Notebooks: 
         * [07 - Running_Nbody_with_collisions](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
@@ -114,56 +132,48 @@ Lectures and workshops
 
 **Week 7 (11/11, BW 0.17):**
 * Lecture Goals:
-* Paper I guiding questions:
-    -
-    -
-    -
-* Paper II guiding questions:
-    -
-    -
-    -
+  - Book discussion (Chapter XYZ)
+  - [Paper I]()
+    - Guiding questions:
+      - Question 1
+      - Question 2
+      - Question 3
+  - [Paper II]()
+    - Guiding questions:
+      - Question 1
+      - Question 2
+      - Question 3
 * Tutorial/Homework:
     - Work on project
 * Colloquium:
 
 **Week 8 (18/11, BW 0.17):**
 * Lecture Goals:
-* Paper I guiding questions:
-    -
-    -
-    -
-* Paper II guiding questions:
-    -
-    -
-    -
+  - Book discussion (Chapter XYZ)
+  - [Paper I]()
+    - Guiding questions:
+      - Question 1
+      - Question 2
+      - Question 3
+  - [Paper II]()
+    - Guiding questions:
+      - Question 1
+      - Question 2
+      - Question 3
 * Tutorial/Homework:
     - Work on project
 * Colloquium:
 
 **Week 9 (25/11, BW 0.17):**
 * Lecture Goals:
-* Paper I guiding questions:
-    -
-    -
-    -
-* Paper II guiding questions:
-    -
-    -
-    -
+    - Work on project
 * Tutorial/Homework:
     - Work on project
 * Colloquium:
 
 **Week 10 (02/12, BW 0.17):**
 * Lecture Goals:
-* Paper I guiding questions:
-    -
-    -
-    -
-* Paper II guiding questions:
-    -
-    -
-    -
+    - Work on project
 * Tutorial/Homework:
     - Work on project
 * Colloquium:
