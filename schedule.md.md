@@ -18,11 +18,19 @@ Lectures and workshops
     * Familiarise yourself with the Python coding conventions ([PEP-8](https://peps.python.org/pep-0008/)).
 
 **Week 2 (30/09, BW 0.17):**
-* Lecture Goals: Discuss the use of LLM in academic learning and research [download here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics):
+* Lecture Goals:
     - name:     moderator
     - name:     colloquium 
     - name:     paper I
     - name:     paper II
+* Paper I guiding questions:
+    -
+    -
+    -
+* Paper II guiding questions:
+    -
+    -
+    -
 * Tutorial Goals: 
     * [Install AMUSE](https://github.com/spzwart/AMUSE-Tutorial/wiki/installAMUSE.md) on your local station
     * Assemble teams
@@ -31,28 +39,51 @@ Lectures and workshops
         * [02 - Particles](https://github.com/amusecode/Tutorial/blob/main/02%20-%20Particles.ipynb)
         * [03 - Nemesis_and_the_Sun](https://github.com/amusecode/Tutorial/blob/main/03%20-%20Nemesis_and_the_Sun.ipynb)
         *  **Note:** Tutorial notebooks (and questions within) are no longer mandatory to pass the course, but are still provided to help you familiarise yourself with AMUSE.
-* Colloquium: 02/10 Joyeeta Gupta: Sharing Our Earth: Focus on Climate (room)
+* Colloquium: 
 
 **Week 3 (07/10, BW 0.17):**
-* Lecture Goals: Discuss the time reversibility in the laws of physics [download here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics):
+* Lecture Goals:
+* Paper I guiding questions:
+    -
+    -
+    -
+* Paper II guiding questions:
+    -
+    -
+    -
 * Tutorial/Homework:
     * Discuss topics
     * Tutorial Notebooks: 
         * [02 - Particles](https://github.com/amusecode/Tutorial/blob/main/02%20-%20Particles.ipynb)
         * [03 - Nemesis_and_the_Sun](https://github.com/amusecode/Tutorial/blob/main/03%20-%20Nemesis_and_the_Sun.ipynb)
         * [04 - Running_an_Nbody_Code](https://github.com/amusecode/Tutorial/blob/main/04%20-%20Running_an_Nbody_code.ipynb)
-* Colloquium: 09/10 Enrico di Teodoro: Unveiling the cold outflow from the nucleus of the Milky Way [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
+* Colloquium: 
 
 **Week 4 (14/10, BW 0.17):**
-* Lecture Goals: Initial conditions and the interpretation of results [download here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics)
+* Lecture Goals:
+* Paper I guiding questions:
+    -
+    -
+    -
+* Paper II guiding questions:
+    -
+    -
+    -
 * Tutorial/Homework:
     * Tutorial Notebooks: 
         * Reach book chapter 3: Initial Conditions
-* Colloquium 16/10 Silvia Galli Cosmology from CMB observations of the South Pole Telescope SPT-3G [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
+* Colloquium:
 
 **Week 5 (21/10, BW 0.17):**
-* Lecture Goals: Discuss the evolution of supermassive stars [download here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics):
-* Tutorial/Homework:
+* Lecture Goals:
+* Paper I guiding questions:
+    -
+    -
+    -
+* Paper II guiding questions:
+    -
+    -
+    -
 * Tutorial/Homework:
     * Tutorial Notebooks: 
         * [07 - Running_Nbody_with_collisions](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
@@ -60,11 +91,18 @@ Lectures and workshops
         * If your project uses stellar evolution: [06 - Running_Nbody_with_stellar](https://github.com/amusecode/Tutorial/blob/main/06%20-%20Running_Nbody_with_stellar.ipynb)
         * If your project uses hydrodynamics: [running_hydrodynamics](https://github.com/amusecode/Tutorial/blob/main/running_hydrodynamics.ipynb)
         * If your project uses hydrodynamics: [bridge_gravity_with_hydro](https://github.com/amusecode/Tutorial/blob/main/high_order_bridge.ipynb)
+* Colloquium:
 
 **Week 6 (28/10, BW 0.17):**
 * Lecture Goals:
-    * How to write an AMUSE scipt
-    [example script for simulating Saturn with ring](https://github.com/spzwart/AMUSE-Tutorial/wiki/example_script.py)
+* Paper I guiding questions:
+    -
+    -
+    -
+* Paper II guiding questions:
+    -
+    -
+    -
 * Tutorial/Homework:
     * Tutorial Notebooks: 
         * [07 - Running_Nbody_with_collisions](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
@@ -72,30 +110,63 @@ Lectures and workshops
         * If your project uses stellar evolution: [06 - Running_Nbody_with_stellar](https://github.com/amusecode/Tutorial/blob/main/06%20-%20Running_Nbody_with_stellar.ipynb)
         * If your project uses hydrodynamics: [running_hydrodynamics](https://github.com/amusecode/Tutorial/blob/main/running_hydrodynamics.ipynb)
         * If your project uses hydrodynamics: [bridge_gravity_with_hydro](https://github.com/amusecode/Tutorial/blob/main/high_order_bridge.ipynb)
-* Homework:
-* Colloquium 30/10 Anastasia Fialkov: 21-cm cosmology: first stars and beyond [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
+* Colloquium:
 
 **Week 7 (11/11, BW 0.17):**
-* Lecture Goals: Discuss the difference between SPH and AMR [download here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics):
 * Lecture Goals:
-* Homework:
-* Colloquium: 13/11 Ji Wang: Collage of Exoplanets on the Mass-Period Diagram [(room)](https://local.strw.leidenuniv.nl/events/colloquia.php?node=21)
+* Paper I guiding questions:
+    -
+    -
+    -
+* Paper II guiding questions:
+    -
+    -
+    -
+* Tutorial/Homework:
+    - Work on project
+* Colloquium:
 
 **Week 8 (18/11, BW 0.17):**
-* Lecture Goals: Computational radiative transfer [download here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion-topics):
-* Tutorial Goals: Work on projects.
-* Homework:
-* Colloquium 
+* Lecture Goals:
+* Paper I guiding questions:
+    -
+    -
+    -
+* Paper II guiding questions:
+    -
+    -
+    -
+* Tutorial/Homework:
+    - Work on project
+* Colloquium:
 
 **Week 9 (25/11, BW 0.17):**
-* Lecture Goals: 
-* Tutorial Goals: Work on projects.
-* Homework:
+* Lecture Goals:
+* Paper I guiding questions:
+    -
+    -
+    -
+* Paper II guiding questions:
+    -
+    -
+    -
+* Tutorial/Homework:
+    - Work on project
+* Colloquium:
 
 **Week 10 (02/12, BW 0.17):**
-* Lecture Goals: Code coupling strategies
-* Tutorial Goals: Work on projects.
-* Homework:
+* Lecture Goals:
+* Paper I guiding questions:
+    -
+    -
+    -
+* Paper II guiding questions:
+    -
+    -
+    -
+* Tutorial/Homework:
+    - Work on project
+* Colloquium:
 
 **Final presentations**
 * Week 11 (9/12, BW 0.29): 13:15 to 15:00
