@@ -3,6 +3,8 @@
 1. Install AMUSE on your laptop, and test your installation.
 [Here](https://amuse.readthedocs.io/en/latest/install/installing.html) are some instructions.
 
+1. make [Assignment 1: Star Cluster Structure and Modeling](./assignments/fit_king_model.pdf).
+
 1. Write a report on your simulation project and report on it through by presentation and paper.
    1. Choose a topic for your project (projects should contain at least two solvers bridged together).
    1. Discuss the topic and simulation with the teacher and TAs to construct a minimum-passing grade objective.

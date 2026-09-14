@@ -20,6 +20,7 @@ Lectures and workshops
     * Apply for an [ALICE](https://www.universiteitleiden.nl/en/research/research-facilities/alice-leiden-computer-cluster) account.
     * Read chapters [1](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter1.pdf) of the AMUSE book.
     * Familiarise yourself with the Python coding conventions ([PEP-8](https://peps.python.org/pep-0008/)).
+    * make [Assignment 1: Star Cluster Structure and Modeling](./assignments/fit_king_model.pdf).
 
 **Week 2 (30/09, BW 0.17):**
 - Lecture Goals: Initial Conditions
