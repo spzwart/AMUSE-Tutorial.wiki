@@ -35,14 +35,6 @@ Lectures and workshops
       - Question 2
       - Question 3
 
-* Tutorial Goals: 
-    * [Install AMUSE](https://github.com/spzwart/AMUSE-Tutorial/wiki/installAMUSE.md) on your local station
-    * Assemble teams
-    * Tutorial Notebooks: 
-        * [01 - Units and Quantities](https://github.com/amusecode/Tutorial/blob/main/01%20-%20Units%20and%20Quantities.ipynb)
-        * [02 - Particles](https://github.com/amusecode/Tutorial/blob/main/02%20-%20Particles.ipynb)
-        * [03 - Nemesis_and_the_Sun](https://github.com/amusecode/Tutorial/blob/main/03%20-%20Nemesis_and_the_Sun.ipynb)
-        *  **Note:** Tutorial notebooks (and questions within) are no longer mandatory to pass the course, but are still provided to help you familiarise yourself with AMUSE.
 * Colloquium: 
 
 **Week 3 (07/10, BW 0.17):**
@@ -62,6 +54,11 @@ Lectures and workshops
 * Tutorial/Homework:
     * Discuss topics
     * Tutorial Notebooks: 
+* Tutorial Goals: 
+    * [Install AMUSE](https://github.com/spzwart/AMUSE-Tutorial/wiki/installAMUSE.md) on your local station
+    * Assemble teams
+    * Tutorial Notebooks: 
+        * [01 - Units and Quantities](https://github.com/amusecode/Tutorial/blob/main/01%20-%20Units%20and%20Quantities.ipynb)
         * [02 - Particles](https://github.com/amusecode/Tutorial/blob/main/02%20-%20Particles.ipynb)
         * [03 - Nemesis_and_the_Sun](https://github.com/amusecode/Tutorial/blob/main/03%20-%20Nemesis_and_the_Sun.ipynb)
         * [04 - Running_an_Nbody_Code](https://github.com/amusecode/Tutorial/blob/main/04%20-%20Running_an_Nbody_code.ipynb)
