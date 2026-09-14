@@ -42,8 +42,8 @@ endobj
 endobj
 8 0 obj
 <<
-/Author () /CreationDate (D:20260914132604+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20260914132604+00'00') /Producer (ReportLab PDF Library - www.reportlab.com) 
-  /Subject (\(unspecified\)) /Title (Assignment: Star Cluster Structure and Modeling) /Trapped /False
+/Author () /CreationDate (D:20260914135614+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20260914135614+00'00') /Producer (ReportLab PDF Library - www.reportlab.com) 
+  /Subject (\(unspecified\)) /Title (Assignment 1: Star Cluster Structure and Modeling) /Trapped /False
 >>
 endobj
 9 0 obj
@@ -83,7 +83,7 @@ endobj
 endobj
 16 0 obj
 <<
-/Length 7836
+/Length 7390
 >>
 stream
 1 0 0 1 0 0 cm  BT /F1 12 Tf 14.4 TL ET
@@ -91,7 +91,7 @@ q
 1 0 0 1 57.02362 741.0236 cm
 q
 .133333 .133333 .133333 rg
-BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL 42.56417 0 Td (Assignment: Star Cluster Structure and Modeling) Tj T* -42.56417 0 Td ET
+BT 1 0 0 1 0 4 Tm /F2 20 Tf 24 TL 35.06417 0 Td (Assignment 1: Star Cluster Structure and Modeling) Tj T* -35.06417 0 Td ET
 Q
 Q
 q
@@ -183,12 +183,12 @@ q
 1 0 0 1 57.02362 525.0236 cm
 Q
 q
-1 0 0 1 57.02362 513.0236 cm
+1 0 0 1 57.02362 501.0236 cm
 q
 0 0 0 rg
 BT /F1 10 Tf 12 TL ET
 q
-1 0 0 1 6 -3 cm
+1 0 0 1 6 9 cm
 q
 0 0 0 rg
 BT 1 0 0 1 0 2 Tm /F3 10 Tf 12 TL 8 0 Td (\177) Tj T* -8 0 Td ET
@@ -198,7 +198,7 @@ q
 1 0 0 1 23 -3 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (Annotate the figure with cluster parameters, including: core radius, half-mass radius, and tidal radius.) Tj T* ET
+BT 1 0 0 1 0 14 Tm /F1 10 Tf 12 TL .960642 Tw (Annotate the figure with cluster parameters, including: core radius, half-mass radius, and tidal radius.) Tj T* 0 Tw (Include clear axis labels, units, and short captions explaining the physical meaning of the figure.) Tj T* ET
 Q
 Q
 q
@@ -206,14 +206,33 @@ Q
 Q
 Q
 q
-1 0 0 1 57.02362 513.0236 cm
+1 0 0 1 57.02362 495.0236 cm
 Q
 q
 1 0 0 1 57.02362 471.0236 cm
 q
 0 0 0 rg
-BT 1 0 0 1 0 26 Tm /F1 10 Tf 12 TL .861772 Tw (Include clear axis labels, units, and short captions explaining the physical meaning of the figure. * Comput) Tj T* 0 Tw .013597 Tw (the cluster's virial ratio, and estimate the survival time of the cluster on a Solar-circle orbit in the Galactic tidal) Tj T* 0 Tw (field.) Tj T* ET
+BT /F1 10 Tf 12 TL ET
+q
+1 0 0 1 6 9 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 2 Tm /F3 10 Tf 12 TL 8 0 Td (\177) Tj T* -8 0 Td ET
 Q
+Q
+q
+1 0 0 1 23 -3 cm
+q
+0 0 0 rg
+BT 1 0 0 1 0 14 Tm /F1 10 Tf 12 TL -0.028425 Tw (Comput the cluster's virial ratio, and estimate the survival time of the cluster on a Solar-circle orbit in the) Tj T* 0 Tw (Galactic tidal field.) Tj T* ET
+Q
+Q
+q
+Q
+Q
+Q
+q
+1 0 0 1 57.02362 471.0236 cm
 Q
 q
 1 0 0 1 57.02362 453.0236 cm
@@ -444,85 +463,10 @@ BT 1 0 0 1 0 3.5 Tm 21 TL /F2 17.5 Tf .133333 .133333 .133333 rg (5. What to han
 Q
 Q
 q
-1 0 0 1 57.02362 108.0236 cm
+1 0 0 1 57.02362 96.02362 cm
 q
-0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (Submit: * PDF document description of your findings containing) Tj T* ET
+BT 1 0 0 1 0 14 Tm 1.698022 Tw 12 TL /F1 10 Tf 0 0 0 rg (Submit on ) Tj /F4 10 Tf (Monday 5 October) Tj /F1 10 Tf ( * PDF document description of your findings containing * Two figures \(1) Tj T* 0 Tw (page\). * Explanation, methods, and interpretation \(1 page\).) Tj T* ET
 Q
-Q
-q
-1 0 0 1 57.02362 102.0236 cm
-Q
-q
-1 0 0 1 57.02362 66.02362 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-BT 1 0 0 1 0 2 Tm  T* ET
-q
-1 0 0 1 20 30 cm
-Q
-q
-1 0 0 1 20 30 cm
-Q
-q
-1 0 0 1 20 18 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 6 -3 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F3 10 Tf 12 TL 8 0 Td (\177) Tj T* -8 0 Td ET
-Q
-Q
-q
-1 0 0 1 23 -3 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (Two figures \(1 page\).) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 20 12 cm
-Q
-q
-1 0 0 1 20 0 cm
-q
-0 0 0 rg
-BT /F1 10 Tf 12 TL ET
-q
-1 0 0 1 6 -3 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F3 10 Tf 12 TL 8 0 Td (\177) Tj T* -8 0 Td ET
-Q
-Q
-q
-1 0 0 1 23 -3 cm
-q
-0 0 0 rg
-BT 1 0 0 1 0 2 Tm /F1 10 Tf 12 TL (Explanation, methods, and interpretation \(1 page\).) Tj T* ET
-Q
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 20 0 cm
-Q
-q
-Q
-Q
-Q
-q
-1 0 0 1 57.02362 66.02362 cm
 Q
  
 endstream
@@ -548,20 +492,20 @@ xref
 0000000567 00000 n 
 0000000772 00000 n 
 0000000876 00000 n 
-0000001180 00000 n 
-0000001253 00000 n 
-0000001384 00000 n 
-0000001538 00000 n 
-0000001685 00000 n 
-0000001835 00000 n 
-0000001953 00000 n 
-0000002013 00000 n 
-0000009901 00000 n 
-0000009942 00000 n 
+0000001182 00000 n 
+0000001255 00000 n 
+0000001386 00000 n 
+0000001540 00000 n 
+0000001687 00000 n 
+0000001837 00000 n 
+0000001955 00000 n 
+0000002015 00000 n 
+0000009457 00000 n 
+0000009498 00000 n 
 trailer
 <<
 /ID 
-[<dbcc4f171999d338cbe9ccb6bdcb8704><dbcc4f171999d338cbe9ccb6bdcb8704>]
+[<a21f6cb5328c6bd2c516e4a6fd617265><a21f6cb5328c6bd2c516e4a6fd617265>]
 % ReportLab generated PDF document -- digest (http://www.reportlab.com)
 
 /Info 8 0 R
@@ -569,5 +513,5 @@ trailer
 /Size 19
 >>
 startxref
-9976
+9532
 %%EOF
