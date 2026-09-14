@@ -176,8 +176,15 @@ Lectures and workshops
     - Work on project
 * Colloquium:
 
+**Week 11 (09/12, BW 0.17):**
+* Lecture Goals:
+    - Work on project
+* Tutorial/Homework:
+    - Work on project
+* Colloquium:
+
 **Final presentations**
-* Week 11 (9/12, BW 0.29): 13:15 to 15:00
+* Week 11 (11/12, BW 0.29): 13:15 to 15:00
 * Week 12 (16/12, BW 0.17): 13:15 to 17:30
 
 
