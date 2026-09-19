@@ -23,7 +23,7 @@ Lectures and workshops
     * make [Assignment 1: Star Cluster Structure and Modeling](./assignments/fit_king_model.pdf).
 
 **Week 2 (30/09, BW 0.17):**
-- Lecture Goals: Initial Conditions
+- Lecture Goals: Initial Conditions (Book chapter 3)
   - [Paper I]()
     - Guiding questions:
       - Question 1
@@ -34,40 +34,36 @@ Lectures and workshops
       - Question 1
       - Question 2
       - Question 3
-
-* Colloquium: 
-
-**Week 3 (07/10, BW 0.17):**
-
-- Lecture Goals: Gravitational Dynamics
-  - [Paper I]()
-    - Guiding questions:
-      - Question 1
-      - Question 2
-      - Question 3
-  - [Paper II]()
-    - Guiding questions:
-      - Question 1
-      - Question 2
-      - Question 3
-    
-* Tutorial/Homework:
-    * Discuss topics
-    * Tutorial Notebooks: 
-* Tutorial Goals: 
+* Tutorial Goals:
     * [Install AMUSE](https://github.com/spzwart/AMUSE-Tutorial/wiki/installAMUSE.md) on your local station
     * Assemble teams
     * Tutorial Notebooks: 
         * [01 - Units and Quantities](https://github.com/amusecode/Tutorial/blob/main/01%20-%20Units%20and%20Quantities.ipynb)
         * [02 - Particles](https://github.com/amusecode/Tutorial/blob/main/02%20-%20Particles.ipynb)
         * [03 - Nemesis_and_the_Sun](https://github.com/amusecode/Tutorial/blob/main/03%20-%20Nemesis_and_the_Sun.ipynb)
+
+**Week 3 (07/10, BW 0.17):**
+
+- Lecture Goals: Gravitational Dynamics (Book chapter 4)
+  - [Paper I]()
+    - Guiding questions:
+      - Question 1
+      - Question 2
+      - Question 3
+  - [Paper II]()
+    - Guiding questions:
+      - Question 1
+      - Question 2
+      - Question 3
+* Tutorial Goals: 
+    * Tutorial Notebooks: 
         * [04 - Running_an_Nbody_Code](https://github.com/amusecode/Tutorial/blob/main/04%20-%20Running_an_Nbody_code.ipynb)
+        * [07 - Running_Nbody_with_collisions](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
 * Colloquium: 
 
 **Week 4 (14/10, BW 0.17):**
 
-- Lecture Goals:
-  - Book discussion (Chapter XYZ)
+- Lecture Goals: Stellar evolution (Book chapter 5)
   - [Paper I]()
     - Guiding questions:
       - Question 1
@@ -81,32 +77,22 @@ Lectures and workshops
 
 * Tutorial/Homework:
     * Tutorial Notebooks: 
-        * Reach book chapter 3: Initial Conditions
+        * If your project uses stellar evolution: [05 - Running_stellar_evolution](https://github.com/amusecode/Tutorial/blob/main/05%20-%20Running_stellar_evolution.ipynb)
+        * If your project uses stellar evolution: [06 - Running_Nbody_with_stellar](https://github.com/amusecode/Tutorial/blob/main/06%20-%20Running_Nbody_with_stellar.ipynb)
 * Colloquium:
 
 **Week 5 (21/10, BW 0.17):**
+
 * Lecture Goals:
-  - Book discussion (Chapter XYZ)
-  - [Paper I]()
-    - Guiding questions:
-      - Question 1
-      - Question 2
-      - Question 3
-  - [Paper II]()
-    - Guiding questions:
-      - Question 1
-      - Question 2
-      - Question 3
+  - Simon out of town; work on projects or tutorial notebooks
 * Tutorial/Homework:
     * Tutorial Notebooks: 
-        * [07 - Running_Nbody_with_collisions](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
-        * If your project uses stellar evolution: [05 - Running_stellar_evolution](https://github.com/amusecode/Tutorial/blob/main/05%20-%20Running_stellar_evolution.ipynb)
-        * If your project uses stellar evolution: [06 - Running_Nbody_with_stellar](https://github.com/amusecode/Tutorial/blob/main/06%20-%20Running_Nbody_with_stellar.ipynb)
         * If your project uses hydrodynamics: [running_hydrodynamics](https://github.com/amusecode/Tutorial/blob/main/running_hydrodynamics.ipynb)
         * If your project uses hydrodynamics: [bridge_gravity_with_hydro](https://github.com/amusecode/Tutorial/blob/main/high_order_bridge.ipynb)
 * Colloquium:
 
 **Week 6 (28/10, BW 0.17):**
+
 * Lecture Goals: AI in Molecular Cloud Collapse
   - Book discussion (Chapter XYZ)
   - [Paper I]()
@@ -121,9 +107,6 @@ Lectures and workshops
       - Question 3
 * Tutorial/Homework:
     * Tutorial Notebooks: 
-        * [07 - Running_Nbody_with_collisions](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
-        * If your project uses stellar evolution: [05 - Running_stellar_evolution](https://github.com/amusecode/Tutorial/blob/main/05%20-%20Running_stellar_evolution.ipynb)
-        * If your project uses stellar evolution: [06 - Running_Nbody_with_stellar](https://github.com/amusecode/Tutorial/blob/main/06%20-%20Running_Nbody_with_stellar.ipynb)
         * If your project uses hydrodynamics: [running_hydrodynamics](https://github.com/amusecode/Tutorial/blob/main/running_hydrodynamics.ipynb)
         * If your project uses hydrodynamics: [bridge_gravity_with_hydro](https://github.com/amusecode/Tutorial/blob/main/high_order_bridge.ipynb)
 * Colloquium:
