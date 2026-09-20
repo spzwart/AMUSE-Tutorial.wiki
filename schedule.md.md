@@ -18,18 +18,20 @@ Lectures and workshops
 * Homework:
     * [Install AMUSE](https://github.com/spzwart/AMUSE-Tutorial/wiki/installAMUSE.md) on your local station
     * Apply for an [ALICE](https://www.universiteitleiden.nl/en/research/research-facilities/alice-leiden-computer-cluster) account.
-    * Read chapters [1](https://github.com/spzwart/AMUSE-Tutorial/blob/master/Chapter1.pdf) of the AMUSE book.
+    * Read chapters [1](https://github.com/spzwart/AMUSE-Tutorial/blob/master/book/chapterch1.pdf)
+    ) of the AMUSE book.
     * Familiarise yourself with the Python coding conventions ([PEP-8](https://peps.python.org/pep-0008/)).
     * make [Assignment 1: Star Cluster Structure and Modeling](./assignments/fit_king_model.pdf).
 
 **Week 2 (30/09, BW 0.17):**
 - Lecture Goals: Initial Conditions (Book chapter 3)
-  - [Paper I]()
+  - Read chapters [2](https://github.com/spzwart/AMUSE-Tutorial/blob/master/book/chapterch2.pdf)
+  - Paper I: [Portegies Zwart & Huang 2024](https://ui.adsabs.harvard.edu/abs/2025A%26A...698L..27P/abstract)
     - Guiding questions:
       - Question 1
       - Question 2
       - Question 3
-  - [Paper II]()
+  - Paper II: [Levison et al. 2010](https://www.science.org/doi/10.1126/science.1187535)
     - Guiding questions:
       - Question 1
       - Question 2
@@ -45,12 +47,12 @@ Lectures and workshops
 **Week 3 (07/10, BW 0.17):**
 
 - Lecture Goals: Gravitational Dynamics (Book chapter 4)
-  - [Paper I]()
+  - Paper I: [Namouni & Morais 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.494.2191N/abstract)
     - Guiding questions:
       - Question 1
       - Question 2
       - Question 3
-  - [Paper II]()
+  - Paper II: [Morbidelli et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.497L..46M/abstract)
     - Guiding questions:
       - Question 1
       - Question 2
