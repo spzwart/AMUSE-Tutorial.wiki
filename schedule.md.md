@@ -50,13 +50,13 @@ Lectures and workshops
 
 - Lecture Goals: Gravitational Dynamics (Book chapter 4)
   - Paper I: [Namouni & Morais 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.494.2191N/abstract)
-             (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D2_Gravity/2020MNRAS.494.2191N.pdf))
+             (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D2_Gravity/2020MNRAS.497L..46M.pdf))
     - Guiding questions:
       - Question 1: ...
       - Question 2:
       - Question 3:
   - Paper II: [Morbidelli et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.497L..46M/abstract)
-             (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D2_Gravity/2020MNRAS.497L..46M.pdf))
+             (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D2_Gravity/2020MNRAS.494.2191N.pdf))
     - Guiding questions:
       - Question 1: ...
       - Question 2:
