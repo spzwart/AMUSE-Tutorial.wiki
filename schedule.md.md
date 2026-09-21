@@ -28,12 +28,12 @@ Lectures and workshops
   - Read chapters [2](https://github.com/spzwart/AMUSE-Tutorial/blob/master/book/chapterch2.pdf)
   - Paper I: [Portegies Zwart & Huang 2024](https://ui.adsabs.harvard.edu/abs/2025A%26A...698L..27P/abstract)
              (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D1_Initialconditions/aa54855-25.pdf))
-  - Paper II: [Levison et al. 2010](https://www.science.org/doi/10.1126/science.1187535)
-              (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D1_Initialconditions/science.1187535.pdf))
     - Guiding questions:
       - Question 1: ... 
       - Question 2:
       - Question 3:
+  - Paper II: [Levison et al. 2010](https://www.science.org/doi/10.1126/science.1187535)
+              (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D1_Initialconditions/science.1187535.pdf))
     - Guiding questions:
       - Question 1:
       - Question 2:
@@ -50,15 +50,17 @@ Lectures and workshops
 
 - Lecture Goals: Gravitational Dynamics (Book chapter 4)
   - Paper I: [Namouni & Morais 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.494.2191N/abstract)
+             (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D2_Gravity/2020MNRAS.494.2191N.pdf))
     - Guiding questions:
-      - Question 1
-      - Question 2
-      - Question 3
+      - Question 1: ...
+      - Question 2:
+      - Question 3:
   - Paper II: [Morbidelli et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.497L..46M/abstract)
+             (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D2_Gravity/2020MNRAS.497L..46M.pdf))
     - Guiding questions:
-      - Question 1
-      - Question 2
-      - Question 3
+      - Question 1: ...
+      - Question 2:
+      - Question 3:
 * Tutorial Goals: 
     * Tutorial Notebooks: 
         * [04 - Running_an_Nbody_Code](https://github.com/amusecode/Tutorial/blob/main/04%20-%20Running_an_Nbody_code.ipynb)
