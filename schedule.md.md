@@ -27,11 +27,12 @@ Lectures and workshops
 - Lecture Goals: Initial Conditions (Book chapter 3)
   - Read chapters [2](https://github.com/spzwart/AMUSE-Tutorial/blob/master/book/chapterch2.pdf)
   - Paper I: [Portegies Zwart & Huang 2024](https://ui.adsabs.harvard.edu/abs/2025A%26A...698L..27P/abstract)
+  - Paper II: [Levison et al. 2010](https://www.science.org/doi/10.1126/science.1187535)
+   (you can also download them from [here](file::Discussion/D1_Initialconditions/science.1187535.pdf))
     - Guiding questions:
-      - Question 1
+      - Question 1: 
       - Question 2
       - Question 3
-  - Paper II: [Levison et al. 2010](https://www.science.org/doi/10.1126/science.1187535)
     - Guiding questions:
       - Question 1
       - Question 2
