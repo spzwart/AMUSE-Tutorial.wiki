@@ -27,17 +27,17 @@ Lectures and workshops
 - Lecture Goals: Initial Conditions (Book chapter 3)
   - Read chapters [2](https://github.com/spzwart/AMUSE-Tutorial/blob/master/book/chapterch2.pdf)
   - Paper I: [Portegies Zwart & Huang 2024](https://ui.adsabs.harvard.edu/abs/2025A%26A...698L..27P/abstract)
+             (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D1_Initialconditions/aa54855-25.pdf))
   - Paper II: [Levison et al. 2010](https://www.science.org/doi/10.1126/science.1187535)
-   (you can also download them from 
-   [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D1_Initialconditions/science.1187535.pdf))
+              (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D1_Initialconditions/science.1187535.pdf))
     - Guiding questions:
-      - Question 1: 
-      - Question 2
-      - Question 3
+      - Question 1: ... 
+      - Question 2:
+      - Question 3:
     - Guiding questions:
-      - Question 1
-      - Question 2
-      - Question 3
+      - Question 1:
+      - Question 2:
+      - Question 3:
 * Tutorial Goals:
     * [Install AMUSE](https://github.com/spzwart/AMUSE-Tutorial/wiki/installAMUSE.md) on your local station
     * Assemble teams
