@@ -16,7 +16,7 @@
 
 ### Instructors:
  * Teacher: [Simon Portegies Zwart](mailto:spz@strw.leidenuniv.nl)
- * Assistants: [Erwan Hochart](mailto:ehochart@gmail.com) and [Will McDonald](mailto:mcdonald@strw.leidenuniv.nl)
+ * Assistants: [Erwan Hochart](mailto:hochart@mail.strw.leidenuniv.nl) and [Will McDonald](mailto:mcdonald@strw.leidenuniv.nl)
 
 ### Objectives:
 This course teaches you how to perform research and evaluate results using existing
