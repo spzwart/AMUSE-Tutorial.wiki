@@ -78,16 +78,20 @@ Lectures and workshops
 **Week 4 (14/10, BW 0.17):**
 
 - Lecture Goals: Stellar evolution (Book chapter 5)
-  - [Paper I]()
+  - Paper I: [Montarges et al. 2021](https://ui.adsabs.harvard.edu/abs/2021Natur.594..365M/abstract)
+             (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D3_Stellar/2021Natur.594..365M.pdf))
     - Guiding questions:
       - Question 1
       - Question 2
       - Question 3
-  - [Paper II]()
+  - Paper II: [Saio et al. 2023](https://ui.adsabs.harvard.edu/abs/2021Natur.594..365M/abstract)
+             (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D3_Stellar/2023MNRAS.526.2765S.pdf))
     - Guiding questions:
       - Question 1
       - Question 2
       - Question 3
+  - Paper III: [Loon, van J. 2013](https://arxiv.org/pdf/1303.0321)
+             (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D3_Stellar/1303.0321v3.pdf))
 
 * Tutorial/Homework:
     * Tutorial Notebooks: 
