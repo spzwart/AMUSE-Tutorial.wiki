@@ -30,18 +30,10 @@ Lectures and workshops
              (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D1_Initialconditions/aa54855-25.pdf))
     - Prodding Team: Max++
     - Poking Team: Alex++
-    - Guiding questions:
-      - Question 1: ... 
-      - Question 2:
-      - Question 3:
   - Paper II: [Levison et al. 2010](https://www.science.org/doi/10.1126/science.1187535)
               (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D1_Initialconditions/science.1187535.pdf))
     - Prodding Team: Adriaan++
     - Poking Team: Cris++
-    - Guiding questions:
-      - Question 1:
-      - Question 2:
-      - Question 3:
 
 
 **Week 3 (07/10, BW 0.17):**
@@ -51,18 +43,10 @@ Lectures and workshops
              (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D2_Gravity/2020MNRAS.497L..46M.pdf))
     - Prodding Team: Bao++
     - Poking Team: Sebastians++
-    - Guiding questions:
-      - Question 1: ...
-      - Question 2:
-      - Question 3:
   - Paper II: [Morbidelli et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.497L..46M/abstract)
              (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D2_Gravity/2020MNRAS.494.2191N.pdf))
     - Prodding Team: Abel++
     - Poking Team: Simon++
-    - Guiding questions:
-      - Question 1: ...
-      - Question 2:
-      - Question 3:
 * Tutorial Goals:
     * [Install AMUSE](https://github.com/spzwart/AMUSE-Tutorial/wiki/installAMUSE.md) on your local station
     * Assemble teams
@@ -76,16 +60,8 @@ Lectures and workshops
 - Lecture Goals: Stellar evolution (Book chapter 5)
   - Paper I: [Montarges et al. 2021](https://ui.adsabs.harvard.edu/abs/2021Natur.594..365M/abstract)
              (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D3_Stellar/2021Natur.594..365M.pdf))
-    - Guiding questions:
-      - Question 1
-      - Question 2
-      - Question 3
   - Paper II: [Saio et al. 2023](https://ui.adsabs.harvard.edu/abs/2021Natur.594..365M/abstract)
              (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D3_Stellar/2023MNRAS.526.2765S.pdf))
-    - Guiding questions:
-      - Question 1
-      - Question 2
-      - Question 3
   - Paper III: [Loon, van J. 2013](https://arxiv.org/pdf/1303.0321)
              (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D3_Stellar/1303.0321v3.pdf))
 
@@ -110,15 +86,7 @@ Lectures and workshops
 * Lecture Goals: AI in Molecular Cloud Collapse
   - Book discussion (Chapter XYZ)
   - [Paper I]()
-    - Guiding questions:
-      - Question 1
-      - Question 2
-      - Question 3
   - [Paper II]()
-    - Guiding questions:
-      - Question 1
-      - Question 2
-      - Question 3
 * Tutorial/Homework:
     * Tutorial Notebooks: 
         * If your project uses hydrodynamics: [running_hydrodynamics](https://github.com/amusecode/Tutorial/blob/main/running_hydrodynamics.ipynb)
@@ -127,16 +95,6 @@ Lectures and workshops
 **Week 7 (11/11, BW 0.17):**
 * Lecture Goals:
   - Book discussion (Chapter XYZ)
-  - [Paper I]()
-    - Guiding questions:
-      - Question 1
-      - Question 2
-      - Question 3
-  - [Paper II]()
-    - Guiding questions:
-      - Question 1
-      - Question 2
-      - Question 3
 * Tutorial/Homework:
     - Work on project
 
@@ -144,16 +102,6 @@ Lectures and workshops
 **Week 8 (18/11, BW 0.17):**
 * Lecture Goals:
   - Book discussion (Chapter XYZ)
-  - [Paper I]()
-    - Guiding questions:
-      - Question 1
-      - Question 2
-      - Question 3
-  - [Paper II]()
-    - Guiding questions:
-      - Question 1
-      - Question 2
-      - Question 3
 * Tutorial/Homework:
     - Work on project
 
