@@ -58,7 +58,6 @@ Lectures and workshops
         * [04 - Running_an_Nbody_Code](https://github.com/amusecode/Tutorial/blob/main/04%20-%20Running_an_Nbody_code.ipynb)
         * [07 - Running_Nbody_with_collisions](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
 
-
 **Week 4 (14/10, BW 0.17):**
 
 - Lecture Goals: Stellar evolution (Book chapter 5)
@@ -77,18 +76,19 @@ Lectures and workshops
 -->
 * Tutorial/Homework:
     * Tutorial Notebooks: 
+        * [04 - Running_an_Nbody_Code](https://github.com/amusecode/Tutorial/blob/main/04%20-%20Running_an_Nbody_code.ipynb)
+        * [07 - Running_Nbody_with_collisions](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
         * If your project uses stellar evolution: [05 - Running_stellar_evolution](https://github.com/amusecode/Tutorial/blob/main/05%20-%20Running_stellar_evolution.ipynb)
         * If your project uses stellar evolution: [06 - Running_Nbody_with_stellar](https://github.com/amusecode/Tutorial/blob/main/06%20-%20Running_Nbody_with_stellar.ipynb)
 
 **Week 5 (21/10, BW 0.17):**
 
 * Lecture Goals:
-  - Simon out of town; work on projects or tutorial notebooks
+  - Simon + Will out of town; work on projects or tutorial notebooks
 * Tutorial/Homework:
     * Tutorial Notebooks: 
         * If your project uses hydrodynamics: [running_hydrodynamics](https://github.com/amusecode/Tutorial/blob/main/running_hydrodynamics.ipynb)
         * If your project uses hydrodynamics: [bridge_gravity_with_hydro](https://github.com/amusecode/Tutorial/blob/main/high_order_bridge.ipynb)
-
 
 **Week 6 (28/10, BW 0.17):**
 
@@ -106,7 +106,6 @@ Lectures and workshops
     * Tutorial Notebooks: 
         * If your project uses hydrodynamics: [running_hydrodynamics](https://github.com/amusecode/Tutorial/blob/main/running_hydrodynamics.ipynb)
         * If your project uses hydrodynamics: [bridge_gravity_with_hydro](https://github.com/amusecode/Tutorial/blob/main/high_order_bridge.ipynb)
-* Colloquium:
 
 **Week 7 (11/11, BW 0.17):**
 * Lecture Goals:
@@ -120,7 +119,7 @@ Lectures and workshops
     - Guiding questions:
 * Tutorial/Homework:
     - Work on project
-* Colloquium:
+
 
 **Week 8 (18/11, BW 0.17):**
 * Lecture Goals:
@@ -134,7 +133,7 @@ Lectures and workshops
     - Guiding questions:
 * Tutorial/Homework:
     - Work on project
-* Colloquium:
+
 
 **Week 9 (25/11, BW 0.17):**
 * Lecture Goals:
@@ -148,14 +147,14 @@ Lectures and workshops
     - Work on project
 * Tutorial/Homework:
     - Work on project
-* Colloquium:
+
 
 **Week 11 (09/12, BW 0.17):**
 * Lecture Goals:
     - Work on project
 * Tutorial/Homework:
     - Work on project
-* Colloquium:
+
 
 **Final presentations**
 * Week 11 (11/12, BW 0.29): 13:15 to 15:00
