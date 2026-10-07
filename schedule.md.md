@@ -28,20 +28,12 @@ Lectures and workshops
   - Read chapters [2](https://github.com/spzwart/AMUSE-Tutorial/blob/master/book/chapterch2.pdf)
   - Paper I: [Portegies Zwart & Huang 2024](https://ui.adsabs.harvard.edu/abs/2025A%26A...698L..27P/abstract)
              (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D1_Initialconditions/aa54855-25.pdf))
-    - Prodding Team: Max++
+    - Presenting Team: Max, Adonas, Zoajong
     - Poking Team: Alex++
-    - Guiding questions:
-      - Question 1: ... 
-      - Question 2:
-      - Question 3:
   - Paper II: [Levison et al. 2010](https://www.science.org/doi/10.1126/science.1187535)
               (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D1_Initialconditions/science.1187535.pdf))
-    - Prodding Team: Adriaan++
+    - Presenting Team: Adriaan, Samule Raoul
     - Poking Team: Cris++
-    - Guiding questions:
-      - Question 1:
-      - Question 2:
-      - Question 3:
 * Tutorial Goals:
     * [Install AMUSE](https://github.com/spzwart/AMUSE-Tutorial/wiki/installAMUSE.md) on your local station
     * Assemble teams
@@ -55,49 +47,38 @@ Lectures and workshops
 - Lecture Goals: Gravitational Dynamics (Book chapter 4)
   - Paper I: [Namouni & Morais 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.494.2191N/abstract)
              (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D2_Gravity/2020MNRAS.497L..46M.pdf))
-    - Prodding Team: Bao++
-    - Poking Team: Sebastians++
-    - Guiding questions:
-      - Question 1: ...
-      - Question 2:
-      - Question 3:
+    - Presenting Team: BAO (Jelle Oonk, Pratham Agarwal, Johan Baars)
+    - Poking Team: Sebastians, Lyra, Maisam
   - Paper II: [Morbidelli et al. 2020](https://ui.adsabs.harvard.edu/abs/2020MNRAS.497L..46M/abstract)
              (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D2_Gravity/2020MNRAS.494.2191N.pdf))
-    - Prodding Team: Abel++
-    - Poking Team: Simon++
-    - Guiding questions:
-      - Question 1: ...
-      - Question 2:
-      - Question 3:
+    - Presenting Team: Abel, Liam, Lucas
+    - Poking Team: Simon, Ethan, Andrea
 * Tutorial Goals: 
     * Tutorial Notebooks: 
         * [04 - Running_an_Nbody_Code](https://github.com/amusecode/Tutorial/blob/main/04%20-%20Running_an_Nbody_code.ipynb)
         * [07 - Running_Nbody_with_collisions](https://github.com/amusecode/Tutorial/blob/main/07%20-%20Running_Nbody_with_collisions.ipynb)
-* Colloquium: 
+
 
 **Week 4 (14/10, BW 0.17):**
 
 - Lecture Goals: Stellar evolution (Book chapter 5)
   - Paper I: [Montarges et al. 2021](https://ui.adsabs.harvard.edu/abs/2021Natur.594..365M/abstract)
              (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D3_Stellar/2021Natur.594..365M.pdf))
-    - Guiding questions:
-      - Question 1
-      - Question 2
-      - Question 3
+    - Presenting Team: Kostas, Siqem, Aramd
+    - Poking Team: 
   - Paper II: [Saio et al. 2023](https://ui.adsabs.harvard.edu/abs/2021Natur.594..365M/abstract)
              (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D3_Stellar/2023MNRAS.526.2765S.pdf))
-    - Guiding questions:
-      - Question 1
-      - Question 2
-      - Question 3
-  - Paper III: [Loon, van J. 2013](https://arxiv.org/pdf/1303.0321)
+    - Presenting Team: Simon, Ethan, Andrea
+    - Poking Team: 
+<---  - Paper III: [Loon, van J. 2013](https://arxiv.org/pdf/1303.0321)
              (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D3_Stellar/1303.0321v3.pdf))
-
+    - Presenting Team: ...
+    - Poking Team: ...
+-->
 * Tutorial/Homework:
     * Tutorial Notebooks: 
         * If your project uses stellar evolution: [05 - Running_stellar_evolution](https://github.com/amusecode/Tutorial/blob/main/05%20-%20Running_stellar_evolution.ipynb)
         * If your project uses stellar evolution: [06 - Running_Nbody_with_stellar](https://github.com/amusecode/Tutorial/blob/main/06%20-%20Running_Nbody_with_stellar.ipynb)
-* Colloquium:
 
 **Week 5 (21/10, BW 0.17):**
 
@@ -107,22 +88,20 @@ Lectures and workshops
     * Tutorial Notebooks: 
         * If your project uses hydrodynamics: [running_hydrodynamics](https://github.com/amusecode/Tutorial/blob/main/running_hydrodynamics.ipynb)
         * If your project uses hydrodynamics: [bridge_gravity_with_hydro](https://github.com/amusecode/Tutorial/blob/main/high_order_bridge.ipynb)
-* Colloquium:
+
 
 **Week 6 (28/10, BW 0.17):**
 
-* Lecture Goals: AI in Molecular Cloud Collapse
-  - Book discussion (Chapter XYZ)
-  - [Paper I]()
-    - Guiding questions:
-      - Question 1
-      - Question 2
-      - Question 3
-  - [Paper II]()
-    - Guiding questions:
-      - Question 1
-      - Question 2
-      - Question 3
+* Lecture Goals: Hydrodynamics
+  - Book discussion (Chapter 6: Hydrodynamics)
+  - Paper I: [xxx  et al. 2021](https://ui.adsabs.harvard.edu/abs/2021Natur.594..365M/abstract)
+             (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D3_Stellar/2021Natur.594..365M.pdf))
+    - Presenting Team: Emory, Viesturs, Justen
+    - Poking Team: BAO (Jelle Oonk, Pratham Agarwal, Johan Baars)
+  - Paper II: [yyy et al. 2023](https://ui.adsabs.harvard.edu/abs/2021Natur.594..365M/abstract)
+             (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D3_Stellar/2023MNRAS.526.2765S.pdf))
+    - Presenting Team: Alex, Manos Patrick
+    - Poking Team: Jip, David, Emma
 * Tutorial/Homework:
     * Tutorial Notebooks: 
         * If your project uses hydrodynamics: [running_hydrodynamics](https://github.com/amusecode/Tutorial/blob/main/running_hydrodynamics.ipynb)
@@ -131,17 +110,14 @@ Lectures and workshops
 
 **Week 7 (11/11, BW 0.17):**
 * Lecture Goals:
-  - Book discussion (Chapter XYZ)
-  - [Paper I]()
+  - Paper I: Ankita, qtian, whitmer
+    - Presenting Team: Lyra, Maisam, Sebastiaan
+    - Poking Team: Emory, Viesturs, Justen
     - Guiding questions:
-      - Question 1
-      - Question 2
-      - Question 3
   - [Paper II]()
+    - Presenting Team: Jip, David, Emma
+    - Poking Team: 
     - Guiding questions:
-      - Question 1
-      - Question 2
-      - Question 3
 * Tutorial/Homework:
     - Work on project
 * Colloquium:
@@ -150,15 +126,12 @@ Lectures and workshops
 * Lecture Goals:
   - Book discussion (Chapter XYZ)
   - [Paper I]()
+    - Presenting Team: Rali, Peter, Konstantinos
+    - Poking Team: 
     - Guiding questions:
-      - Question 1
-      - Question 2
-      - Question 3
   - [Paper II]()
+    - Presenting Team: Julian, Yentl, Jeroen
     - Guiding questions:
-      - Question 1
-      - Question 2
-      - Question 3
 * Tutorial/Homework:
     - Work on project
 * Colloquium:
