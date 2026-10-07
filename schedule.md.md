@@ -69,11 +69,9 @@ Lectures and workshops
              (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D3_Stellar/2023MNRAS.526.2765S.pdf))
     - Presenting Team: Simon, Ethan, Andrea
     - Poking Team: 
-<---  - Paper III: [Loon, van J. 2013](https://arxiv.org/pdf/1303.0321)
+  - Extra paper III: [Loon, van J. 2013](https://arxiv.org/pdf/1303.0321)
              (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D3_Stellar/1303.0321v3.pdf))
-    - Presenting Team: ...
-    - Poking Team: ...
--->
+
 * Tutorial/Homework:
     * Tutorial Notebooks: 
         * [04 - Running_an_Nbody_Code](https://github.com/amusecode/Tutorial/blob/main/04%20-%20Running_an_Nbody_code.ipynb)
