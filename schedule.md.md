@@ -75,7 +75,7 @@ Lectures and workshops
 **Week 5 (21/10, BW 0.17):**
 
 * Lecture Goals:
-  - Simon out of town; work on projects or tutorial notebooks
+  - Simon + Will out of town; work on projects or tutorial notebooks
 * Tutorial/Homework:
     * Tutorial Notebooks: 
         * If your project uses hydrodynamics: [running_hydrodynamics](https://github.com/amusecode/Tutorial/blob/main/running_hydrodynamics.ipynb)
