@@ -2,6 +2,8 @@
 
 ## Inspiration from papers
 
+* In [Planet formation in the habitable zone of αCentauri B ](https://ui.adsabs.harvard.edu/abs/arXiv:0811.0673) the authors investigate wheter planets can form in the habitable zone of αCentauri B. The authors find that planets can only form within the inner 0.5au since disk stirring induced by the companion star is too detrimental to planet formation. However, [there are 3.3-4.3σ level detections that a planet orbits αCentauri B at ~2au](https://arxiv.org/abs/2508.03812). How can these be reconciled?
+
 * In [Formation of black hole stars via star–black hole collisions](https://arxiv.org/pdf/2608.27596) the authors discuss the possibility of forming black hole stars through collisions between stellar-mass black holes and massive (>100 MSun) main-sequence stars. By modelling gravity and hydrodynamics, they conduct a parameter search investigating how black-hole star formation depends on black hole mass, impact parameter and relative velocity.
 
 * In [An Earth-Mass Planet and a Brown Dwarf in Orbit Around a White Dwarf](https://arxiv.org/abs/2409.02157) the authors discuss the discovery of a planet and a brown dwarf orbiting a white dwarf. They arrive at two possible scenarios for the formation of this system. By modeling the gravitational, stellar and hydrodynamical evolution of the system, one can use the eccentricities of the two orbiting minor bodies to constrain which of the two scenarios is most feasible, or at least have a prediction for future observations.
