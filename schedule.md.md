@@ -109,13 +109,9 @@ Lectures and workshops
 
 **Week 7 (11/11, BW 0.17):**
 * Lecture Goals:
-  - Paper I: Ankita, qtian, whitmer
-    - Presenting Team: Lyra, Maisam, Sebastiaan
-    - Poking Team: Emory, Viesturs, Justen
-    - Guiding questions:
-  - [Paper II]()
-    - Presenting Team: Rali, Peter, Konstantinos
-    - Poking Team: 
+  - Paper I: 
+    - Presenting Team: Ankita, qtian, whitmer
+    - Poking Team: Rali, Peter, Konstantinos
     - Guiding questions:
 * Tutorial/Homework:
     - Work on project
