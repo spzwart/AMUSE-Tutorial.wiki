@@ -95,7 +95,7 @@ Lectures and workshops
   - Paper I: [xxx  et al. 2021](https://ui.adsabs.harvard.edu/abs/2021Natur.594..365M/abstract)
              (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D3_Stellar/2021Natur.594..365M.pdf))
     - Presenting Team: Emory, Viesturs, Justen
-    - Poking Team: BAO (Jelle Oonk, Pratham Agarwal, Johan Baars)
+    - Poking Team: Julian, Yentl, Jeroen
   - Paper II: [yyy et al. 2023](https://ui.adsabs.harvard.edu/abs/2021Natur.594..365M/abstract)
              (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D3_Stellar/2023MNRAS.526.2765S.pdf))
     - Presenting Team: Alex, Manos Patrick
@@ -112,7 +112,7 @@ Lectures and workshops
     - Poking Team: Emory, Viesturs, Justen
     - Guiding questions:
   - [Paper II]()
-    - Presenting Team: Jip, David, Emma
+    - Presenting Team: Rali, Peter, Konstantinos
     - Poking Team: 
     - Guiding questions:
 * Tutorial/Homework:
