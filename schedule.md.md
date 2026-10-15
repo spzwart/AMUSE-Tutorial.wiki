@@ -83,6 +83,7 @@ Lectures and workshops
 
 * Lecture Goals:
   - Simon + Will out of town; work on projects or tutorial notebooks
+  - A little AMUSE coding with Erwan (Gravity + Collisions).
 * Tutorial/Homework:
     * Tutorial Notebooks: 
         * If your project uses hydrodynamics: [running_hydrodynamics](https://github.com/amusecode/Tutorial/blob/main/running_hydrodynamics.ipynb)
@@ -100,6 +101,7 @@ Lectures and workshops
              (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D3_Stellar/2023MNRAS.526.2765S.pdf))
     - Presenting Team: Alex, Manos Patrick
     - Poking Team: Jip, David, Emma
+  - A little AMUSE coding with Simon (Hydro with gravity).
 * Tutorial/Homework:
     * Tutorial Notebooks: 
         * If your project uses hydrodynamics: [running_hydrodynamics](https://github.com/amusecode/Tutorial/blob/main/running_hydrodynamics.ipynb)
@@ -121,16 +123,10 @@ Lectures and workshops
 
 **Week 8 (18/11, BW 0.17):**
 * Lecture Goals:
-  - Book discussion (Chapter XYZ)
-  - [Paper I]()
-    - Presenting Team: Rali, Peter, Konstantinos
-    - Poking Team: 
-    - Guiding questions:
-  - [Paper II]()
-    - Presenting Team: Julian, Yentl, Jeroen
-    - Guiding questions:
+    - Work on project
 * Tutorial/Homework:
     - Work on project
+* Colloquium:
 
 
 **Week 9 (25/11, BW 0.17):**
