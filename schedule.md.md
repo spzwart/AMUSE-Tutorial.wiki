@@ -108,11 +108,11 @@ Lectures and workshops
         * If your project uses hydrodynamics: [bridge_gravity_with_hydro](https://github.com/amusecode/Tutorial/blob/main/high_order_bridge.ipynb)
 
 **Week 7 (11/11, BW 0.17):**
-* Lecture Goals:
+* Lecture Goals: Coupling Strategies
   - Paper I: 
     - Presenting Team: Ankita, qtian, whitmer
+  - Paper II: 
     - Poking Team: Rali, Peter, Konstantinos
-    - Guiding questions:
 * Tutorial/Homework:
     - Work on project
 
