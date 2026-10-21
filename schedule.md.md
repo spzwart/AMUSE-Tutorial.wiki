@@ -93,12 +93,12 @@ Lectures and workshops
 
 * Lecture Goals: Hydrodynamics
   - Book discussion (Chapter 6: Hydrodynamics)
-  - Paper I: [xxx  et al. 2021](https://ui.adsabs.harvard.edu/abs/2021Natur.594..365M/abstract)
-             (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D3_Stellar/2021Natur.594..365M.pdf))
+  - Paper I: []()
+             (or download it from []())
     - Presenting Team: Emory, Viesturs, Justen
     - Poking Team: Julian, Yentl, Jeroen
-  - Paper II: [yyy et al. 2023](https://ui.adsabs.harvard.edu/abs/2021Natur.594..365M/abstract)
-             (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D3_Stellar/2023MNRAS.526.2765S.pdf))
+  - Paper II: []()
+             (or download it from []())
     - Presenting Team: Alex, Manos Patrick
     - Poking Team: Jip, David, Emma
   - A little AMUSE coding with Simon (Hydro with gravity).
