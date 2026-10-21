@@ -83,7 +83,7 @@ Lectures and workshops
 
 * Lecture Goals:
   - Simon + Will out of town; work on projects or tutorial notebooks
-  - A little AMUSE coding with Erwan (Gravity + Collisions).
+  - A little AMUSE coding with Erwan ([Gravity + Collisions](https://github.com/spzwart/AMUSE-Tutorial/wiki/gravity_and_collisions)).
 * Tutorial/Homework:
     * Tutorial Notebooks: 
         * If your project uses hydrodynamics: [running_hydrodynamics](https://github.com/amusecode/Tutorial/blob/main/running_hydrodynamics.ipynb)
