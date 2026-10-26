@@ -89,7 +89,12 @@ Lectures and workshops
         * If your project uses hydrodynamics: [running_hydrodynamics](https://github.com/amusecode/Tutorial/blob/main/running_hydrodynamics.ipynb)
         * If your project uses hydrodynamics: [bridge_gravity_with_hydro](https://github.com/amusecode/Tutorial/blob/main/high_order_bridge.ipynb)
 
-**Week 6 (28/10, BW 0.17):**
+**Week 6 (18/11, BW 0.17):**
+* Lecture Goals: Live-coding with Simon
+* Tutorial/Homework:
+    - Work on project
+
+**Week 7 (28/10, BW 0.17):**
 
 * Lecture Goals: Hydrodynamics
   - Book discussion (Chapter 6: Hydrodynamics)
@@ -107,7 +112,7 @@ Lectures and workshops
         * If your project uses hydrodynamics: [running_hydrodynamics](https://github.com/amusecode/Tutorial/blob/main/running_hydrodynamics.ipynb)
         * If your project uses hydrodynamics: [bridge_gravity_with_hydro](https://github.com/amusecode/Tutorial/blob/main/high_order_bridge.ipynb)
 
-**Week 7 (11/11, BW 0.17):**
+**Week 8 (11/11, BW 0.17):**
 * Lecture Goals: Coupling Strategies
   - Paper I: 
     - Presenting Team: Ankita, qtian, whitmer
@@ -117,20 +122,11 @@ Lectures and workshops
     - Work on project
 
 
-**Week 8 (18/11, BW 0.17):**
-* Lecture Goals:
-    - Work on project
-* Tutorial/Homework:
-    - Work on project
-* Colloquium:
-
-
 **Week 9 (25/11, BW 0.17):**
 * Lecture Goals:
     - Work on project
 * Tutorial/Homework:
     - Work on project
-* Colloquium:
 
 **Week 10 (02/12, BW 0.17):**
 * Lecture Goals:
