@@ -98,12 +98,12 @@ Lectures and workshops
 
 * Lecture Goals: Hydrodynamics
   - Book discussion (Chapter 6: Hydrodynamics)
-  - Paper I: []()
-             (or download it from []())
+  - Paper I: [Boss (2997)](https://www.science.org/doi/10.1126/science.276.5320.1836)
+             (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D4_Hydrodynamics/science.276.5320.1836.pdf))  
     - Presenting Team: Emory, Viesturs, Justen
     - Poking Team: Julian, Yentl, Jeroen
-  - Paper II: []()
-             (or download it from []())
+  - Paper II: [Kratter et al (2009)](https://iopscience.iop.org/article/10.1088/0004-637X/710/2/1375/pdf)
+             (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D4_Hydrodynamics/Kratter_2010_ApJ_710_1375.pdf))
     - Presenting Team: Alex, Manos Patrick
     - Poking Team: Jip, David, Emma
   - A little AMUSE coding with Simon (Hydro with gravity).
