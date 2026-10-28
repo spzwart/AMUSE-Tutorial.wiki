@@ -89,8 +89,9 @@ Lectures and workshops
         * If your project uses hydrodynamics: [running_hydrodynamics](https://github.com/amusecode/Tutorial/blob/main/running_hydrodynamics.ipynb)
         * If your project uses hydrodynamics: [bridge_gravity_with_hydro](https://github.com/amusecode/Tutorial/blob/main/high_order_bridge.ipynb)
 
-**Week 6 (18/11, BW 0.17):**
+**Week 6 morning (18/11, BW 0.17):**
 * Lecture Goals: Live-coding with Simon
+**Week 6 afternoon (18/11, BW 0.32):**
 * Tutorial/Homework:
     - Work on project
 
