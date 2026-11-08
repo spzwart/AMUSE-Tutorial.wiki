@@ -91,11 +91,13 @@ Lectures and workshops
 
 **Week 6 morning (18/11, BW 0.17):**
 * Lecture Goals: Live-coding with Simon
+[Here is the code](https://github.com/spzwart/AMUSE-Tutorial/wiki/Code/Iapetus_in_orbit.py)
+and [Here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Code/Iapetus_in_orbit.mkv) is a simple animation.
 **Week 6 afternoon (18/11, BW 0.32):**
 * Tutorial/Homework:
     - Work on project
 
-**Week 7 (28/10, BW 0.17):**
+**Week 7 (11/11, BW 0.17):**
 
 * Lecture Goals: Hydrodynamics
   - Book discussion (Chapter 6: Hydrodynamics)
@@ -113,19 +115,12 @@ Lectures and workshops
         * If your project uses hydrodynamics: [running_hydrodynamics](https://github.com/amusecode/Tutorial/blob/main/running_hydrodynamics.ipynb)
         * If your project uses hydrodynamics: [bridge_gravity_with_hydro](https://github.com/amusecode/Tutorial/blob/main/high_order_bridge.ipynb)
 
-**Week 8 (11/11, BW 0.17):**
+**Week 8 (25/11, BW 0.17):**
 * Lecture Goals: Coupling Strategies
   - Paper I: 
     - Presenting Team: Ankita, qtian, whitmer
   - Paper II: 
     - Poking Team: Rali, Peter, Konstantinos
-* Tutorial/Homework:
-    - Work on project
-
-
-**Week 9 (25/11, BW 0.17):**
-* Lecture Goals:
-    - Work on project
 * Tutorial/Homework:
     - Work on project
 
