@@ -115,7 +115,10 @@ and [Here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Code/Iapetus_in_orbit.
         * If your project uses hydrodynamics: [running_hydrodynamics](https://github.com/amusecode/Tutorial/blob/main/running_hydrodynamics.ipynb)
         * If your project uses hydrodynamics: [bridge_gravity_with_hydro](https://github.com/amusecode/Tutorial/blob/main/high_order_bridge.ipynb)
 
-**Week 8 (25/11, BW 0.17):**
+**Week 8 (18/11, BW 0.17):**
+* coding (SPZ)
+
+**Week 9 (25/11, BW 0.17):**
 * Lecture Goals: Coupling Strategies
   - Paper I: 
     - Presenting Team: Ankita, qtian, whitmer
