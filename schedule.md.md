@@ -122,11 +122,11 @@ and [Here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Code/Iapetus_in_orbit.
 **Week 9 (25/11, BW 0.17):**
 * Lecture Goals: Coupling Strategies
   - Paper I: [Cai et al (2019)](https://watermark02.silverchair.com/stx1464.pdf?token=AQECAHi208BE49Ooan9kkhW_Ercy7Dm3ZL_9Cf3qfKAc485ysgAAAmMwggJfBgkqhkiG9w0BBwagggJQMIICTAIBADCCAkUGCSqGSIb3DQEHATAeBglghkgBZQMEAS4wEQQMHTh6SREQ-6XI0s63AgEQgIICFjlaxR_pN77klwyQpGZlmZCJKo0vz3OkgIzeXMuKMauFugqwGlG4VFcwWJAPncEfRITPy3QY_faflMPT8J76gBjrCKZjHBlm9EhcLhioivR50yVlqT-c0efQPbVmz4kRh7pYX5V3jyAHvzM4-khGYTDgCDy2pUJgjHYP5s5eV7b4eW6UBB2PgRG9-MPz_JI3Bomg4kznEX4d4eXON2neksQnEAPLP_KBgR3iHHJaVXiOmzrRlAWfBQbqwNIpuJ_IpQ54jn2lRlEuFJREDU1DB1oadontGn3vUOXDl_Dn4cz_XuCzSC2ckwie_pgbgjqyH2jVlLvRkdFt5tDyoAhG_Ur602hLo5NofB_Li4BjQZSaqEjv2Lzr3PSHmjJZQCkzHWFVxsiUSpZTKe07m1ut6RqJOh0vZEzw2984erRaqnbCxVND6a4YqDdHMn7mBIcCwWjQzcMU5BJ6r0icgn3hc_2DhcfIDyXFU1ejE7R4u4qxZamycLOfpOpLNYd7uuANNlnCtiuK4k8Smg-Ju0EOSDb5j0pnPiRFa5HaUpd4JFsVkFDMkfSFUcdMzrr-skNLhI4cY-QKZ6KSKQLRfQU1IwyY-SoUDuSziY7iOf3msIFXMNWQyxcQxPUcBXQ4t3gBvZZBorvRr1aPAehRzKcDHC_xk5HO7x2HNBopMSatAL6RmV-4etf9W3WLTUAWRKB_Fkj6Dkux5A)
-             (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D4_Hydrodynamics/stx1464.pdf))  
+             (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D4_coupling/stx1464.pdf))  
     - Presenting Team: Ankita, qtian, whitmer
     - Poking Team: Julian, Yentl, Jeroen
   - Paper II: [van Elteren et al (2019)](https://www.aanda.org/articles/aa/pdf/2019/04/aa34641-18.pdf)
-             (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D4_Hydrodynamics/aa34641-18.pdf))
+             (or download it from [here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Discussion/D4_coupling/aa34641-18.pdf))
     - Presenting Team: Rali, Peter, Konstantinos
 * Tutorial/Homework:
     - Work on project
