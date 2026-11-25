@@ -44,6 +44,9 @@ https://rooster.universiteitleiden.nl/schedule) for full schedule or this [git p
  * Friday 11 December in BW0.29 from 13:15 to 15:00
  * Wednesday 16 December in BW0.17 from 13:15 to 17:30
 
+### report ###
+ * Due date: Friday 18 December
+
 ### Level ###
 500
 
