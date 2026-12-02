@@ -56,4 +56,4 @@ https://rooster.universiteitleiden.nl/schedule) for full schedule or this [git p
 
 ### Final evaluation: Report and Presentations
  * Presentations: December 11 and 16
- * Report and code deadline (no commits to repository after this!): December 22nd 23:59 CET
+ * Report and code deadline (no commits to repository after this!): December 18th 23:59 CET
