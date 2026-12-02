@@ -41,7 +41,7 @@ AMUSE software. Students, in small groups, will work on various projects and pre
 https://rooster.universiteitleiden.nl/schedule) for full schedule or this [git page](https://github.com/spzwart/AMUSE-Tutorial/wiki/schedule.md).
 
 ### presentations ###
- * Friday 11 December in BW0.29 from 13:15 to 15:00
+ * Friday 11 December in BW0.29 from 13:15 to 14:00
  * Wednesday 16 December in BW0.17 from 13:15 to 17:30
 
 ### report ###
