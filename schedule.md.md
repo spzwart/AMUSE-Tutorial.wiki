@@ -146,7 +146,7 @@ and [Here](https://github.com/spzwart/AMUSE-Tutorial/wiki/Code/Iapetus_in_orbit.
 
 
 **Final presentations**
-* Week 11 (11/12, BW 0.29): 13:15 to 15:00
+* Week 11 (11/12, BW 0.29): 13:15 to 14:00 -- Two presentations (Disks in star clusters, Planetary system survival around white dwarf)
 * Week 12 (16/12, BW 0.17): 13:15 to 17:30
 
 
